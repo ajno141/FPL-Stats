@@ -1,6 +1,6 @@
 MANCHESTER CITY
 =================================================================================================================================================
-Updated: 2026-11-29 17:26:43
+Updated: 2026-11-29 23:17:27
 Gameweek: GW12
 Players: 31
 
@@ -12,10 +12,10 @@ James Trafford              GK    £5.1m    7      0       32      0       0    
 Michael Zetterer            GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.7%     0       0       
 Melvin Bard                 DEF   £4.5m    1      0       4       3       0        0        0        0     0     7       0.0%     0.8     1       
 Jaka Bijol                  DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.5%     0       4.2     
-Jayden Bogle                DEF   £4.9m    5      0       14      3       0.59     0.04     0.63     0     0     90      12.6%    4.2     5.6     
+Jayden Bogle                DEF   £4.9m    5      0       14      3       0.59     0.04     0.63     0     0     90      12.4%    4.2     5.6     
 Sebastiaan Bornauw          DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Nico Elvedi                 DEF   £4.5m    8      0       28      20      0.1      0        0.1      0     0     90      0.1%     5.5     3.8     
-Gabriel Gudmundsson         DEF   £4.5m    11     2       44      2       0        0.33     0.33     0     1     82      0.1%     3.8     4       
+Gabriel Gudmundsson         DEF   £4.5m    11     2       44      2       0        0.33     0.33     0     1     82      0.2%     3.8     4       
 James Justin                DEF   £4.6m    6      0       26      3       0.21     0.11     0.32     0     0     90      3.0%     5.2     5.1     
 Jayden Lienou               DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Tarik Muharemović           DEF   £5.2m    8      0       30      17      0.07     0.01     0.08     0     0     90      9.4%     5.8     5.5     

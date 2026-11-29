@@ -1,33 +1,33 @@
 EVERTON
 =================================================================================================================================================
-Updated: 2026-11-29 17:26:43
+Updated: 2026-11-29 23:17:27
 Gameweek: GW12
 Players: 25
 
 PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG       xA       xGI      G     A     MIN     OWN      FORM    PPG     
 -------------------------------------------------------------------------------------------------------------------------------------------------
 Tom King                    GK    £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Jordan Pickford             GK    £5.5m    2      0       9       0       0        0        0        0     0     90      8.3%     3.2     3.5     
+Jordan Pickford             GK    £5.5m    2      0       9       0       0        0        0        0     0     90      8.2%     3.2     3.5     
 Mark Travers                GK    £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Adam Aznou                  DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Jarrad Branthwaite          DEF   £5.5m    4      0       7       12      0.04     0        0.04     0     0     90      2.1%     4.5     4.5     
+Jarrad Branthwaite          DEF   £5.5m    4      0       7       12      0.04     0        0.04     0     0     90      2.2%     4.5     4.5     
 Michael Keane               DEF   £4.7m    2      0       5       6       0        0        0        0     0     90      0.6%     1.2     1.2     
-Ainsley Maitland-Niles      DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       1.1%     0       5.2     
+Ainsley Maitland-Niles      DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       1.0%     0       5.2     
 Vitalii Mykolenko           DEF   £4.6m    3      0       3       10      0.02     0.05     0.07     0     0     90      2.4%     4.5     4.2     
-Jake O'Brien                DEF   £4.8m    4      0       5       10      0.02     0        0.02     0     0     90      0.3%     3.2     2.4     
+Jake O'Brien                DEF   £4.8m    4      0       9       10      0.02     0        0.02     0     0     90      0.3%     3.2     2.4     
 Nathan Patterson            DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-James Tarkowski             DEF   £6.1m    0      0       0       0       0        0        0        0     0     0       14.6%    1       4.7     
-Carlos Alcaraz Durán        MID   £4.8m    1      0       3       1       0.05     0        0.05     0     0     1       0.1%     0.5     0.8     
-Harrison Armstrong          MID   £5.0m    1      0       1       1       0.05     0        0.05     0     0     17      0.3%     2       2.6     
-Kiernan Dewsbury-Hall       MID   £6.7m    6      1       24      10      0.23     0.03     0.26     0     1     88      6.7%     5.2     4.8     
+James Tarkowski             DEF   £6.1m    0      0       0       0       0        0        0        0     0     0       14.3%    1       4.7     
+Carlos Alcaraz Durán        MID   £4.8m    1      0       3       1       0.07     0        0.07     0     0     1       0.1%     0.5     0.8     
+Harrison Armstrong          MID   £5.0m    1      0       1       1       0.03     0        0.03     0     0     17      0.3%     2       2.6     
+Kiernan Dewsbury-Hall       MID   £6.7m    6      1       24      10      0.21     0.03     0.24     0     1     88      6.7%     5.2     4.8     
 Tyler Dibling               MID   £5.3m    2      0       13      10      0        0.02     0.02     0     0     73      0.0%     1       1.4     
-James Garner                MID   £6.0m    2      0       15      6       0.1      0.09     0.19     0     0     90      0.2%     2.8     2.6     
+James Garner                MID   £6.0m    2      0       15      6       0.11     0.11     0.22     0     0     90      0.2%     2.8     2.6     
 Tyrique George              MID   £5.5m    1      0       4       2       0        0        0        0     0     16      0.4%     2.2     2.7     
 Braiden Graham              MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Jack Grealish               MID   £6.5m    1      0       20      8       0        0.52     0.52     0     0     88      0.3%     0.5     1.5     
-Hayden Hackney              MID   £5.3m    4      0       15      12      0.01     0.08     0.09     0     0     72      0.1%     1.8     1.7     
-Brennan Johnson             MID   £5.8m    1      0       4       2       0.02     0        0.02     0     0     1       0.1%     0.8     1.4     
+Jack Grealish               MID   £6.5m    1      0       20      8       0        0.38     0.38     0     0     88      0.3%     0.5     1.5     
+Hayden Hackney              MID   £5.3m    4      0       16      12      0.02     0.08     0.1      0     0     72      0.1%     1.8     1.7     
+Brennan Johnson             MID   £5.8m    1      0       4       2       0.01     0        0.01     0     0     1       0.1%     0.8     1.4     
 Christian Nørgaard          MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     0.5     
 Merlin Röhl                 MID   £4.9m    1      0       3       0       0        0        0        0     0     1       0.0%     2       2       
-Thierno Barry               FWD   £5.7m    2      0       3       5       0.16     0.24     0.4      0     0     90      10.8%    7.2     4.9     
+Thierno Barry               FWD   £5.7m    2      0       3       5       0.16     0.02     0.18     0     0     90      10.7%    7.2     4.9     
 Norberto Bercique Gomes BetuncalFWD   £5.4m    0      0       0       0       0        0        0        0     0     0       0.4%     0       1       
