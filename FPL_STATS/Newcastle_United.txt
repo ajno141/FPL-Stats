@@ -1,6 +1,6 @@
 NEWCASTLE UNITED
 =================================================================================================================================================
-Updated: 2026-11-28 20:13:18
+Updated: 2026-11-29 01:20:47
 Gameweek: GW12
 Players: 33
 
@@ -12,7 +12,7 @@ Gerónimo Rulli              GK    £4.9m    0      0       0       0       0   
 Max Alleyne                 DEF   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Rayan Aït-Nouri             DEF   £5.1m    0      0       0       0       0        0        0        0     0     0       0.3%     0       0       
 Kaden Braithwaite           DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
-Marc Guéhi                  DEF   £5.9m    0      0       0       0       0        0        0        0     0     0       12.0%    0.5     3.9     
+Marc Guéhi                  DEF   £5.9m    0      0       0       0       0        0        0        0     0     0       11.9%    0.5     3.9     
 Joško Gvardiol              DEF   £5.5m    0      0       0       0       0        0        0        0     0     0       18.0%    0.8     4.1     
 Abdukodir Khusanov          DEF   £5.3m    0      0       0       0       0        0        0        0     0     0       1.2%     1.8     2.5     
 Rico Lewis                  DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
@@ -26,7 +26,7 @@ Ayyoub Bouaddi              MID   £5.5m    0      0       0       0       0    
 Rayan Cherki                MID   £7.8m    0      0       0       0       0        0        0        0     0     0       29.1%    2.8     5.5     
 Jérémy Doku                 MID   £7.5m    0      0       0       0       0        0        0        0     0     0       3.6%     1.5     3.9     
 Claudio Echeverri           MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Enzo Fernández              MID   £6.9m    0      0       0       0       0        0        0        0     0     0       3.2%     1.2     2.4     
+Enzo Fernández              MID   £6.8m    0      0       0       0       0        0        0        0     0     0       3.2%     1.2     2.4     
 Phil Foden                  MID   £6.8m    0      0       0       0       0        0        0        0     0     0       1.8%     1       2.6     
 Rodrigo 'Rodri' Hernandez CascanteMID   £6.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Mateo Kovačić               MID   £5.3m    0      0       0       0       0        0        0        0     0     0       0.1%     0       2.3     
