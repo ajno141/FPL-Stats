@@ -1,6 +1,6 @@
 LIVERPOOL
 =================================================================================================================================================
-Updated: 2026-11-29 08:55:07
+Updated: 2026-11-29 17:26:43
 Gameweek: GW12
 Players: 36
 
@@ -12,7 +12,7 @@ Kjell Scherpen              GK    £4.4m    0      0       0       0       0    
 Christian Walton            GK    £4.4m    3      0       18      0       0        0        0        0     0     90      0.5%     2.2     2.2     
 Kayne van Oevelen           GK    £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Leif Davis                  DEF   £4.0m    9      0       22      10      0.17     0.02     0.19     1     0     90      5.8%     2.5     3.2     
-Issa Diop                   DEF   £3.9m    1      0       2       9       0.02     0        0.02     0     0     90      9.2%     1       1.8     
+Issa Diop                   DEF   £3.9m    1      0       2       9       0.02     0        0.02     0     0     90      9.1%     1       1.8     
 Darnell Furlong             DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.5%     0.2     1       
 Jacob Greaves               DEF   £3.8m    0      0       0       0       0        0        0        0     0     0       1.0%     0.2     0.8     
 Ben Johnson                 DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
@@ -38,7 +38,7 @@ Sam Szmodics                MID   £5.0m    0      0       0       0       0    
 Jack Taylor                 MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Chuba Akpom                 FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.7%     0.5     1.5     
 Ali Al-Hamadi               FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Emersonn Correia da Silva   FWD   £5.4m    5      0       26      3       0.26     0.01     0.27     1     0     73      2.6%     2.2     3.3     
+Emersonn Correia da Silva   FWD   £5.4m    5      0       26      3       0.26     0.01     0.27     1     0     73      2.5%     2.2     3.3     
 Zian Flemming               FWD   £5.5m    1      0       6       1       0.08     0        0.08     0     0     16      0.1%     1       1.7     
 George Hirst                FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Sindre Walle Egeli          FWD   £4.4m    0      0       0       0       0        0        0        0     0     0       2.3%     0       1       

@@ -1,41 +1,41 @@
 NEWCASTLE UNITED
 =================================================================================================================================================
-Updated: 2026-11-29 08:55:07
+Updated: 2026-11-29 17:26:43
 Gameweek: GW12
 Players: 33
 
 PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG       xA       xGI      G     A     MIN     OWN      FORM    PPG     
 -------------------------------------------------------------------------------------------------------------------------------------------------
 Marcus Bettinelli           GK    £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Gianluigi Donnarumma        GK    £5.4m    0      0       0       0       0        0        0        0     0     0       6.7%     1.2     3.2     
+Gianluigi Donnarumma        GK    £5.4m    1      0       6       0       0        0        0        0     0     45      6.7%     1.5     3       
 Gerónimo Rulli              GK    £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Max Alleyne                 DEF   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Rayan Aït-Nouri             DEF   £5.1m    0      0       0       0       0        0        0        0     0     0       0.3%     0       0       
 Kaden Braithwaite           DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
-Marc Guéhi                  DEF   £5.9m    0      0       0       0       0        0        0        0     0     0       11.9%    0.5     3.9     
-Joško Gvardiol              DEF   £5.5m    0      0       0       0       0        0        0        0     0     0       18.0%    0.8     4.1     
-Abdukodir Khusanov          DEF   £5.3m    0      0       0       0       0        0        0        0     0     0       1.2%     1.8     2.5     
+Marc Guéhi                  DEF   £5.9m    1      0       2       3       0        0        0        0     0     45      11.9%    0.8     3.6     
+Joško Gvardiol              DEF   £5.5m    5      1       13      6       0.06     0.07     0.13     0     1     45      18.0%    2       4.2     
+Abdukodir Khusanov          DEF   £5.3m    1      0       0       3       0        0        0        0     0     45      1.2%     2       2.3     
 Rico Lewis                  DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
-Matheus Nunes               DEF   £5.9m    0      0       0       0       0        0        0        0     0     0       0.9%     0.8     3.1     
+Matheus Nunes               DEF   £5.9m    1      0       -1      0       0        0.05     0.05     0     0     45      0.9%     1       2.9     
 Nico O'Reilly               DEF   £6.2m    0      0       0       0       0        0        0        0     0     0       7.8%     1       1.9     
 Vitor de Oliveira Nunes dos ReisDEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 Rúben dos Santos Gato Alves DiasDEF   £5.5m    0      0       0       0       0        0        0        0     0     0       1.9%     1.2     2.7     
-Elliot Anderson             MID   £6.2m    0      0       0       0       0        0        0        0     0     0       3.5%     4       3.5     
+Elliot Anderson             MID   £6.2m    1      0       6       4       0        0.04     0.04     0     0     45      3.6%     4.2     3.3     
 Allan Andrade Elias         MID   £6.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0.5     1       
-Ayyoub Bouaddi              MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0.8     1.2     
-Rayan Cherki                MID   £7.8m    0      0       0       0       0        0        0        0     0     0       29.1%    2.8     5.5     
-Jérémy Doku                 MID   £7.5m    0      0       0       0       0        0        0        0     0     0       3.6%     1.5     3.9     
+Ayyoub Bouaddi              MID   £5.5m    1      0       5       2       0        0        0        0     0     45      0.2%     1       1.1     
+Rayan Cherki                MID   £7.8m    0      0       0       0       0        0        0        0     0     0       28.9%    2.8     5.5     
+Jérémy Doku                 MID   £7.5m    1      0       7       3       0.04     0.02     0.06     0     0     45      3.6%     1.8     3.5     
 Claudio Echeverri           MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Enzo Fernández              MID   £6.8m    0      0       0       0       0        0        0        0     0     0       3.2%     1.2     2.4     
+Enzo Fernández              MID   £6.8m    0      0       3       4       0.06     0.07     0.13     0     0     45      3.2%     1.2     2.2     
 Phil Foden                  MID   £6.8m    0      0       0       0       0        0        0        0     0     0       1.8%     1       2.6     
 Rodrigo 'Rodri' Hernandez CascanteMID   £6.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Mateo Kovačić               MID   £5.3m    0      0       0       0       0        0        0        0     0     0       0.1%     0       2.3     
 Ryan McAidoo                MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0.7     
 Jeremy Monga                MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Divine Mukasa               MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Iliman Ndiaye               MID   £5.7m    0      0       0       0       0        0        0        0     0     0       4.8%     1.5     3.5     
+Iliman Ndiaye               MID   £5.7m    0      0       7       1       0        0.05     0.05     0     0     45      4.7%     1.5     3.2     
 Kalvin Phillips             MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Tijjani Reijnders           MID   £6.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Floyd Samba                 MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Antoine Semenyo             MID   £8.1m    0      0       0       0       0        0        0        0     0     0       5.1%     0       5.3     
-Erling Haaland              FWD   £15.7m   0      0       0       0       0        0        0        0     0     0       75.4%    1.5     6.5     
+Erling Haaland              FWD   £15.7m   8      3       30      2       0.37     0.01     0.38     1     0     45      75.4%    3.5     6.7     
