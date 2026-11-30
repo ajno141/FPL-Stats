@@ -1,6 +1,6 @@
 CRYSTAL PALACE
 =================================================================================================================================================
-Updated: 2026-11-30 04:18:52
+Updated: 2026-11-30 15:48:40
 Gameweek: GW12
 Players: 36
 
@@ -28,7 +28,7 @@ Romain Esse                 MID   £5.0m    0      0       0       0       0    
 Matheus França de Oliveira  MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Zavier Gozo                 MID   £4.8m    1      0       2       0       0.44     0.03     0.47     0     0     8       0.0%     0.2     1       
 Evann Guessand              MID   £5.3m    4      0       16      13      0.02     0.09     0.11     0     0     81      0.0%     1.2     1.8     
-Will Hughes                 MID   £4.2m    0      0       0       0       0        0        0        0     0     0       5.2%     0.2     1       
+Will Hughes                 MID   £4.2m    0      0       0       0       0        0        0        0     0     0       5.1%     0.2     1       
 Daichi Kamada               MID   £5.0m    2      0       18      5       0        0.15     0.15     0     0     71      0.5%     2       3.3     
 Jefferson Lerma Solís       MID   £4.8m    1      0       3       3       0        0.02     0.02     0     0     45      0.1%     1.5     2       
 Dwight McNeil               MID   £5.2m    2      0       8       6       0.2      0.01     0.21     0     0     71      0.1%     1.2     1.3     

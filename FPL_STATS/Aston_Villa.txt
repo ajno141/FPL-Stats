@@ -1,6 +1,6 @@
 ASTON VILLA
 =================================================================================================================================================
-Updated: 2026-11-30 04:18:52
+Updated: 2026-11-30 15:48:40
 Gameweek: GW12
 Players: 37
 
@@ -40,6 +40,6 @@ John McGinn                 MID   £5.5m    1      0       24      5       0.11 
 Amadou Onana                MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Alysson Edward Franco da Rocha dos SantosMID   £4.9m    7      1       28      5       0.47     0.01     0.48     1     0     67      1.0%     7       3.5     
 Tammy Abraham               FWD   £5.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
-Nicolas Jackson             FWD   £7.3m    2      0       16      5       0.31     0.02     0.33     0     0     82      37.0%    6       5.3     
+Nicolas Jackson             FWD   £7.3m    2      0       16      5       0.31     0.02     0.33     0     0     82      36.8%    6       5.3     
 Brian Madjo                 FWD   £5.3m    1      0       5       0       0        0        0        0     0     7       0.1%     0.8     0.8     
 Ollie Watkins               FWD   £7.8m    0      0       0       0       0        0        0        0     0     0       2.2%     0       0       
