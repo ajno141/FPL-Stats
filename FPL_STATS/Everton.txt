@@ -1,6 +1,6 @@
 EVERTON
 =================================================================================================================================================
-Updated: 2026-11-30 15:48:40
+Updated: 2026-12-01 06:13:03
 Gameweek: GW12
 Players: 25
 
@@ -16,10 +16,10 @@ Ainsley Maitland-Niles      DEF   £4.4m    0      0       0       0       0    
 Vitalii Mykolenko           DEF   £4.6m    3      0       3       10      0.02     0.05     0.07     0     0     90      2.4%     4.5     4.2     
 Jake O'Brien                DEF   £4.8m    4      0       9       10      0.02     0        0.02     0     0     90      0.3%     3.2     2.4     
 Nathan Patterson            DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-James Tarkowski             DEF   £6.1m    0      0       0       0       0        0        0        0     0     0       14.0%    1       4.7     
+James Tarkowski             DEF   £6.1m    0      0       0       0       0        0        0        0     0     0       13.6%    1       4.7     
 Carlos Alcaraz Durán        MID   £4.8m    1      0       3       1       0.07     0        0.07     0     0     1       0.1%     0.5     0.8     
 Harrison Armstrong          MID   £5.0m    1      0       1       1       0.03     0        0.03     0     0     17      0.3%     2       2.6     
-Kiernan Dewsbury-Hall       MID   £6.7m    6      1       24      10      0.21     0.03     0.24     0     1     88      6.8%     5.2     4.8     
+Kiernan Dewsbury-Hall       MID   £6.7m    6      1       24      10      0.21     0.03     0.24     0     1     88      6.7%     5.2     4.8     
 Tyler Dibling               MID   £5.3m    2      0       13      10      0        0.02     0.02     0     0     73      0.0%     1       1.4     
 James Garner                MID   £6.0m    2      0       15      6       0.11     0.11     0.22     0     0     90      0.2%     2.8     2.6     
 Tyrique George              MID   £5.5m    1      0       4       2       0        0        0        0     0     16      0.4%     2.2     2.7     
@@ -29,5 +29,5 @@ Hayden Hackney              MID   £5.3m    4      0       16      12      0.02 
 Brennan Johnson             MID   £5.8m    1      0       4       2       0.01     0        0.01     0     0     1       0.1%     0.8     1.4     
 Christian Nørgaard          MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     0.5     
 Merlin Röhl                 MID   £4.9m    1      0       3       0       0        0        0        0     0     1       0.0%     2       2       
-Thierno Barry               FWD   £5.7m    2      0       3       5       0.16     0.02     0.18     0     0     90      10.7%    7.2     4.9     
+Thierno Barry               FWD   £5.7m    2      0       3       5       0.16     0.02     0.18     0     0     90      10.6%    7.2     4.9     
 Norberto Bercique Gomes BetuncalFWD   £5.4m    0      0       0       0       0        0        0        0     0     0       0.4%     0       1       

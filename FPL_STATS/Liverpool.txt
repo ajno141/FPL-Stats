@@ -1,12 +1,12 @@
 LIVERPOOL
 =================================================================================================================================================
-Updated: 2026-11-30 15:48:40
+Updated: 2026-12-01 06:13:03
 Gameweek: GW12
 Players: 36
 
 PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG       xA       xGI      G     A     MIN     OWN      FORM    PPG     
 -------------------------------------------------------------------------------------------------------------------------------------------------
-David Button                GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.5%     0       0       
+David Button                GK    £3.9m    0      0       0       0       0        0        0        0     0     0       0.5%     0       0       
 Alex Palmer                 GK    £3.9m    0      0       0       0       0        0        0        0     0     0       3.1%     0       0       
 Kjell Scherpen              GK    £4.4m    0      0       0       0       0        0        0        0     0     0       0.4%     0       1.8     
 Christian Walton            GK    £4.4m    3      0       18      0       0        0        0        0     0     90      0.5%     2.7     2.2     
@@ -16,7 +16,7 @@ Issa Diop                   DEF   £3.8m    1      0       2       9       0.02 
 Darnell Furlong             DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.5%     0.3     1       
 Jacob Greaves               DEF   £3.8m    0      0       0       0       0        0        0        0     0     0       1.1%     0.3     0.8     
 Ben Johnson                 DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Cédric Kipré                DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.7%     0       0       
+Cédric Kipré                DEF   £3.8m    0      0       0       0       0        0        0        0     0     0       0.7%     0       0       
 Dara O'Shea                 DEF   £4.0m    3      0       5       10      0        0        0        0     0     90      2.6%     2.3     2.8     
 Abdoul Ouattara             DEF   £4.0m    1      0       -4      3       0        0.01     0.01     0     0     90      1.1%     1.7     2.5     
 Wes Burns                   MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
@@ -41,4 +41,4 @@ Ali Al-Hamadi               FWD   £5.0m    0      0       0       0       0    
 Emersonn Correia da Silva   FWD   £5.4m    5      0       26      3       0.26     0.01     0.27     1     0     73      2.5%     2.3     3.3     
 Zian Flemming               FWD   £5.5m    1      0       6       1       0.08     0        0.08     0     0     16      0.1%     1       1.7     
 George Hirst                FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Sindre Walle Egeli          FWD   £4.4m    0      0       0       0       0        0        0        0     0     0       2.3%     0       1       
+Sindre Walle Egeli          FWD   £4.4m    0      0       0       0       0        0        0        0     0     0       2.2%     0       1       
