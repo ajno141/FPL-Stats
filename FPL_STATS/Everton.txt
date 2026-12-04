@@ -1,6 +1,6 @@
 EVERTON
 =================================================================================================================================================
-Updated: 2026-12-04 13:40:45
+Updated: 2026-12-04 21:39:57
 Gameweek: GW13
 Players: 26
 
@@ -17,7 +17,7 @@ Ainsley Maitland-Niles      DEF   £4.4m    2      0       6       5       0    
 Vitalii Mykolenko           DEF   £4.5m    1      0       9       6       0        0.14     0.14     0     0     90      2.4%     3.2     3.9     
 Jake O'Brien                DEF   £4.8m    10     1       24      11      0.29     0        0.29     1     0     81      0.3%     4.2     3.2     
 Nathan Patterson            DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-James Tarkowski             DEF   £6.1m    0      0       0       0       0        0        0        0     0     0       12.2%    -0.5    4.7     
+James Tarkowski             DEF   £6.1m    0      0       0       0       0        0        0        0     0     0       11.9%    -0.5    4.7     
 Carlos Alcaraz Durán        MID   £4.8m    1      0       3       0       0        0        0        0     0     8       0.1%     0.8     0.9     
 Harrison Armstrong          MID   £5.0m    1      0       6       8       0.09     0        0.09     0     0     23      0.3%     1.5     2.5     
 Kiernan Dewsbury-Hall       MID   £6.7m    1      0       13      10      0.14     0.03     0.17     0     0     90      6.9%     4.5     4.5     
@@ -30,5 +30,5 @@ Hayden Hackney              MID   £5.3m    2      0       9       9       0    
 Brennan Johnson             MID   £5.8m    0      0       -1      0       0        0        0        0     0     8       0.1%     0.8     1.3     
 Christian Nørgaard          MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     0.5     
 Merlin Röhl                 MID   £4.9m    2      0       11      6       0.02     0.01     0.03     0     0     86      0.0%     1.8     2       
-Thierno Barry               FWD   £5.7m    5      0       11      1       0.86     0        0.86     0     1     81      10.7%    6.2     4.9     
+Thierno Barry               FWD   £5.7m    5      0       11      1       0.86     0        0.86     0     1     81      10.8%    6.2     4.9     
 Norberto Bercique Gomes BetuncalFWD   £5.4m    0      0       0       0       0        0        0        0     0     0       0.4%     0       1       
