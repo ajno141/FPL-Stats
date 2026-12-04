@@ -1,6 +1,6 @@
 CRYSTAL PALACE
 =================================================================================================================================================
-Updated: 2026-12-04 01:58:00
+Updated: 2026-12-04 13:40:45
 Gameweek: GW13
 Players: 36
 
@@ -16,7 +16,7 @@ Ben Chilwell                DEF   £4.3m    -1     0       -2      8       0    
 Axel Disasi                 DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.1%     1.2     1.5     
 Anan Khalaili               DEF   £5.0m    1      0       6       7       0        0.02     0.02     0     0     90      0.2%     0.8     1.9     
 Oscar Mingueza              DEF   £4.2m    0      0       0       0       0        0        0        0     0     0       0.0%     0.5     0.8     
-Tyrick Mitchell             DEF   £4.3m    1      0       6       1       0        0.01     0.01     0     0     49      3.9%     1       2.8     
+Tyrick Mitchell             DEF   £4.3m    1      0       6       1       0        0.01     0.01     0     0     49      3.8%     1       2.8     
 Chadi Riad Dnanou           DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 Chris Richards              DEF   £4.9m    2      0       1       25      0        0        0        0     0     90      0.5%     2.2     2.7     
 Borna Sosa                  DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       

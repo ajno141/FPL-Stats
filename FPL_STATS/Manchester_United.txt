@@ -1,6 +1,6 @@
 MANCHESTER UNITED
 =================================================================================================================================================
-Updated: 2026-12-04 01:58:00
+Updated: 2026-12-04 13:40:45
 Gameweek: GW13
 Players: 36
 
@@ -27,7 +27,7 @@ Stefan Bajčetić Maquieira   MID   £5.0m    0      0       0       0       0  
 Bradley Barcola             MID   £8.1m    7      1       27      3       0.64     0.04     0.68     1     0     27      4.2%     4.8     3.5     
 Federico Chiesa             MID   £5.3m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 Harvey Elliott              MID   £5.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Cody Gakpo                  MID   £7.1m    0      0       0       0       0        0        0        0     0     0       5.1%     0.8     5       
+Cody Gakpo                  MID   £7.1m    0      0       0       0       0        0        0        0     0     0       5.0%     0.8     5       
 Ryan Gravenberch            MID   £5.8m    0      0       0       0       0        0        0        0     0     0       0.8%     0       1.6     
 Curtis Jones                MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Lewis Koumas                MID   £5.0m    1      0       1       2       0.1      0        0.1      0     0     12      0.1%     1       1.1     
@@ -36,9 +36,9 @@ James McConnell             MID   £4.3m    0      0       0       0       0    
 Victor Munoz                MID   £6.4m    5      0       23      5       0.29     0.08     0.37     0     1     77      0.6%     3       3.2     
 Rio Ngumoha                 MID   £5.7m    2      0       18      3       0        0.57     0.57     0     0     62      0.8%     4.2     2.3     
 Trey Nyoni                  MID   £4.8m    1      0       13      11      0.11     0.06     0.17     0     0     62      0.1%     0.8     0.9     
-Dominik Szoboszlai          MID   £6.8m    2      0       16      6       0.19     0.31     0.5      0     0     90      17.2%    7       4.5     
+Dominik Szoboszlai          MID   £6.8m    2      0       16      6       0.19     0.31     0.5      0     0     90      17.3%    7       4.5     
 Endo Wataru                 MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Florian Wirtz               MID   £7.8m    10     3       48      8       0.23     0.19     0.42     1     0     90      28.4%    11      5.9     
+Florian Wirtz               MID   £7.8m    10     3       48      8       0.23     0.19     0.42     1     0     90      29.1%    11      5.9     
 Jayden Danns                FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
 Hugo Ekitiké                FWD   £7.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Alexander Isak              FWD   £9.5m    2      0       2       3       0.6      0        0.6      0     0     90      30.1%    4.2     5.8     
+Alexander Isak              FWD   £9.5m    2      0       2       3       0.6      0        0.6      0     0     90      29.9%    4.2     5.8     
