@@ -1,6 +1,6 @@
 FULHAM
 =================================================================================================================================================
-Updated: 2026-12-05 11:49:00
+Updated: 2026-12-05 19:34:28
 Gameweek: GW14
 Players: 29
 
@@ -24,7 +24,7 @@ Oscar Bobb                  MID   £5.5m    0      0       0       0       0    
 Tom Cairney                 MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0.6     0.8     
 Shea Charles                MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     2.2     2.6     
 Alex Iwobi                  MID   £5.4m    0      0       0       0       0        0        0        0     0     0       1.1%     1.4     3.5     
-Josh King                   MID   £5.3m    0      0       0       0       0        0        0        0     0     0       2.0%     2.6     3.8     
+Josh King                   MID   £5.3m    0      0       0       0       0        0        0        0     0     0       2.1%     2.6     3.8     
 Hugo Larsson                MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0.6     1.2     
 Manuel Ángel Morán Ibáñez   MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 César Palacios              MID   £5.2m    0      0       0       0       0        0        0        0     0     0       0.1%     1.4     2       
@@ -33,5 +33,5 @@ Kevin Santos Lopes de MacedoMID   £5.1m    0      0       0       0       0    
 Emile Smith Rowe            MID   £5.2m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0.8     
 Macaulay Zepa               MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.3%     0       0       
 Gonzalo García              FWD   £5.7m    0      0       0       0       0        0        0        0     0     0       2.3%     1       2.1     
-Jonah Kusi-Asare            FWD   £4.2m    0      0       0       0       0        0        0        0     0     0       3.7%     0       0       
-Rodrigo Muniz Carvalho      FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       0.7%     6       3.3     
+Jonah Kusi-Asare            FWD   £4.2m    0      0       0       0       0        0        0        0     0     0       3.6%     0       0       
+Rodrigo Muniz Carvalho      FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       0.8%     6       3.3     

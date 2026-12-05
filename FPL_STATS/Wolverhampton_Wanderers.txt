@@ -1,6 +1,6 @@
 WOLVERHAMPTON WANDERERS
 =================================================================================================================================================
-Updated: 2026-12-05 11:49:00
+Updated: 2026-12-05 19:34:28
 Gameweek: GW14
 Players: 34
 
@@ -23,7 +23,7 @@ Dayann Méthalie             DEF   £4.5m    0      0       0       0       0   
 Luke O'Nien                 DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       2.5%     3.4     4       
 Jenson Seelt                DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Simon Adingra               MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Jules Ahoka                 MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.3%     3       3.2     
+Jules Ahoka                 MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.2%     3       3.2     
 Nilson Angulo               MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0.4     2       
 Djiamgone Jocelin Ta Bi     MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     1       
 Alan Browne                 MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
