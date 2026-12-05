@@ -1,6 +1,6 @@
 BRIGHTON
 =================================================================================================================================================
-Updated: 2026-12-04 21:39:57
+Updated: 2026-12-05 03:06:41
 Gameweek: GW13
 Players: 37
 
@@ -10,7 +10,7 @@ Jason Steele                GK    £3.9m    0      0       0       0       0    
 Bart Verbruggen             GK    £4.8m    10     3       37      0       0        0.01     0.01     0     0     90      25.9%    5       5.5     
 Olivier Boscagli            DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.6%     3       4.2     
 Diego Coppola               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Maxim De Cuyper             DEF   £5.6m    5      0       21      4       0.02     0.58     0.6      0     0     69      51.5%    3.5     6.4     
+Maxim De Cuyper             DEF   £5.6m    5      0       21      4       0.02     0.58     0.6      0     0     69      51.4%    3.5     6.4     
 Lewis Dunk                  DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       1.2%     1.5     4.2     
 Jaouen Hadjam               DEF   £4.5m    1      0       4       0       0        0.05     0.05     0     0     20      0.0%     0.2     2.5     
 Ferdi Kadıoğlu              DEF   £4.3m    10     2       34      10      0.06     0.13     0.19     0     0     90      1.2%     3       4.1     
@@ -25,8 +25,8 @@ Yasin Ayari                 MID   £5.4m    1      0       3       0       0    
 Femi Azeez                  MID   £5.5m    1      0       2       2       0        0        0        0     0     11      0.0%     0.2     1       
 Facundo Buonanotte          MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Amario Cozier-Duberry       MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Pascal Groß                 MID   £6.4m    3      0       23      11      0.09     0.35     0.44     0     0     90      48.0%    4.8     6.1     
-Diego Gómez Amarilla        MID   £5.1m    3      0       5       9       0.08     0.12     0.2      0     0     79      4.3%     4.2     4.5     
+Pascal Groß                 MID   £6.4m    3      0       23      11      0.09     0.35     0.44     0     0     90      47.8%    4.8     6.1     
+Diego Gómez Amarilla        MID   £5.1m    3      0       5       9       0.08     0.12     0.2      0     0     79      4.2%     4.2     4.5     
 Jack Hinshelwood            MID   £5.9m    3      0       12      6       0.13     0.02     0.15     0     0     79      0.5%     1.2     4.1     
 Harry Howell                MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Younes Ibrahim              MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
@@ -40,6 +40,6 @@ Malick Yalcouyé             MID   £4.3m    0      0       0       0       0   
 Zadok Yohanna               MID   £4.7m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 Promise David               FWD   £5.9m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0.5     
 Evan Ferguson               FWD   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Charalampos Kostoulas       FWD   £5.6m    2      0       12      8       0.45     0.02     0.47     0     0     62      6.1%     1.2     3.8     
+Charalampos Kostoulas       FWD   £5.5m    2      0       12      8       0.45     0.02     0.47     0     0     62      6.0%     1.2     3.8     
 Georginio Rutter            FWD   £5.2m    1      0       4       3       0.06     0.01     0.07     0     0     27      0.4%     1.5     1.9     
 Stefanos Tzimas             FWD   £5.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       

@@ -1,6 +1,6 @@
 FULHAM
 =================================================================================================================================================
-Updated: 2026-12-04 21:39:57
+Updated: 2026-12-05 03:06:41
 Gameweek: GW13
 Players: 29
 
@@ -33,5 +33,5 @@ Kevin Santos Lopes de MacedoMID   £5.1m    0      0       0       0       0    
 Emile Smith Rowe            MID   £5.2m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0.8     
 Macaulay Zepa               MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.3%     0       0       
 Gonzalo García              FWD   £5.7m    1      0       4       0       0        0.02     0.02     0     0     19      2.4%     1.2     2.1     
-Jonah Kusi-Asare            FWD   £4.3m    0      0       0       0       0        0        0        0     0     0       3.7%     0       0       
+Jonah Kusi-Asare            FWD   £4.2m    0      0       0       0       0        0        0        0     0     0       3.7%     0       0       
 Rodrigo Muniz Carvalho      FWD   £5.3m    9      3       30      4       0.29     0.04     0.33     1     0     71      0.6%     7.5     3.3     
