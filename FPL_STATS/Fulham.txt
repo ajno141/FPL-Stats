@@ -1,6 +1,6 @@
 FULHAM
 =================================================================================================================================================
-Updated: 2026-12-05 19:34:28
+Updated: 2026-12-06 01:12:41
 Gameweek: GW14
 Players: 29
 
@@ -10,7 +10,7 @@ Dino Kaiser                 GK    £4.0m    0      0       0       0       0    
 Benjamin Lecomte            GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.9%     0       0       
 Bernd Leno                  GK    £4.5m    0      0       0       0       0        0        0        0     0     0       4.0%     1.6     3.4     
 Alfie McNally               GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-David Affengruber           DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.4%     1.6     3.8     
+David Affengruber           DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.4%     1.6     3.8     
 Joachim Andersen            DEF   £5.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       
 Calvin Bassey               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       1.1%     1.6     3.2     
 Timothy Castagne            DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       1.0%     1.6     4.5     
@@ -24,7 +24,7 @@ Oscar Bobb                  MID   £5.5m    0      0       0       0       0    
 Tom Cairney                 MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0.6     0.8     
 Shea Charles                MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     2.2     2.6     
 Alex Iwobi                  MID   £5.4m    0      0       0       0       0        0        0        0     0     0       1.1%     1.4     3.5     
-Josh King                   MID   £5.3m    0      0       0       0       0        0        0        0     0     0       2.1%     2.6     3.8     
+Josh King                   MID   £5.2m    0      0       0       0       0        0        0        0     0     0       2.0%     2.6     3.8     
 Hugo Larsson                MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0.6     1.2     
 Manuel Ángel Morán Ibáñez   MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 César Palacios              MID   £5.2m    0      0       0       0       0        0        0        0     0     0       0.1%     1.4     2       
