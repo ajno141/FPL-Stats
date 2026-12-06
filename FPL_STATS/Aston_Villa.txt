@@ -1,13 +1,13 @@
 ASTON VILLA
 =================================================================================================================================================
-Updated: 2026-12-06 17:41:01
+Updated: 2026-12-06 23:38:56
 Gameweek: GW14
 Players: 37
 
 PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG       xA       xGI      G     A     MIN     OWN      FORM    PPG     
 -------------------------------------------------------------------------------------------------------------------------------------------------
 Marco Bizot                 GK    £4.5m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       
-Zion Suzuki                 GK    £5.1m    1      0       0       0       0        0        0        0     0     90      4.2%     2.2     3.2     
+Zion Suzuki                 GK    £5.1m    1      0       0       0       0        0        0        0     0     90      4.1%     2.2     3.2     
 James Wright                GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.4%     0       0       
 Matty Cash                  DEF   £4.3m    0      0       5       4       0        0.44     0.44     0     0     45      3.1%     1       2.1     
 Modou Kéba Cissé            DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
@@ -38,8 +38,8 @@ Johan Manzambi              MID   £6.3m    1      0       8       4       0.03 
 Ibrahim Mbaye               MID   £6.0m    10     1       42      3       0.1      0.31     0.41     1     1     45      0.1%     2.8     2.1     
 John McGinn                 MID   £5.5m    2      0       18      10      0.03     0.16     0.19     0     0     77      4.2%     3.2     3.6     
 Amadou Onana                MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Alysson Edward Franco da Rocha dos SantosMID   £5.0m    6      0       28      1       0.17     0.07     0.24     1     0     45      1.6%     6.6     3.5     
+Alysson Edward Franco da Rocha dos SantosMID   £5.0m    6      0       28      1       0.17     0.07     0.24     1     0     45      1.7%     6.6     3.5     
 Tammy Abraham               FWD   £5.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
-Nicolas Jackson             FWD   £7.2m    1      0       1       0       0.17     0.03     0.2      0     0     59      33.9%    3.6     4.7     
-Brian Madjo                 FWD   £5.3m    5      0       30      0       0.41     0        0.41     1     0     30      0.2%     3       2.5     
+Nicolas Jackson             FWD   £7.2m    1      0       1       0       0.17     0.03     0.2      0     0     59      33.6%    3.6     4.7     
+Brian Madjo                 FWD   £5.3m    5      0       30      0       0.41     0        0.41     1     0     30      0.3%     3       2.5     
 Ollie Watkins               FWD   £7.8m    0      0       0       0       0        0        0        0     0     0       2.1%     0       0       
