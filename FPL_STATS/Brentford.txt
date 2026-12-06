@@ -1,13 +1,13 @@
 BRENTFORD
 =================================================================================================================================================
-Updated: 2026-12-06 08:55:30
+Updated: 2026-12-06 17:41:01
 Gameweek: GW14
 Players: 29
 
 PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG       xA       xGI      G     A     MIN     OWN      FORM    PPG     
 -------------------------------------------------------------------------------------------------------------------------------------------------
 Ellery Balcombe             GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Caoimhín Kelleher           GK    £5.0m    5      1       27      0       0        0.01     0.01     0     0     90      5.8%     4.6     4       
+Caoimhín Kelleher           GK    £5.0m    5      1       27      0       0        0.01     0.01     0     0     90      5.9%     4.6     4       
 Hákon Rafn Valdimarsson     GK    £4.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Kristoffer Ajer             DEF   £4.6m    2      0       13      6       0.13     0.11     0.24     0     0     90      5.0%     5.2     4.7     
 Nathan Collins              DEF   £5.4m    0      0       0       0       0        0        0        0     0     0       0.7%     0.2     2.8     
@@ -33,5 +33,5 @@ Mamadou Sangaré             MID   £5.3m    2      0       14      8       0.06
 Kevin Schade                MID   £5.9m    1      0       2       1       0        0.01     0.01     0     0     23      8.4%     2.2     4       
 Yehor Yarmoliuk             MID   £4.6m    0      0       -2      2       0        0.01     0.01     0     0     23      0.4%     1       1.8     
 Kaye Furo                   FWD   £4.4m    0      0       0       0       0        0        0        0     0     0       0.5%     0       0       
-Igor Thiago Nascimento RodriguesFWD   £7.7m    9      3       29      2       1.27     0.01     1.28     1     0     90      5.9%     1.4     3.5     
+Igor Thiago Nascimento RodriguesFWD   £7.7m    9      3       29      2       1.27     0.01     1.28     1     0     90      6.0%     1.4     3.5     
 Callum Wilson               FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       0.2%     3       2.2     

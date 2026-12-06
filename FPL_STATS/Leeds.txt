@@ -1,6 +1,6 @@
 LEEDS
 =================================================================================================================================================
-Updated: 2026-12-06 08:55:30
+Updated: 2026-12-06 17:41:01
 Gameweek: GW14
 Players: 43
 
@@ -10,7 +10,7 @@ Jack Butland                GK    £4.4m    0      0       0       0       0    
 Harvey Cartwright           GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Thimothée Lo-Tutala         GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Dillon Phillips             GK    £3.9m    0      0       0       0       0        0        0        0     0     0       1.2%     0       0       
-Konstantinos Tzolakis       GK    £4.7m    11     3       45      0       0        0        0        0     0     90      14.1%    6.2     5.3     
+Konstantinos Tzolakis       GK    £4.7m    11     3       45      0       0        0        0        0     0     90      14.2%    6.2     5.3     
 Semi Ajayi                  DEF   £4.2m    8      0       24      13      0.21     0        0.2      0     0     90      11.7%    5.4     4.5     
 Lewie Coyle                 DEF   £4.0m    1      0       5       5       0        0        0        0     0     19      0.6%     2.8     2.6     
 Cody Drameh                 DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
@@ -47,5 +47,5 @@ Abdülkadir Ömür             MID   £4.8m    0      0       0       0       0 
 Ilyas Ansah                 FWD   £4.9m    1      0       0       4       0        0        0        0     0     19      0.0%     0.4     1       
 Mason Burstow               FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Enis Destan                 FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Oli McBurnie                FWD   £5.6m    0      0       0       0       0        0        0        0     0     0       3.0%     6.6     5.3     
+Oli McBurnie                FWD   £5.6m    0      0       0       0       0        0        0        0     0     0       3.1%     6.6     5.3     
 Robinio Vaz                 FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       
