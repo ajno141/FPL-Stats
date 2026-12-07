@@ -1,6 +1,6 @@
 NEWCASTLE UNITED
 =================================================================================================================================================
-Updated: 2026-12-06 23:38:56
+Updated: 2026-12-07 04:38:06
 Gameweek: GW14
 Players: 33
 
@@ -23,7 +23,7 @@ Rúben dos Santos Gato Alves DiasDEF   £5.5m    4      0       12      10      
 Elliot Anderson             MID   £6.2m    1      0       19      11      0        0.04     0.04     0     0     90      3.4%     3.6     3.2     
 Allan Andrade Elias         MID   £6.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0.4     1       
 Ayyoub Bouaddi              MID   £5.5m    1      0       2       2       0        0.01     0.01     0     0     35      0.3%     2.4     1.9     
-Rayan Cherki                MID   £7.6m    1      0       2       2       0.07     0.01     0.08     0     0     13      21.7%    2.2     5.1     
+Rayan Cherki                MID   £7.5m    1      0       2       2       0.07     0.01     0.08     0     0     13      21.7%    2.2     5.1     
 Jérémy Doku                 MID   £7.5m    1      0       5       3       0        0        0        0     0     24      3.3%     2.6     3.6     
 Claudio Echeverri           MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Enzo Fernández              MID   £6.8m    3      0       17      6       0.54     0.02     0.56     0     0     65      3.8%     4.6     3.4     
@@ -38,4 +38,4 @@ Kalvin Phillips             MID   £5.0m    0      0       0       0       0    
 Tijjani Reijnders           MID   £6.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Floyd Samba                 MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Antoine Semenyo             MID   £8.1m    3      0       16      5       0.41     0.06     0.47     0     0     65      5.1%     0.8     4.6     
-Erling Haaland              FWD   £15.7m   6      0       19      6       0.79     0.05     0.84     1     0     90      77.0%    5.4     6.8     
+Erling Haaland              FWD   £15.8m   6      0       19      6       0.79     0.05     0.84     1     0     90      77.0%    5.4     6.8     

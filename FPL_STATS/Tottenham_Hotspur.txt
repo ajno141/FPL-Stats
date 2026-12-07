@@ -1,6 +1,6 @@
 TOTTENHAM HOTSPUR
 =================================================================================================================================================
-Updated: 2026-12-06 23:38:56
+Updated: 2026-12-07 04:38:06
 Gameweek: GW14
 Players: 31
 
@@ -23,7 +23,7 @@ Felipe Rodrigues da Silva   DEF   £5.0m    0      0       0       0       0    
 Nicolò Savona               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Neco Williams               DEF   £4.8m    6      0       20      7       0.02     0.16     0.18     0     0     68      4.5%     2.4     3.1     
 Dilane Bakwa                MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Nicolás Domínguez           MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0       2       
+Nicolás Domínguez           MID   £4.7m    0      0       0       0       0        0        0        0     0     0       0.0%     0       2       
 Morgan Gibbs-White          MID   £7.9m    3      0       19      6       0.54     0.22     0.76     0     0     90      13.9%    6.2     5       
 Callum Hudson-Odoi          MID   £5.7m    1      0       7       2       0.09     0.01     0.1      0     0     11      0.1%     0.2     1       
 Omari Hutchinson            MID   £5.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       

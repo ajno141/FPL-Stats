@@ -1,6 +1,6 @@
 BRIGHTON
 =================================================================================================================================================
-Updated: 2026-12-06 23:38:56
+Updated: 2026-12-07 04:38:06
 Gameweek: GW14
 Players: 37
 
@@ -17,7 +17,7 @@ Ferdi Kadıoğlu              DEF   £4.3m    6      0       25      3       0.0
 João Pedro Loureiro da CostaDEF   £4.5m    6      0       29      6       0        0.03     0.03     0     0     90      0.1%     3.2     2.4     
 Pascal Struijk              DEF   £4.9m    6      0       22      6       0.33     0.02     0.35     0     0     90      0.1%     2.4     2.4     
 Michael Svoboda             DEF   £5.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0.4     1.3     
-Luka Vušković               DEF   £5.4m    9      3       31      8       0        0.07     0.07     0     0     90      11.9%    5.4     6.1     
+Luka Vušković               DEF   £5.4m    9      3       31      8       0        0.07     0.07     0     0     90      12.0%    5.4     6.1     
 Mats Wieffer                DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0.2     1.8     
 Igor Julio dos Santos de PauloDEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 José María Andrés Baixauli  MID   £5.5m    2      0       11      10      0.06     0.02     0.08     0     0     90      0.1%     2       2.7     
