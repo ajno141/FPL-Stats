@@ -1,6 +1,6 @@
 FULHAM
 =================================================================================================================================================
-Updated: 2026-12-07 16:17:10
+Updated: 2026-12-08 05:11:03
 Gameweek: GW14
 Players: 29
 
@@ -16,7 +16,7 @@ Calvin Bassey               DEF   £4.5m    0      0       3       6       0    
 Timothy Castagne            DEF   £4.5m    1      0       -1      6       0        0        0        0     0     58      1.0%     0.5     4.2     
 Jorge Cuenca Barreno        DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       3       
 Luc De Fougerolles          DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Antonee Robinson            DEF   £4.4m    1      0       8       7       0        0.02     0.02     0     0     90      1.1%     2.5     3.2     
+Antonee Robinson            DEF   £4.3m    1      0       8       7       0        0.02     0.02     0     0     90      1.1%     2.5     3.2     
 Ryan Sessegnon              DEF   £4.3m    1      0       5       1       0.04     0        0.04     0     0     13      0.2%     1.2     1.4     
 Kenny Tete                  DEF   £4.4m    7      0       20      2       0.26     0.09     0.35     1     0     31      0.2%     4.5     2.4     
 Sander Berge                MID   £4.8m    2      0       17      10      0.16     0.02     0.18     0     0     90      0.2%     2.5     2.5     
@@ -32,6 +32,6 @@ Harrison Reed               MID   £4.3m    0      0       0       0       0    
 Kevin Santos Lopes de MacedoMID   £5.1m    2      0       14      5       0.08     0.31     0.39     0     0     76      0.0%     0.5     1.2     
 Emile Smith Rowe            MID   £5.2m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0.8     
 Macaulay Zepa               MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.3%     0       0       
-Gonzalo García              FWD   £5.7m    0      0       0       0       0        0        0        0     0     0       2.3%     0.8     2.1     
+Gonzalo García              FWD   £5.6m    0      0       0       0       0        0        0        0     0     0       2.3%     0.8     2.1     
 Jonah Kusi-Asare            FWD   £4.2m    0      0       0       0       0        0        0        0     0     0       3.7%     0       0       
 Rodrigo Muniz Carvalho      FWD   £5.3m    4      0       16      5       0.37     0.19     0.56     0     1     90      0.9%     6.8     3.3     
