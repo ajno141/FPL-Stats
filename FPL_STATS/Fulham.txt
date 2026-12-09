@@ -1,6 +1,6 @@
 FULHAM
 =================================================================================================================================================
-Updated: 2026-12-08 16:44:23
+Updated: 2026-12-09 14:51:50
 Gameweek: GW14
 Players: 29
 
@@ -24,7 +24,7 @@ Oscar Bobb                  MID   £5.5m    0      0       0       0       0    
 Tom Cairney                 MID   £4.9m    1      0       8       2       0.02     0.03     0.05     0     0     31      0.0%     1       0.9     
 Shea Charles                MID   £4.9m    7      2       26      7       0.07     0.34     0.41     0     1     90      0.1%     4       2.9     
 Alex Iwobi                  MID   £5.4m    1      0       13      4       0.18     0.17     0.35     0     0     31      1.1%     1.5     3.3     
-Josh King                   MID   £5.2m    1      0       3       1       0        0        0        0     0     28      2.0%     2.8     3.6     
+Josh King                   MID   £5.2m    1      0       3       1       0        0        0        0     0     28      1.9%     2.8     3.6     
 Hugo Larsson                MID   £5.0m    6      0       24      1       0.41     0        0.41     1     0     29      0.0%     2.2     1.7     
 Manuel Ángel Morán Ibáñez   MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 César Palacios              MID   £5.2m    1      0       6       7       0.04     0.07     0.11     0     0     58      0.1%     1       1.9     
@@ -34,4 +34,4 @@ Emile Smith Rowe            MID   £5.2m    0      0       0       0       0    
 Macaulay Zepa               MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.3%     0       0       
 Gonzalo García              FWD   £5.6m    0      0       0       0       0        0        0        0     0     0       2.3%     0.8     2.1     
 Jonah Kusi-Asare            FWD   £4.2m    0      0       0       0       0        0        0        0     0     0       3.7%     0       0       
-Rodrigo Muniz Carvalho      FWD   £5.3m    4      0       16      5       0.37     0.19     0.56     0     1     90      0.9%     6.8     3.3     
+Rodrigo Muniz Carvalho      FWD   £5.3m    4      0       16      5       0.37     0.19     0.56     0     1     90      1.0%     6.8     3.3     
