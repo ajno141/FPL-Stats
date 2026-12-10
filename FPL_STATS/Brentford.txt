@@ -1,6 +1,6 @@
 BRENTFORD
 =================================================================================================================================================
-Updated: 2026-12-09 14:51:50
+Updated: 2026-12-10 05:22:14
 Gameweek: GW14
 Players: 29
 
@@ -9,7 +9,7 @@ PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG    
 Ellery Balcombe             GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Caoimhín Kelleher           GK    £5.0m    5      1       27      0       0        0.01     0.01     0     0     90      5.9%     5.2     4       
 Hákon Rafn Valdimarsson     GK    £4.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Kristoffer Ajer             DEF   £4.6m    2      0       13      6       0.13     0.11     0.24     0     0     90      5.3%     6       4.7     
+Kristoffer Ajer             DEF   £4.6m    2      0       13      6       0.13     0.11     0.24     0     0     90      5.4%     6       4.7     
 Nathan Collins              DEF   £5.4m    0      0       0       0       0        0        0        0     0     0       0.7%     0       2.8     
 El Hadji Malick Diouf       DEF   £4.4m    1      0       9       2       0        0.13     0.13     0     0     23      0.1%     1       1       
 Benjamin Fredrick           DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       

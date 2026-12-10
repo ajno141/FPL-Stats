@@ -1,6 +1,6 @@
 LEEDS
 =================================================================================================================================================
-Updated: 2026-12-09 14:51:50
+Updated: 2026-12-10 05:22:14
 Gameweek: GW14
 Players: 43
 
@@ -39,7 +39,7 @@ Eliot Matazo                MID   £4.5m    0      0       0       0       0    
 Liam Millar                 MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       3       
 Hidemasa Morita             MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 Christos Mouzakitis         MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     1       
-Regan Slater                MID   £4.5m    3      0       11      11      0        0.04     0.04     0     0     90      3.9%     5.2     3.2     
+Regan Slater                MID   £4.5m    3      0       11      11      0        0.04     0.04     0     0     90      3.8%     5.2     3.2     
 Elliot Stroud               MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     2       2.2     
 Sorba Thomas                MID   £5.5m    3      0       14      7       0.06     0.02     0.08     0     0     70      0.0%     3.2     2.9     
 Óscar Zambrano              MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
@@ -47,5 +47,5 @@ Abdülkadir Ömür             MID   £4.8m    0      0       0       0       0 
 Ilyas Ansah                 FWD   £4.9m    1      0       0       4       0        0        0        0     0     19      0.0%     0.5     1       
 Mason Burstow               FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Enis Destan                 FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Oli McBurnie                FWD   £5.6m    0      0       0       0       0        0        0        0     0     0       3.2%     7.8     5.3     
+Oli McBurnie                FWD   £5.6m    0      0       0       0       0        0        0        0     0     0       3.3%     7.8     5.3     
 Robinio Vaz                 FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       
