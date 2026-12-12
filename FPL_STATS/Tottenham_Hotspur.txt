@@ -1,6 +1,6 @@
 TOTTENHAM HOTSPUR
 =================================================================================================================================================
-Updated: 2026-12-11 10:53:42
+Updated: 2026-12-12 03:55:12
 Gameweek: GW14
 Players: 31
 
@@ -12,25 +12,25 @@ Matz Sels                   GK    £4.9m    6      0       24      0       0    
 Zach Abbott                 DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Ola Aina                    DEF   £4.1m    0      0       0       0       0        0        0        0     0     0       1.1%     0.2     1.4     
 Tyler Bindon                DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Murillo Costa dos Santos    DEF   £5.5m    11     3       31      15      0        0.01     0.01     0     0     90      2.2%     4.5     3.8     
+Murillo Costa dos Santos    DEF   £5.5m    11     3       31      15      0        0.01     0.01     0     0     90      2.3%     4.5     3.8     
 Ousmane Diomande            DEF   £5.3m    7      0       23      17      0.04     0        0.04     0     0     90      0.5%     2.8     3       
 Nikola Milenković           DEF   £5.4m    0      0       0       0       0        0        0        0     0     0       0.7%     0.5     2       
-Daniel Muñoz Mejía          DEF   £5.2m    6      0       24      9       0        0.14     0.14     0     0     90      3.8%     3.5     2.4     
+Daniel Muñoz Mejía          DEF   £5.2m    6      0       24      9       0        0.14     0.14     0     0     90      3.9%     3.5     2.4     
 Luca Netz                   DEF   £4.4m    1      0       5       1       0        0        0        0     0     21      0.0%     0.5     0.9     
-Jair Paula da Cunha Filho   DEF   £4.4m    6      0       24      4       0        0.01     0.01     0     0     90      0.2%     3       3.1     
+Jair Paula da Cunha Filho   DEF   £4.4m    6      0       24      4       0        0.01     0.01     0     0     90      0.3%     3       3.1     
 Omar Richards               DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
 Felipe Rodrigues da Silva   DEF   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Nicolò Savona               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Neco Williams               DEF   £4.8m    6      0       20      7       0.02     0.16     0.18     0     0     68      4.5%     2.5     3.1     
 Dilane Bakwa                MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Nicolás Domínguez           MID   £4.7m    0      0       0       0       0        0        0        0     0     0       0.0%     0       2       
-Morgan Gibbs-White          MID   £8.0m    3      0       19      6       0.54     0.22     0.76     0     0     90      14.8%    6.5     5       
+Morgan Gibbs-White          MID   £8.0m    3      0       19      6       0.54     0.22     0.76     0     0     90      15.7%    6.5     5       
 Callum Hudson-Odoi          MID   £5.7m    1      0       7       2       0.09     0.01     0.1      0     0     11      0.1%     0.2     1       
 Omari Hutchinson            MID   £5.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 James McAtee                MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.1%     2       2.9     
 Grady McDonnell             MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Dan Ndoye                   MID   £5.4m    1      0       6       6       0.32     0.02     0.34     0     0     56      0.4%     0.8     2.5     
-Ibrahim Sangaré             MID   £4.6m    1      0       9       3       0        0.03     0.03     0     0     33      0.3%     0.5     1       
+Ibrahim Sangaré             MID   £4.6m    1      0       9       3       0        0.03     0.03     0     0     33      0.2%     0.5     1       
 Xaver Schlager              MID   £4.9m    5      0       17      14      0        0.03     0.03     0     0     90      0.1%     3.8     3.3     
 Ryan Yates                  MID   £4.3m    1      0       5       8       0.27     0        0.27     0     0     56      1.0%     3.2     2.7     
 Liam Delap                  FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       1.5%     1.2     2.9     

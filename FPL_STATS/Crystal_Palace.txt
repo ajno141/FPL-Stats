@@ -1,6 +1,6 @@
 CRYSTAL PALACE
 =================================================================================================================================================
-Updated: 2026-12-11 10:53:42
+Updated: 2026-12-12 03:55:12
 Gameweek: GW14
 Players: 36
 
@@ -10,7 +10,7 @@ Walter Benítez              GK    £4.4m    0      0       0       0       0   
 Dean Henderson              GK    £4.9m    2      0       10      0       0        0        0        0     0     90      1.0%     2       2       
 Remi Matthews               GK    £4.0m    0      0       0       0       0        0        0        0     0     0       1.4%     0       0       
 Honest Ahanor               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
-Jaydee Canvot               DEF   £4.7m    2      0       -1      12      0        0        0        0     0     90      0.2%     1       1.7     
+Jaydee Canvot               DEF   £4.7m    2      0       -1      12      0        0        0        0     0     90      0.1%     1       1.7     
 Rio Cardines                DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Ben Chilwell                DEF   £4.3m    5      0       17      5       0        0.03     0.03     0     0     76      0.2%     1       3       
 Axel Disasi                 DEF   £4.4m    6      0       8       11      0        0        0        0     1     90      0.1%     2       2       
@@ -29,16 +29,16 @@ Matheus França de Oliveira  MID   £4.9m    0      0       0       0       0   
 Zavier Gozo                 MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     1       
 Evann Guessand              MID   £5.3m    0      0       0       0       0        0        0        0     0     0       0.0%     1.2     1.8     
 Will Hughes                 MID   £4.2m    0      0       0       0       0        0        0        0     0     0       5.0%     0.2     1       
-Daichi Kamada               MID   £5.0m    2      0       16      7       0        0.01     0.01     0     0     90      0.5%     2.5     3.3     
+Daichi Kamada               MID   £5.0m    2      0       16      7       0        0.01     0.01     0     0     90      0.4%     2.5     3.3     
 Jefferson Lerma Solís       MID   £4.8m    1      0       3       1       0        0        0        0     0     2       0.1%     1.8     2.1     
 Dwight McNeil               MID   £5.2m    1      0       8       1       0        0.16     0.16     0     0     21      0.1%     1.5     1.5     
 Darío Osorio                MID   £5.4m    5      0       19      7       0.06     0.03     0.09     0     1     68      0.0%     2.5     2.4     
-Yéremy Pino Santos          MID   £5.5m    12     2       44      9       0.04     0.14     0.18     1     1     76      0.4%     6.8     4.2     
+Yéremy Pino Santos          MID   £5.5m    12     2       44      9       0.04     0.14     0.18     1     1     76      0.5%     6.8     4.2     
 Jesurun Rak-Sakyi           MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Ismaïla Sarr                MID   £6.2m    0      0       0       0       0        0        0        0     0     0       0.5%     0       1       
 Quinten Timber              MID   £4.9m    1      0       3       1       0        0        0        0     0     13      0.0%     2       2.6     
 Adam Wharton                MID   £5.3m    2      0       8       7       0        0.01     0.01     0     0     87      0.6%     3.5     3.1     
-Jean-Philippe Mateta        FWD   £6.3m    13     3       58      2       0.52     0.01     0.53     2     0     77      2.0%     5       3.8     
+Jean-Philippe Mateta        FWD   £6.3m    13     3       58      2       0.52     0.01     0.53     2     0     77      2.6%     5       3.8     
 Eddie Nketiah               FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       0.4%     0.5     1.7     
 Jørgen Strand Larsen        FWD   £5.9m    1      0       2       1       0        0        0        0     0     12      0.5%     4.2     3.3     
 Christantus Uche            FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
