@@ -1,6 +1,6 @@
 CHELSEA
 =================================================================================================================================================
-Updated: 2026-12-12 19:18:42
+Updated: 2026-12-13 08:00:00
 Gameweek: GW15
 Players: 37
 
@@ -8,7 +8,7 @@ PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG    
 -------------------------------------------------------------------------------------------------------------------------------------------------
 Dan Bentley                 GK    £3.9m    0      0       0       0       0        0        0        0     0     0       0.8%     0       0       
 Oliver Dovin                GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.6%     0       0       
-Carl Rushworth              GK    £4.5m    0      0       0       0       0        0        0        0     0     0       0.8%     2.6     2.8     
+Carl Rushworth              GK    £4.4m    0      0       0       0       0        0        0        0     0     0       0.8%     2.6     2.8     
 Ben Wilson                  GK    £4.4m    0      0       0       0       0        0        0        0     0     0       0.3%     0       0       
 Aurèle Amenda               DEF   £3.8m    0      0       0       0       0        0        0        0     0     0       0.4%     0       1       
 Jake Bidwell                DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
@@ -19,9 +19,9 @@ Liam Kitching               DEF   £4.0m    0      0       0       0       0    
 Joel Latibeaudiere          DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 Stephen Mfuni               DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.2%     3.2     3.9     
 Ethan Pinnock               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.1%     2.4     3.1     
-Bobby Thomas                DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       6.4%     2.6     3.8     
+Bobby Thomas                DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       6.4%     2.6     3.8     
 Luke Woolfenden             DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Milan van Ewijk             DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       6.1%     2.2     2.4     
+Milan van Ewijk             DEF   £3.8m    0      0       0       0       0        0        0        0     0     0       6.1%     2.2     2.4     
 Kai Andrews                 MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
 Raphael Borges Rodrigues    MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Josh Eccles                 MID   £4.7m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       

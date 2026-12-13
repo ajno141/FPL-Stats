@@ -1,6 +1,6 @@
 ASTON VILLA
 =================================================================================================================================================
-Updated: 2026-12-12 19:18:42
+Updated: 2026-12-13 08:00:00
 Gameweek: GW15
 Players: 37
 
@@ -34,12 +34,12 @@ George Hemmings             MID   £4.2m    0      0       0       0       0    
 Samuel Iling-Junior         MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Boubacar Kamara             MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.3%     1.4     3.2     
 Luka Lynch                  MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Johan Manzambi              MID   £6.3m    0      0       0       0       0        0        0        0     0     0       8.9%     2.6     4.8     
+Johan Manzambi              MID   £6.3m    0      0       0       0       0        0        0        0     0     0       8.8%     2.6     4.8     
 Ibrahim Mbaye               MID   £6.0m    0      0       0       0       0        0        0        0     0     0       0.1%     2.6     2.1     
 John McGinn                 MID   £5.4m    0      0       0       0       0        0        0        0     0     0       3.9%     1.2     3.6     
 Amadou Onana                MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Alysson Edward Franco da Rocha dos SantosMID   £5.0m    0      0       0       0       0        0        0        0     0     0       1.7%     3.4     3.5     
 Tammy Abraham               FWD   £5.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
-Nicolas Jackson             FWD   £7.1m    0      0       0       0       0        0        0        0     0     0       31.5%    1.4     4.7     
+Nicolas Jackson             FWD   £7.1m    0      0       0       0       0        0        0        0     0     0       31.3%    1.4     4.7     
 Brian Madjo                 FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       0.3%     2.8     2.5     
 Ollie Watkins               FWD   £7.8m    0      0       0       0       0        0        0        0     0     0       2.1%     0       0       

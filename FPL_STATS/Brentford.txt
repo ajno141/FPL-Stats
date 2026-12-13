@@ -1,6 +1,6 @@
 BRENTFORD
 =================================================================================================================================================
-Updated: 2026-12-12 19:18:42
+Updated: 2026-12-13 08:00:00
 Gameweek: GW15
 Players: 29
 
@@ -9,7 +9,7 @@ PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG    
 Ellery Balcombe             GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Caoimhín Kelleher           GK    £5.0m    11     3       41      0       0        0        0        0     0     90      6.1%     6.4     4.5     
 Hákon Rafn Valdimarsson     GK    £4.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Kristoffer Ajer             DEF   £4.6m    0      0       0       0       0        0        0        0     0     0       6.3%     4.8     4.7     
+Kristoffer Ajer             DEF   £4.7m    0      0       0       0       0        0        0        0     0     0       6.3%     4.8     4.7     
 Nathan Collins              DEF   £5.4m    0      0       0       0       0        0        0        0     0     0       0.7%     0       2.8     
 El Hadji Malick Diouf       DEF   £4.4m    1      0       3       2       0        0        0        0     0     14      0.1%     1       1       
 Benjamin Fredrick           DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
@@ -18,19 +18,19 @@ Aaron Hickey                DEF   £4.4m    0      0       0       0       0    
 Kim Ji-soo                  DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Michael Kayode              DEF   £4.5m    6      0       27      3       0.04     0.1      0.14     0     0     90      6.5%     5       3.9     
 Jannik Schuster             DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.3%     0       5.5     
-Sepp van den Berg           DEF   £4.9m    8      0       27      10      0        0        0        0     0     90      0.2%     5       4.3     
+Sepp van den Berg           DEF   £4.9m    8      0       27      10      0        0        0        0     0     90      0.3%     5       4.3     
 Jaidon Anthony              MID   £5.9m    10     2       33      10      0.9      0.06     0.96     1     0     90      0.3%     5.4     3.9     
 Mikkel Damsgaard            MID   £5.2m    3      0       26      10      0        0.57     0.57     0     0     86      0.3%     2.6     2.5     
 Josh Dasilva                MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Fábio Freitas Gouveia CarvalhoMID   £5.0m    1      0       7       0       0        0.44     0.44     0     0     3       0.0%     2.2     2.8     
 Vitaly Janelt               MID   £5.0m    3      0       9       5       0        0.01     0.01     0     0     90      1.4%     4       4.1     
 Mathias Jensen              MID   £5.4m    1      0       5       5       0        0.01     0.01     0     0     45      0.1%     1.6     2       
-Keane Lewis-Potter          MID   £5.6m    10     2       33      8       0.22     0.12     0.34     1     0     75      2.7%     6.6     4.8     
+Keane Lewis-Potter          MID   £5.6m    10     2       33      8       0.22     0.12     0.34     1     0     75      2.8%     6.6     4.8     
 Antoni Milambo              MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Gustavo Nunes Fernandes GomesMID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Dango Ouattara              MID   £6.2m    6      0       21      5       0.04     0.04     0.08     0     1     60      2.0%     7       4.1     
+Dango Ouattara              MID   £6.3m    6      0       21      5       0.04     0.04     0.08     0     1     60      2.1%     7       4.1     
 Mamadou Sangaré             MID   £5.2m    5      0       26      22      0.06     0.02     0.08     0     0     90      4.7%     2.6     3       
-Kevin Schade                MID   £5.9m    0      0       -4      2       0.06     0        0.06     0     0     29      7.9%     2       3.7     
+Kevin Schade                MID   £5.9m    0      0       -4      2       0.06     0        0.06     0     0     29      7.8%     2       3.7     
 Yehor Yarmoliuk             MID   £4.6m    4      0       23      5       0        0.06     0.06     0     1     45      0.4%     1.6     2       
 Kaye Furo                   FWD   £4.4m    0      0       0       0       0        0        0        0     0     0       0.5%     0       0       
 Igor Thiago Nascimento RodriguesFWD   £7.7m    2      0       6       6       0.53     0.03     0.56     0     0     90      7.2%     2.2     3.4     
