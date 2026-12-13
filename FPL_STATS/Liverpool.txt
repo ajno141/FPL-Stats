@@ -1,13 +1,13 @@
 LIVERPOOL
 =================================================================================================================================================
-Updated: 2026-12-13 08:00:00
+Updated: 2026-12-13 23:41:59
 Gameweek: GW15
 Players: 36
 
 PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG       xA       xGI      G     A     MIN     OWN      FORM    PPG     
 -------------------------------------------------------------------------------------------------------------------------------------------------
 David Button                GK    £3.9m    0      0       0       0       0        0        0        0     0     0       0.5%     0       0       
-Alex Palmer                 GK    £3.9m    0      0       0       0       0        0        0        0     0     0       3.0%     0       0       
+Alex Palmer                 GK    £3.9m    0      0       0       0       0        0        0        0     0     0       2.9%     0       0       
 Kjell Scherpen              GK    £4.3m    0      0       0       0       0        0        0        0     0     0       0.4%     0       1.8     
 Christian Walton            GK    £4.4m    0      0       2       0       0        0        0        0     0     90      0.5%     2       2       
 Kayne van Oevelen           GK    £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
@@ -38,7 +38,7 @@ Sam Szmodics                MID   £5.0m    0      0       0       0       0    
 Jack Taylor                 MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Chuba Akpom                 FWD   £4.9m    0      0       0       0       0        0        0        0     0     0       0.7%     0.2     1.4     
 Ali Al-Hamadi               FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Emersonn Correia da Silva   FWD   £5.3m    1      0       2       2       0        0        0        0     0     45      2.4%     2.2     3       
+Emersonn Correia da Silva   FWD   £5.3m    1      0       2       2       0        0        0        0     0     45      2.3%     2.2     3       
 Zian Flemming               FWD   £5.5m    1      0       10      4       0.15     0.01     0.16     0     0     45      0.1%     1.2     1.5     
 George Hirst                FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Sindre Walle Egeli          FWD   £4.3m    0      0       0       0       0        0        0        0     0     0       2.1%     0       1       
