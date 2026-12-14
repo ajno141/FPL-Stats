@@ -1,6 +1,6 @@
 MANCHESTER CITY
 =================================================================================================================================================
-Updated: 2026-12-13 23:41:59
+Updated: 2026-12-14 11:00:04
 Gameweek: GW15
 Players: 31
 
@@ -18,7 +18,7 @@ Nico Elvedi                 DEF   £4.5m    6      0       25      4       0    
 Gabriel Gudmundsson         DEF   £4.5m    8      2       31      7       0.09     0.02     0.11     0     0     90      0.2%     4.4     4.2     
 James Justin                DEF   £4.6m    6      0       24      6       0        0        0        0     0     90      3.2%     3.4     4.5     
 Jayden Lienou               DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Tarik Muharemović           DEF   £5.3m    8      0       24      11      0.31     0.02     0.33     0     0     90      12.4%    4.6     5.3     
+Tarik Muharemović           DEF   £5.3m    8      0       24      11      0.31     0.02     0.33     0     0     90      12.6%    4.6     5.3     
 Joe Rodon                   DEF   £4.2m    0      0       0       0       0        0        0        0     0     0       0.4%     0.4     2       
 Brenden Aaronson            MID   £5.1m    0      0       0       0       0        0        0        0     0     0       0.3%     2       1.8     
 Ethan Ampadu                MID   £5.3m    5      0       14      13      0        0.11     0.11     0     0     90      0.8%     4.8     3.7     
@@ -29,11 +29,11 @@ Wilfried Gnonto             MID   £5.0m    0      0       0       0       0    
 Ilia Gruev                  MID   £5.0m    1      0       3       2       0        0        0        0     0     10      0.0%     0.2     1       
 Jack Harrison               MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Daniel James                MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0.2     1.2     
-Sean Longstaff              MID   £4.8m    2      0       9       7       0.03     0.04     0.07     0     0     90      0.2%     5.2     3       
+Sean Longstaff              MID   £4.8m    2      0       9       7       0.03     0.04     0.07     0     0     90      0.3%     5.2     3       
 Noah Okafor                 MID   £5.7m    0      0       0       0       0        0        0        0     0     0       1.3%     4.2     3.8     
-Anton Stach                 MID   £5.9m    0      0       0       0       0        0        0        0     0     0       1.4%     0.8     2.8     
+Anton Stach                 MID   £5.9m    0      0       0       0       0        0        0        0     0     0       1.3%     0.8     2.8     
 Harry Wilson                MID   £6.1m    3      0       18      10      0.12     0.19     0.31     0     0     77      1.0%     1.8     1.6     
-Dominic Calvert-Lewin       FWD   £6.3m    2      0       7       3       0.54     0.01     0.55     0     0     90      26.4%    6.6     4.8     
+Dominic Calvert-Lewin       FWD   £6.4m    2      0       7       3       0.54     0.01     0.55     0     0     90      26.4%    6.6     4.8     
 Mateo Joseph Fernández-RegatilloFWD   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Lukas Nmecha                FWD   £5.2m    1      0       6       3       0        0        0        0     0     12      0.3%     1.4     1.5     
 Joël Piroe                  FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
