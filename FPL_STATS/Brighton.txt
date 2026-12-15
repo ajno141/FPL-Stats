@@ -1,23 +1,23 @@
 BRIGHTON
 =================================================================================================================================================
-Updated: 2026-12-14 11:00:04
+Updated: 2026-12-15 08:29:47
 Gameweek: GW15
 Players: 37
 
 PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG       xA       xGI      G     A     MIN     OWN      FORM    PPG     
 -------------------------------------------------------------------------------------------------------------------------------------------------
 Jason Steele                GK    £3.8m    0      0       0       0       0        0        0        0     0     0       3.0%     0       0       
-Bart Verbruggen             GK    £4.9m    2      0       6       0       0        0        0        0     0     90      27.5%    5       5.5     
+Bart Verbruggen             GK    £4.9m    2      0       6       0       0        0        0        0     0     90      27.6%    5       5.5     
 Olivier Boscagli            DEF   £4.5m    2      0       9       6       0.03     0.19     0.22     0     0     80      0.6%     1.8     4.1     
 Diego Coppola               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Maxim De Cuyper             DEF   £5.7m    2      0       11      4       0.23     0.13     0.36     0     0     90      53.2%    3.2     6.1     
+Maxim De Cuyper             DEF   £5.7m    2      0       11      4       0.23     0.13     0.36     0     0     90      53.3%    3.2     6.1     
 Lewis Dunk                  DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       1.0%     0.2     4.2     
 Jaouen Hadjam               DEF   £4.5m    1      0       5       3       0        0        0        0     0     9       0.0%     0.4     1.8     
 Ferdi Kadıoğlu              DEF   £4.3m    2      0       13      6       0        0.13     0.13     0     0     79      1.2%     4       4.1     
 João Pedro Loureiro da CostaDEF   £4.5m    1      0       7       3       0        0        0        0     0     10      0.1%     2.2     2.3     
 Pascal Struijk              DEF   £4.9m    3      0       12      14      0        0.01     0.01     0     0     90      0.1%     3       2.5     
 Michael Svoboda             DEF   £5.0m    1      0       3       0       0        0        0        0     0     1       0.1%     0.6     1.2     
-Luka Vušković               DEF   £5.5m    4      0       24      20      0        0.01     0.01     0     0     90      13.4%    3.8     5.9     
+Luka Vušković               DEF   £5.5m    4      0       24      20      0        0.01     0.01     0     0     90      13.6%    3.8     5.9     
 Mats Wieffer                DEF   £4.8m    3      0       4       10      0.02     0.01     0.03     0     0     90      0.1%     0.8     2       
 Igor Julio dos Santos de PauloDEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 José María Andrés Baixauli  MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     2       2.7     
@@ -25,7 +25,7 @@ Yasin Ayari                 MID   £5.3m    1      0       3       0       0    
 Femi Azeez                  MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     1       
 Facundo Buonanotte          MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Amario Cozier-Duberry       MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Pascal Groß                 MID   £6.3m    10     3       38      6       0.81     0.07     0.88     1     0     90      48.2%    4.4     6.1     
+Pascal Groß                 MID   £6.3m    10     3       38      6       0.81     0.07     0.88     1     0     90      48.4%    4.4     6.1     
 Diego Gómez Amarilla        MID   £5.0m    11     1       35      17      0.09     0.5      0.59     0     2     90      4.2%     4.4     4.9     
 Jack Hinshelwood            MID   £5.8m    2      0       2       2       0.63     0.21     0.84     0     0     72      0.5%     1.4     3.6     
 Harry Howell                MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
@@ -36,7 +36,7 @@ Matt O'Riley                MID   £5.4m    0      0       0       0       0    
 Nehemiah Oriola             MID   £4.3m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
 Ibrahim Osman               MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0.4     1       
 Tom Watson                  MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Malick Yalcouyé             MID   £4.3m    0      0       0       0       0        0        0        0     0     0       1.5%     0       2.5     
+Malick Yalcouyé             MID   £4.3m    0      0       0       0       0        0        0        0     0     0       1.4%     0       2.5     
 Zadok Yohanna               MID   £4.7m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 Promise David               FWD   £5.9m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0.5     
 Evan Ferguson               FWD   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       

@@ -1,6 +1,6 @@
 NEWCASTLE UNITED
 =================================================================================================================================================
-Updated: 2026-12-14 11:00:04
+Updated: 2026-12-15 08:29:47
 Gameweek: GW15
 Players: 33
 
@@ -12,7 +12,7 @@ Gerónimo Rulli              GK    £4.9m    0      0       0       0       0   
 Max Alleyne                 DEF   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Rayan Aït-Nouri             DEF   £5.1m    0      0       0       0       0        0        0        0     0     0       0.3%     0       0       
 Kaden Braithwaite           DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
-Marc Guéhi                  DEF   £5.9m    1      0       5       6       0        0.01     0.01     0     0     90      11.6%    3.2     3.8     
+Marc Guéhi                  DEF   £5.9m    1      0       5       6       0        0.01     0.01     0     0     90      11.5%    3.2     3.8     
 Joško Gvardiol              DEF   £5.5m    3      0       -1      2       0.09     0.2      0.29     0     1     90      17.5%    3.4     4.1     
 Abdukodir Khusanov          DEF   £5.3m    1      0       7       8       0        0.03     0.03     0     0     90      1.2%     2.8     2.9     
 Rico Lewis                  DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
@@ -23,10 +23,10 @@ Rúben dos Santos Gato Alves DiasDEF   £5.5m    0      0       1       6       
 Elliot Anderson             MID   £6.2m    8      3       32      7       0.03     0.54     0.57     0     1     90      3.5%     4.8     3.5     
 Allan Andrade Elias         MID   £6.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0.4     1       
 Ayyoub Bouaddi              MID   £5.5m    2      0       17      7       0.13     0.02     0.15     0     0     81      0.3%     2.8     1.9     
-Rayan Cherki                MID   £7.5m    1      0       4       0       0        0.01     0.01     0     0     8       19.5%    0.6     4.8     
+Rayan Cherki                MID   £7.5m    1      0       4       0       0        0.01     0.01     0     0     8       19.3%    0.6     4.8     
 Jérémy Doku                 MID   £7.4m    5      0       30      6       0        0.3      0.3      0     1     90      3.2%     3.2     3.7     
 Claudio Echeverri           MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Enzo Fernández              MID   £6.8m    4      0       22      15      0        0.14     0.14     0     0     90      4.0%     5       3.4     
+Enzo Fernández              MID   £6.8m    4      0       22      15      0        0.14     0.14     0     0     90      4.1%     5       3.4     
 Phil Foden                  MID   £6.8m    0      0       0       0       0        0        0        0     0     0       1.5%     0.8     2.3     
 Rodrigo 'Rodri' Hernandez CascanteMID   £6.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Mateo Kovačić               MID   £5.3m    0      0       0       0       0        0        0        0     0     0       0.1%     0.6     1.7     

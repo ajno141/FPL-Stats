@@ -1,6 +1,6 @@
 WOLVERHAMPTON WANDERERS
 =================================================================================================================================================
-Updated: 2026-12-14 11:00:04
+Updated: 2026-12-15 08:29:47
 Gameweek: GW15
 Players: 34
 
@@ -13,7 +13,7 @@ Omar Alderete               DEF   £4.8m    0      0       0       0       0    
 Daniel Ballard              DEF   £4.7m    0      0       0       0       0        0        0        0     0     0       0.8%     0       2.8     
 Kevin Danso                 DEF   £5.0m    1      0       10      7       0        0.02     0.02     0     0     90      0.1%     2.2     1.5     
 Leo Fuhr Hjelde             DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Trai Hume                   DEF   £4.1m    4      0       11      4       0.04     0.69     0.73     0     1     90      1.9%     5.4     3.9     
+Trai Hume                   DEF   £4.1m    4      0       11      4       0.04     0.69     0.73     0     1     90      2.0%     5.4     3.9     
 Jenson Jones                DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Reinildo Mandava            DEF   £4.4m    1      0       1       3       0        0.01     0.01     0     0     90      0.2%     3.8     2.9     
 Arthur Masuaku              DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
@@ -36,7 +36,7 @@ Chris Rigg                  MID   £4.7m    2      0       11      8       0    
 Noah Sadiki                 MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.2%     2.6     2.7     
 Chemsdine Talbi             MID   £5.2m    1      0       3       0       0        0        0        0     0     39      0.1%     2.2     1.9     
 Tymur Tutierov              MID   £4.6m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     1       
-Granit Xhaka                MID   £5.2m    0      0       0       0       0        0        0        0     0     0       1.7%     0       3.3     
+Granit Xhaka                MID   £5.2m    0      0       0       0       0        0        0        0     0     0       1.6%     0       3.3     
 Juan Angulo                 FWD   £4.4m    0      0       0       0       0        0        0        0     0     0       0.6%     0       1       
 Brian Brobbey               FWD   £5.6m    1      0       8       3       0        0.01     0.01     0     0     45      3.3%     0.2     3.7     
 Wilson Isidor               FWD   £5.3m    6      1       28      0       0.91     0        0.91     1     0     45      0.7%     4.6     3.2     
