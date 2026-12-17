@@ -1,6 +1,6 @@
 LIVERPOOL
 =================================================================================================================================================
-Updated: 2026-12-16 22:35:23
+Updated: 2026-12-17 02:47:09
 Gameweek: GW15
 Players: 36
 
@@ -22,7 +22,7 @@ Abdoul Ouattara             DEF   £4.0m    0      0       -5      5       0    
 Wes Burns                   MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Jack Clarke                 MID   £5.2m    1      0       5       1       0        0.2      0.2      0     0     17      0.1%     1.6     2.4     
 Julio Enciso                MID   £5.5m    2      0       10      2       0.11     0.11     0.22     0     0     72      1.0%     2.6     3.4     
-Abdul Fatawu                MID   £5.4m    2      0       12      5       0.25     0.41     0.66     0     0     90      0.1%     1.6     1.8     
+Abdul Fatawu                MID   £5.3m    2      0       12      5       0.25     0.41     0.66     0     0     90      0.1%     1.6     1.8     
 Cameron Humphreys           MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Saša Lukić                  MID   £4.9m    1      0       4       6       0        0        0        0     0     45      0.1%     2.2     2.4     
 Daizen Maeda                MID   £5.1m    0      0       0       0       0        0        0        0     0     0       0.2%     0.4     1.9     
@@ -33,7 +33,7 @@ Florentino Ibrain Morris LuísMID   £4.8m    2      0       9       1       0  
 Marcelino Núñez             MID   £4.7m    1      0       4       0       0        0.04     0.04     0     0     2       0.1%     0.2     2.3     
 Chiedozie Ogbene            MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Exequiel Palacios           MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     1.4     2.8     
-Jaden Philogene             MID   £5.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0.4     1.4     
+Jaden Philogene             MID   £5.3m    0      0       0       0       0        0        0        0     0     0       0.1%     0.4     1.4     
 Sam Szmodics                MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Jack Taylor                 MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Chuba Akpom                 FWD   £4.9m    0      0       0       0       0        0        0        0     0     0       0.6%     0.2     1.4     

@@ -1,6 +1,6 @@
 BRIGHTON
 =================================================================================================================================================
-Updated: 2026-12-16 22:35:23
+Updated: 2026-12-17 02:47:09
 Gameweek: GW15
 Players: 37
 
@@ -26,7 +26,7 @@ Femi Azeez                  MID   £5.5m    0      0       0       0       0    
 Facundo Buonanotte          MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Amario Cozier-Duberry       MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Pascal Groß                 MID   £6.3m    10     3       38      6       0.81     0.07     0.88     1     0     90      48.7%    4.4     6.1     
-Diego Gómez Amarilla        MID   £5.0m    11     1       35      17      0.09     0.5      0.59     0     2     90      4.3%     4.4     4.9     
+Diego Gómez Amarilla        MID   £5.0m    11     1       35      17      0.09     0.5      0.59     0     2     90      4.4%     4.4     4.9     
 Jack Hinshelwood            MID   £5.8m    2      0       2       2       0.63     0.21     0.84     0     0     72      0.5%     1.4     3.6     
 Harry Howell                MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Younes Ibrahim              MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       

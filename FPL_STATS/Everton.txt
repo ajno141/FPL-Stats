@@ -1,6 +1,6 @@
 EVERTON
 =================================================================================================================================================
-Updated: 2026-12-16 22:35:23
+Updated: 2026-12-17 02:47:09
 Gameweek: GW15
 Players: 26
 
@@ -13,7 +13,7 @@ Mark Travers                GK    £5.0m    0      0       0       0       0    
 Adam Aznou                  DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Jarrad Branthwaite          DEF   £5.5m    3      0       4       11      0        0.01     0.01     0     0     90      2.3%     3.6     4.4     
 Michael Keane               DEF   £4.6m    0      0       0       0       0        0        0        0     0     0       0.5%     1       1.1     
-Ainsley Maitland-Niles      DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.9%     0.4     4.7     
+Ainsley Maitland-Niles      DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.9%     0.4     4.7     
 Vitalii Mykolenko           DEF   £4.5m    1      0       6       5       0        0.02     0.02     0     0     90      2.2%     1.4     3.5     
 Jake O'Brien                DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.3%     3.2     3.2     
 Nathan Patterson            DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
