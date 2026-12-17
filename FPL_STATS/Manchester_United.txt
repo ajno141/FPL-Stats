@@ -1,6 +1,6 @@
 MANCHESTER UNITED
 =================================================================================================================================================
-Updated: 2026-12-17 02:47:09
+Updated: 2026-12-17 08:56:27
 Gameweek: GW15
 Players: 38
 
@@ -17,14 +17,14 @@ Conor Bradley               DEF   £4.9m    0      0       0       0       0    
 Luke Chambers               DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Jeremie Frimpong            DEF   £5.1m    0      0       4       0       0        0.33     0.33     0     0     10      1.1%     0.4     0.7     
 Joe Gomez                   DEF   £4.9m    5      0       17      4       0        0.01     0.01     0     0     79      0.1%     1.4     1.7     
-Jeremy Jacquet              DEF   £5.2m    8      0       22      10      0.16     0        0.16     0     0     90      7.9%     4.6     4.5     
+Jeremy Jacquet              DEF   £5.2m    8      0       22      10      0.16     0        0.16     0     0     90      8.0%     4.6     4.5     
 Milos Kerkez                DEF   £5.2m    7      1       30      8       0.08     0.01     0.09     0     0     90      1.7%     3.6     2.9     
 Giovanni Leoni              DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Wellity Lucky               DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Talla Ndiaye                DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Calvin Ramsay               DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Kostas Tsimikas             DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0.4     1.2     
-Virgil van Dijk             DEF   £6.5m    0      0       0       0       0        0        0        0     0     0       13.7%    2.6     4       
+Virgil van Dijk             DEF   £6.5m    0      0       0       0       0        0        0        0     0     0       13.6%    2.6     4       
 Stefan Bajčetić Maquieira   MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Bradley Barcola             MID   £8.0m    0      0       0       0       0        0        0        0     0     0       2.5%     2.4     3.1     
 Federico Chiesa             MID   £5.3m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
@@ -43,4 +43,4 @@ Endo Wataru                 MID   £4.8m    0      0       0       0       0    
 Florian Wirtz               MID   £8.1m    3      0       29      9       0.45     0.96     1.41     0     0     90      36.5%    7.2     5.5     
 Jayden Danns                FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
 Hugo Ekitiké                FWD   £7.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Alexander Isak              FWD   £9.3m    2      0       10      3       0.15     0        0.15     0     0     79      26.4%    2.6     5.3     
+Alexander Isak              FWD   £9.3m    2      0       10      3       0.15     0        0.15     0     0     79      26.3%    2.6     5.3     
