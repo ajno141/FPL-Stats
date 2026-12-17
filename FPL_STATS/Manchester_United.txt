@@ -1,6 +1,6 @@
 MANCHESTER UNITED
 =================================================================================================================================================
-Updated: 2026-12-17 15:40:10
+Updated: 2026-12-17 19:59:21
 Gameweek: GW15
 Players: 38
 
@@ -24,7 +24,7 @@ Wellity Lucky               DEF   £3.9m    0      0       0       0       0    
 Talla Ndiaye                DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Calvin Ramsay               DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Kostas Tsimikas             DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0.4     1.2     
-Virgil van Dijk             DEF   £6.5m    0      0       0       0       0        0        0        0     0     0       13.6%    2.6     4       
+Virgil van Dijk             DEF   £6.5m    0      0       0       0       0        0        0        0     0     0       13.5%    2.6     4       
 Stefan Bajčetić Maquieira   MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Bradley Barcola             MID   £8.0m    0      0       0       0       0        0        0        0     0     0       2.5%     2.4     3.1     
 Federico Chiesa             MID   £5.3m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       

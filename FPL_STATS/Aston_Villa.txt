@@ -1,6 +1,6 @@
 ASTON VILLA
 =================================================================================================================================================
-Updated: 2026-12-17 15:40:10
+Updated: 2026-12-17 19:59:21
 Gameweek: GW15
 Players: 37
 
@@ -28,7 +28,7 @@ Lamare Bogarde              MID   £4.8m    0      0       0       0       0    
 Emiliano Buendía Stati      MID   £5.7m    4      0       16      1       0        0.62     0.62     0     1     34      0.8%     2.6     3.2     
 Bradley Burrowes            MID   £4.3m    0      0       0       0       0        0        0        0     0     0       0.4%     0       0       
 Alejandro Garnacho Ferreyra MID   £5.6m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
-Joao Gomes                  MID   £5.5m    6      0       20      9       0.2      0.01     0.21     0     1     83      0.2%     5.4     3.6     
+Joao Gomes                  MID   £5.5m    6      0       20      9       0.2      0.01     0.21     0     1     83      0.1%     5.4     3.6     
 Leon Goretzka               MID   £5.9m    1      0       3       0       0        0        0        0     0     6       0.1%     1.2     1.9     
 George Hemmings             MID   £4.2m    0      0       0       0       0        0        0        0     0     0       0.6%     0       1.7     
 Samuel Iling-Junior         MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
@@ -40,6 +40,6 @@ John McGinn                 MID   £5.4m    6      0       36      9       0.01 
 Amadou Onana                MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Alysson Edward Franco da Rocha dos SantosMID   £5.0m    13     2       40      0       0.49     0        0.49     2     0     15      1.9%     6       4.1     
 Tammy Abraham               FWD   £5.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
-Nicolas Jackson             FWD   £7.1m    20     3       94      1       2.24     0.03     2.27     3     1     90      31.5%    5.4     5.8     
+Nicolas Jackson             FWD   £7.1m    20     3       94      1       2.24     0.03     2.27     3     1     90      31.6%    5.4     5.8     
 Brian Madjo                 FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       0.3%     2.8     2.5     
 Ollie Watkins               FWD   £7.8m    0      0       0       0       0        0        0        0     0     0       2.1%     0       0       

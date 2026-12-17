@@ -1,6 +1,6 @@
 BOURNEMOUTH
 =================================================================================================================================================
-Updated: 2026-12-17 15:40:10
+Updated: 2026-12-17 19:59:21
 Gameweek: GW15
 Players: 29
 
@@ -12,7 +12,7 @@ Fraser Forster              GK    £3.9m    0      0       0       0       0    
 Đorđe Petrović              GK    £4.5m    1      0       2       0       0        0        0        0     0     90      3.8%     3.4     3.1     
 Julián Araujo Zúñiga        DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Bafodé Diakité              DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0.4     1       
-James Hill                  DEF   £5.9m    8      0       15      14      0.58     0.01     0.59     1     0     90      11.5%    7       5.1     
+James Hill                  DEF   £5.9m    8      0       15      14      0.58     0.01     0.59     1     0     90      11.6%    7       5.1     
 Veljko Milosavljevic        DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 António João Pereira de Albuquerque Tavares da SilvaDEF   £5.2m    2      0       2       12      0.02     0.02     0.04     0     0     90      6.6%     4.8     4.3     
 Adam Smith                  DEF   £4.5m    1      0       -6      2       0        0.01     0.01     0     0     63      0.3%     3.2     2.6     
@@ -33,5 +33,5 @@ Marcus Tavernier            MID   £6.9m    2      0       13      6       0    
 Alex Tóth                   MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 Daniel Jebbison             FWD   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       
 Álvaro Rodríguez            FWD   £6.0m    0      0       0       0       0        0        0        0     0     0       0.2%     0.4     1       
-Francisco Evanilson de Lima BarbosaFWD   £6.7m    2      0       10      3       0.12     0.01     0.13     0     0     71      31.6%    3.8     5.3     
+Francisco Evanilson de Lima BarbosaFWD   £6.7m    2      0       10      3       0.12     0.01     0.13     0     0     71      31.7%    3.8     5.3     
 Enes Ünal                   FWD   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
