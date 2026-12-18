@@ -1,6 +1,6 @@
 LIVERPOOL
 =================================================================================================================================================
-Updated: 2026-12-18 08:48:16
+Updated: 2026-12-18 15:25:53
 Gameweek: GW15
 Players: 36
 
@@ -41,4 +41,4 @@ Ali Al-Hamadi               FWD   £5.0m    0      0       0       0       0    
 Emersonn Correia da Silva   FWD   £5.3m    1      0       2       2       0        0        0        0     0     45      2.3%     2.2     3       
 Zian Flemming               FWD   £5.4m    1      0       10      4       0.15     0.01     0.16     0     0     45      0.1%     1.2     1.5     
 George Hirst                FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Sindre Walle Egeli          FWD   £4.3m    0      0       0       0       0        0        0        0     0     0       2.1%     0       1       
+Sindre Walle Egeli          FWD   £4.3m    0      0       0       0       0        0        0        0     0     0       2.0%     0       1       
