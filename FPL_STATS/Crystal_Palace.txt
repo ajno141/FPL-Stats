@@ -1,6 +1,6 @@
 CRYSTAL PALACE
 =================================================================================================================================================
-Updated: 2026-12-18 15:25:53
+Updated: 2026-12-18 23:27:32
 Gameweek: GW15
 Players: 36
 
@@ -28,7 +28,7 @@ Romain Esse                 MID   £5.0m    0      0       0       0       0    
 Matheus França de Oliveira  MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Zavier Gozo                 MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     1       
 Evann Guessand              MID   £5.3m    0      0       0       0       0        0        0        0     0     0       0.0%     1       1.8     
-Will Hughes                 MID   £4.2m    0      0       0       0       0        0        0        0     0     0       4.8%     0.2     1       
+Will Hughes                 MID   £4.2m    0      0       0       0       0        0        0        0     0     0       4.7%     0.2     1       
 Daichi Kamada               MID   £5.0m    3      0       19      15      0        0.01     0.01     0     0     90      0.4%     2.6     3.3     
 Jefferson Lerma Solís       MID   £4.8m    1      0       3       1       0        0        0        0     0     13      0.1%     1.6     2       
 Dwight McNeil               MID   £5.2m    1      0       3       0       0        0        0        0     0     4       0.1%     1.4     1.4     
@@ -38,7 +38,7 @@ Jesurun Rak-Sakyi           MID   £4.9m    0      0       0       0       0    
 Ismaïla Sarr                MID   £6.1m    0      0       0       0       0        0        0        0     0     0       0.5%     0       1       
 Quinten Timber              MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     1.6     2.6     
 Adam Wharton                MID   £5.3m    2      0       11      8       0        0.01     0.01     0     0     90      0.6%     3.2     3       
-Jean-Philippe Mateta        FWD   £6.4m    13     3       55      5       1.73     0        1.73     2     0     90      3.4%     6.6     5.1     
+Jean-Philippe Mateta        FWD   £6.4m    13     3       55      5       1.73     0        1.73     2     0     90      3.6%     6.6     5.1     
 Eddie Nketiah               FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       0.3%     0.4     1.7     
 Jørgen Strand Larsen        FWD   £5.9m    0      0       0       0       0        0        0        0     0     0       0.4%     3.4     3.3     
 Christantus Uche            FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
