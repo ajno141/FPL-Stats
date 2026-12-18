@@ -1,6 +1,6 @@
 CRYSTAL PALACE
 =================================================================================================================================================
-Updated: 2026-12-18 02:39:25
+Updated: 2026-12-18 08:48:16
 Gameweek: GW15
 Players: 36
 
@@ -16,7 +16,7 @@ Ben Chilwell                DEF   £4.3m    2      0       12      8       0    
 Axel Disasi                 DEF   £4.4m    4      0       13      17      0        0        0        0     0     90      0.1%     2.4     2.2     
 Anan Khalaili               DEF   £4.9m    1      0       -2      5       0        0        0        0     0     18      0.2%     0.4     1.7     
 Oscar Mingueza              DEF   £4.2m    6      0       21      3       0.07     0.01     0.08     0     0     71      0.0%     1.6     1.6     
-Tyrick Mitchell             DEF   £4.2m    0      0       0       0       0        0        0        0     0     0       3.0%     0.6     2.8     
+Tyrick Mitchell             DEF   £4.2m    0      0       0       0       0        0        0        0     0     0       2.9%     0.6     2.8     
 Chadi Riad Dnanou           DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 Chris Richards              DEF   £4.8m    2      0       10      8       0        0        0        0     0     90      0.5%     2.2     2.5     
 Borna Sosa                  DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       

@@ -1,6 +1,6 @@
 MANCHESTER CITY
 =================================================================================================================================================
-Updated: 2026-12-18 02:39:25
+Updated: 2026-12-18 08:48:16
 Gameweek: GW15
 Players: 31
 
@@ -12,13 +12,13 @@ James Trafford              GK    £5.2m    11     3       44      0       0    
 Michael Zetterer            GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.6%     0       0       
 Melvin Bard                 DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     1       1.4     
 Jaka Bijol                  DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.5%     0.2     3.7     
-Jayden Bogle                DEF   £4.9m    6      0       28      4       0.02     0.16     0.18     0     0     90      11.9%    3.4     5.4     
+Jayden Bogle                DEF   £4.9m    6      0       28      4       0.02     0.16     0.18     0     0     90      12.0%    3.4     5.4     
 Sebastiaan Bornauw          DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Nico Elvedi                 DEF   £4.5m    6      0       25      4       0        0.01     0.01     0     0     90      0.5%     5.4     4.1     
 Gabriel Gudmundsson         DEF   £4.5m    8      2       31      7       0.09     0.02     0.11     0     0     90      0.2%     4.4     4.2     
 James Justin                DEF   £4.6m    6      0       24      6       0        0        0        0     0     90      3.3%     3.4     4.5     
 Jayden Lienou               DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Tarik Muharemović           DEF   £5.4m    8      0       24      11      0.31     0.02     0.33     0     0     90      13.6%    4.6     5.3     
+Tarik Muharemović           DEF   £5.4m    8      0       24      11      0.31     0.02     0.33     0     0     90      13.7%    4.6     5.3     
 Joe Rodon                   DEF   £4.2m    0      0       0       0       0        0        0        0     0     0       0.4%     0.4     2       
 Brenden Aaronson            MID   £5.1m    0      0       0       0       0        0        0        0     0     0       0.3%     2       1.8     
 Ethan Ampadu                MID   £5.3m    5      0       14      13      0        0.11     0.11     0     0     90      0.8%     4.8     3.7     
