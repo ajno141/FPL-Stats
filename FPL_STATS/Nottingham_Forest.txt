@@ -1,6 +1,6 @@
 NOTTINGHAM FOREST
 =================================================================================================================================================
-Updated: 2026-12-17 23:30:13
+Updated: 2026-12-18 02:39:25
 Gameweek: GW15
 Players: 35
 
@@ -36,7 +36,7 @@ Mason Mount                 MID   £5.4m    2      0       18      7       0.08 
 Andrey Nascimento dos SantosMID   £4.6m    2      0       18      6       0        0.02     0.02     0     0     71      0.4%     1.4     1.7     
 Marcus Rashford             MID   £6.8m    4      0       20      0       0.16     0.58     0.74     0     1     45      0.9%     0.8     2.1     
 Matheus Santos Carneiro da CunhaMID   £7.8m    0      0       0       0       0        0        0        0     0     0       6.0%     3.4     4.4     
-Youri Tielemans             MID   £5.6m    2      0       23      9       0.1      0.05     0.15     0     0     62      1.1%     3       3.3     
+Youri Tielemans             MID   £5.6m    2      0       23      9       0.1      0.05     0.15     0     0     62      1.0%     3       3.3     
 Manuel Ugarte Ribeiro       MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Chido Obi                   FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.6%     0       0       
 Benjamin Sesko              FWD   £6.8m    0      0       0       0       0        0        0        0     0     0       0.9%     0       2       
