@@ -1,6 +1,6 @@
 BRIGHTON
 =================================================================================================================================================
-Updated: 2026-12-19 18:44:14
+Updated: 2026-12-19 21:44:04
 Gameweek: GW16
 Players: 37
 
@@ -21,7 +21,7 @@ Luka Vušković               DEF   £5.6m    0      0       0       0       0  
 Mats Wieffer                DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0.7     2       
 Igor Julio dos Santos de PauloDEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 José María Andrés Baixauli  MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     1.7     2.7     
-Yasin Ayari                 MID   £5.3m    0      0       0       0       0        0        0        0     0     0       1.7%     1.7     4       
+Yasin Ayari                 MID   £5.3m    0      0       0       0       0        0        0        0     0     0       1.6%     1.7     4       
 Femi Azeez                  MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     1       
 Facundo Buonanotte          MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Amario Cozier-Duberry       MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
