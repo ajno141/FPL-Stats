@@ -1,6 +1,6 @@
 TOTTENHAM HOTSPUR
 =================================================================================================================================================
-Updated: 2026-12-19 14:30:47
+Updated: 2026-12-19 18:44:14
 Gameweek: GW16
 Players: 31
 
@@ -15,7 +15,7 @@ Tyler Bindon                DEF   £4.0m    0      0       0       0       0    
 Murillo Costa dos Santos    DEF   £5.5m    0      0       0       0       0        0        0        0     0     0       1.8%     3       3.5     
 Ousmane Diomande            DEF   £5.3m    0      0       0       0       0        0        0        0     0     0       0.5%     1.8     2.6     
 Nikola Milenković           DEF   £5.4m    0      0       0       0       0        0        0        0     0     0       0.7%     0.3     2       
-Daniel Muñoz Mejía          DEF   £5.2m    0      0       0       0       0        0        0        0     0     0       3.8%     2.5     2.3     
+Daniel Muñoz Mejía          DEF   £5.2m    0      0       0       0       0        0        0        0     0     0       3.7%     2.5     2.3     
 Luca Netz                   DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0.3     0.9     
 Jair Paula da Cunha Filho   DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.3%     2.2     2.9     
 Omar Richards               DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
