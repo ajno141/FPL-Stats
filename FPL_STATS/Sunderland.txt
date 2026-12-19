@@ -1,6 +1,6 @@
 SUNDERLAND
 =================================================================================================================================================
-Updated: 2026-12-18 23:27:32
+Updated: 2026-12-19 02:30:14
 Gameweek: GW15
 Players: 35
 
@@ -22,7 +22,7 @@ Leo Shahar                  DEF   £4.0m    0      0       0       0       0    
 Malick Thiaw                DEF   £4.9m    8      0       31      10      0        0.1      0.1      0     0     90      2.2%     6       3.4     
 Joelinton Cássio Apolinário de LiraMID   £5.4m    6      0       19      11      0.02     0.07     0.09     0     1     60      0.0%     1.4     2.2     
 Aladji Bamba                MID   £4.7m    1      0       5       1       0        0.04     0.04     0     0     29      0.1%     0.6     1       
-Harvey Barnes               MID   £6.5m    3      0       9       6       0.02     0.16     0.18     0     0     75      23.3%    7.2     5.3     
+Harvey Barnes               MID   £6.5m    3      0       9       6       0.02     0.16     0.18     0     0     75      23.2%    7.2     5.3     
 Anthony Elanga              MID   £6.0m    0      0       0       0       0        0        0        0     0     0       2.1%     2.4     3.4     
 Nico González Iglesias      MID   £5.5m    5      0       15      12      0        0.17     0.17     0     0     90      0.2%     1.4     2.8     
 Lewis Miley                 MID   £5.5m    2      0       5       6       0        0        0        0     0     90      0.1%     2.4     2.2     
@@ -37,7 +37,7 @@ Joe Willock                 MID   £5.0m    0      0       0       0       0    
 Afner Bernardinho Cá        FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Matias Fernandez-Pardo      FWD   £5.8m    13     3       67      4       0.74     0.15     0.89     2     0     75      0.2%     2.8     2.8     
 Sean Neave                  FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.3%     0       0       
-William Osula               FWD   £5.8m    1      0       2       0       0.07     0        0.07     0     0     14      0.5%     2.2     2.6     
+William Osula               FWD   £5.8m    1      0       2       0       0.07     0        0.07     0     0     14      0.4%     2.2     2.6     
 Vakhtang Salia              FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
 Yoane Wissa                 FWD   £5.7m    1      0       3       0       0        0        0        0     0     2       6.0%     0.6     1.8     
 Nick Woltemade              FWD   £5.9m    0      0       0       0       0        0        0        0     0     0       0.4%     0       4       

@@ -1,6 +1,6 @@
 MANCHESTER UNITED
 =================================================================================================================================================
-Updated: 2026-12-18 23:27:32
+Updated: 2026-12-19 02:30:14
 Gameweek: GW15
 Players: 38
 
@@ -24,7 +24,7 @@ Wellity Lucky               DEF   £3.9m    0      0       0       0       0    
 Talla Ndiaye                DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Calvin Ramsay               DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Kostas Tsimikas             DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0.4     1.2     
-Virgil van Dijk             DEF   £6.5m    0      0       0       0       0        0        0        0     0     0       13.0%    2.6     4       
+Virgil van Dijk             DEF   £6.4m    0      0       0       0       0        0        0        0     0     0       13.0%    2.6     4       
 Stefan Bajčetić Maquieira   MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Bradley Barcola             MID   £8.0m    0      0       0       0       0        0        0        0     0     0       2.5%     2.4     3.1     
 Federico Chiesa             MID   £5.3m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
@@ -36,11 +36,11 @@ Lewis Koumas                MID   £4.9m    1      0       2       1       0.37 
 Alexis Mac Allister         MID   £5.4m    0      0       0       0       0        0        0        0     0     0       1.1%     2       2.6     
 James McConnell             MID   £4.3m    0      0       0       0       0        0        0        0     0     0       0.2%     0.2     1       
 Victor Munoz                MID   £6.4m    3      0       2       2       0.29     0.01     0.3      0     0     62      0.6%     3.2     3.1     
-Rio Ngumoha                 MID   £5.7m    1      0       6       3       0        0.02     0.02     0     0     27      0.8%     3.6     2.1     
+Rio Ngumoha                 MID   £5.7m    1      0       6       3       0        0.02     0.02     0     0     27      0.7%     3.6     2.1     
 Trey Nyoni                  MID   £4.8m    5      0       16      16      0.04     0.04     0.08     0     0     90      0.1%     1.6     1.2     
 Dominik Szoboszlai          MID   £6.9m    3      0       12      7       0.53     0.13     0.66     0     0     90      17.3%    5.2     4.2     
 Endo Wataru                 MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Florian Wirtz               MID   £8.1m    3      0       29      9       0.45     0.96     1.41     0     0     90      36.7%    7.2     5.5     
 Jayden Danns                FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
 Hugo Ekitiké                FWD   £7.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Alexander Isak              FWD   £9.3m    2      0       10      3       0.15     0        0.15     0     0     79      25.3%    2.6     5.3     
+Alexander Isak              FWD   £9.3m    2      0       10      3       0.15     0        0.15     0     0     79      25.2%    2.6     5.3     
