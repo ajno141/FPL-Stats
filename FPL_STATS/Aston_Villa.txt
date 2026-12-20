@@ -1,6 +1,6 @@
 ASTON VILLA
 =================================================================================================================================================
-Updated: 2026-12-19 21:44:04
+Updated: 2026-12-20 00:06:17
 Gameweek: GW16
 Players: 37
 
@@ -36,7 +36,7 @@ Boubacar Kamara             MID   £5.0m    0      0       0       0       0    
 Luka Lynch                  MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Johan Manzambi              MID   £6.2m    0      0       0       0       0        0        0        0     0     0       8.2%     4       5.3     
 Ibrahim Mbaye               MID   £6.0m    0      0       0       0       0        0        0        0     0     0       0.1%     2.7     2.2     
-John McGinn                 MID   £5.4m    0      0       0       0       0        0        0        0     0     0       3.5%     2       3.7     
+John McGinn                 MID   £5.3m    0      0       0       0       0        0        0        0     0     0       3.5%     2       3.7     
 Amadou Onana                MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Alysson Edward Franco da Rocha dos SantosMID   £5.0m    0      0       0       0       0        0        0        0     0     0       2.0%     5       4.1     
 Tammy Abraham               FWD   £5.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
