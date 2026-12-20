@@ -1,6 +1,6 @@
 LIVERPOOL
 =================================================================================================================================================
-Updated: 2026-12-20 04:51:09
+Updated: 2026-12-20 10:29:12
 Gameweek: GW16
 Players: 36
 
@@ -12,7 +12,7 @@ Kjell Scherpen              GK    £4.3m    0      0       0       0       0    
 Christian Walton            GK    £4.4m    0      0       0       0       0        0        0        0     0     0       0.5%     1.7     2       
 Kayne van Oevelen           GK    £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Leif Davis                  DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       5.2%     2.2     2.7     
-Issa Diop                   DEF   £3.8m    0      0       0       0       0        0        0        0     0     0       8.3%     0.7     1.7     
+Issa Diop                   DEF   £3.8m    0      0       0       0       0        0        0        0     0     0       8.2%     0.7     1.7     
 Darnell Furlong             DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.4%     0.2     1       
 Jacob Greaves               DEF   £3.8m    0      0       0       0       0        0        0        0     0     0       1.1%     0.5     0.9     
 Ben Johnson                 DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       

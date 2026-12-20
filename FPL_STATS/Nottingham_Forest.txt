@@ -1,6 +1,6 @@
 NOTTINGHAM FOREST
 =================================================================================================================================================
-Updated: 2026-12-20 04:51:09
+Updated: 2026-12-20 10:29:12
 Gameweek: GW16
 Players: 35
 
@@ -18,7 +18,7 @@ Ayden Heaven                DEF   £4.2m    0      0       0       0       0    
 Harry Maguire               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       3.8%     0.8     1.5     
 Lisandro Martínez           DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.8%     0.2     0.9     
 Noussair Mazraoui           DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.3%     0.2     1.4     
-Luke Shaw                   DEF   £4.2m    0      0       0       0       0        0        0        0     0     0       2.8%     1.5     2.3     
+Luke Shaw                   DEF   £4.2m    0      0       0       0       0        0        0        0     0     0       2.7%     1.5     2.3     
 Leny Yoro                   DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.4%     -0.2    1.1     
 Matthijs de Ligt            DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     1.2     2.3     
 Carlos Baleba               MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0       2       

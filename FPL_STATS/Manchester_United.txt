@@ -1,6 +1,6 @@
 MANCHESTER UNITED
 =================================================================================================================================================
-Updated: 2026-12-20 04:51:09
+Updated: 2026-12-20 10:29:12
 Gameweek: GW16
 Players: 38
 
@@ -12,7 +12,7 @@ Vitezslav Jaros             GK    £4.0m    0      0       0       0       0    
 Giorgi Mamardashvili        GK    £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Armin Pecsi                 GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Freddie Woodman             GK    £3.9m    0      0       0       0       0        0        0        0     0     0       0.8%     0       0       
-Ronald Araujo               DEF   £5.5m    1      0       5       7       0        0.01     0.01     0     0     90      5.5%     3.3     4       
+Ronald Araujo               DEF   £5.5m    1      0       5       7       0        0.01     0.01     0     0     90      5.4%     3.3     4       
 Conor Bradley               DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Luke Chambers               DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Jeremie Frimpong            DEF   £5.1m    1      0       2       2       0.05     0.01     0.06     0     0     12      1.1%     0.5     0.7     
@@ -40,7 +40,7 @@ Rio Ngumoha                 MID   £5.7m    1      0       3       0       0    
 Trey Nyoni                  MID   £4.8m    4      0       15      15      0        0.05     0.05     0     0     90      0.1%     2       1.4     
 Dominik Szoboszlai          MID   £6.9m    2      0       15      4       0.01     0.09     0.1      0     0     77      17.1%    4.7     4.1     
 Endo Wataru                 MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Florian Wirtz               MID   £8.1m    6      1       25      7       0.24     0.14     0.38     0     1     90      37.0%    7       5.5     
+Florian Wirtz               MID   £8.1m    6      1       28      7       0.24     0.14     0.38     0     1     90      37.0%    7       5.5     
 Jayden Danns                FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
 Hugo Ekitiké                FWD   £7.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Alexander Isak              FWD   £9.2m    2      0       9       1       0.56     0.01     0.57     0     0     76      24.4%    2.5     5.1     
+Alexander Isak              FWD   £9.2m    2      0       6       1       0.51     0.01     0.52     0     0     76      24.3%    2.5     5.1     
