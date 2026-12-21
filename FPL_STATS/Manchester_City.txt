@@ -1,6 +1,6 @@
 MANCHESTER CITY
 =================================================================================================================================================
-Updated: 2026-12-21 17:28:41
+Updated: 2026-12-21 23:46:36
 Gameweek: GW16
 Players: 31
 
@@ -18,7 +18,7 @@ Nico Elvedi                 DEF   £4.5m    5      0       25      7       0.09 
 Gabriel Gudmundsson         DEF   £4.5m    6      0       20      2       0        0.01     0.01     0     0     61      0.2%     5.4     4.3     
 James Justin                DEF   £4.6m    6      0       25      4       0        0.03     0.03     0     0     61      3.1%     3.8     4.6     
 Jayden Lienou               DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Tarik Muharemović           DEF   £5.4m    6      0       23      5       0.02     0.08     0.1      0     0     90      15.0%    5.4     5.3     
+Tarik Muharemović           DEF   £5.4m    6      0       23      5       0.02     0.08     0.1      0     0     90      15.1%    5.4     5.3     
 Joe Rodon                   DEF   £4.2m    0      0       0       0       0        0        0        0     0     0       0.4%     0.2     2       
 Brenden Aaronson            MID   £5.1m    0      0       0       0       0        0        0        0     0     0       0.3%     0.6     1.8     
 Ethan Ampadu                MID   £5.3m    2      0       13      7       0.02     0.22     0.24     0     0     90      0.7%     3.8     3.6     
@@ -33,7 +33,7 @@ Sean Longstaff              MID   £4.8m    2      0       9       4       0    
 Noah Okafor                 MID   £5.6m    0      0       0       0       0        0        0        0     0     0       0.7%     1.2     3.8     
 Anton Stach                 MID   £5.9m    1      0       1       0       0.08     0        0.08     0     0     28      1.3%     0.8     2.7     
 Harry Wilson                MID   £6.1m    6      0       24      5       0.2      0.78     0.98     0     1     87      1.1%     2.2     1.9     
-Dominic Calvert-Lewin       FWD   £6.5m    11     3       54      3       2.56     0.01     2.57     2     0     90      28.1%    7       5.2     
+Dominic Calvert-Lewin       FWD   £6.5m    11     3       54      3       2.56     0.01     2.57     2     0     90      28.3%    7       5.2     
 Mateo Joseph Fernández-RegatilloFWD   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Lukas Nmecha                FWD   £5.2m    1      0       3       0       0        0        0        0     0     2       0.3%     1.6     1.5     
 Joël Piroe                  FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
