@@ -1,6 +1,6 @@
 ARSENAL
 =================================================================================================================================================
-Updated: 2026-12-20 22:49:59
+Updated: 2026-12-21 01:37:23
 Gameweek: GW16
 Players: 29
 
@@ -9,7 +9,7 @@ PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG    
 Kepa Arrizabalaga Revuelta  GK    £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0.2     1       
 Illan Meslier               GK    £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 David Raya Martín           GK    £6.2m    2      0       13      0       0        0        0        0     0     90      42.7%    2       4.5     
-Riccardo Calafiori          DEF   £5.6m    0      0       0       0       0        0        0        0     0     0       39.7%    1.3     4.6     
+Riccardo Calafiori          DEF   £5.6m    0      0       0       0       0        0        0        0     0     0       39.6%    1.3     4.6     
 Piero Hincapié              DEF   £5.2m    7      0       24      7       0.14     0.05     0.19     1     0     90      0.7%     2       1.7     
 Ezri Konsa Ngoyo            DEF   £4.6m    1      0       8       4       0.01     0        0.01     0     0     90      16.9%    1       4.8     
 Cristhian Mosquera          DEF   £5.0m    0      0       0       0       0        0        0        0     0     0       1.0%     0       6       
@@ -27,11 +27,11 @@ Gabriel Martinelli Silva    MID   £6.3m    0      0       0       0       0    
 Mikel Merino Zazón          MID   £5.6m    1      0       4       2       0        0        0        0     0     7       0.3%     1.5     1.3     
 Reiss Nelson                MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Ethan Nwaneri               MID   £5.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Declan Rice                 MID   £7.4m    4      0       15      12      0        0.03     0.03     0     0     90      11.7%    2.8     4.5     
+Declan Rice                 MID   £7.4m    4      0       15      12      0        0.03     0.03     0     0     90      11.6%    2.8     4.5     
 Bukayo Saka                 MID   £9.4m    0      0       0       0       0        0        0        0     0     0       4.6%     0       5.3     
 Christos Tzolis             MID   £6.0m    6      0       26      4       0.05     0.05     0.1      1     0     90      3.5%     3       3.3     
 Martín Zubimendi Ibáñez     MID   £5.2m    1      0       3       0       0        0.01     0.01     0     0     7       0.4%     0.2     1       
-Martin Ødegaard             MID   £6.7m    2      0       15      2       0        0.07     0.07     0     0     82      19.7%    4.5     4.8     
+Martin Ødegaard             MID   £6.8m    2      0       15      2       0        0.07     0.07     0     0     82      19.7%    4.5     4.8     
 Gabriel Fernando de Jesus   FWD   £5.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Viktor Gyökeres             FWD   £6.9m    0      0       0       0       0        0        0        0     0     0       2.8%     0.8     1.3     
-Kai Havertz                 FWD   £7.4m    8      2       38      4       0.64     0.04     0.68     1     0     90      6.4%     5       4.1     
+Kai Havertz                 FWD   £7.4m    8      2       38      4       0.64     0.04     0.68     1     0     90      6.5%     5       4.1     

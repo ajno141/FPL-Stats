@@ -1,6 +1,6 @@
 LIVERPOOL
 =================================================================================================================================================
-Updated: 2026-12-20 22:49:59
+Updated: 2026-12-21 01:37:23
 Gameweek: GW16
 Players: 36
 
@@ -32,7 +32,7 @@ Anis Mehmeti                MID   £4.7m    1      0       2       1       0.1  
 Florentino Ibrain Morris LuísMID   £4.8m    4      0       13      14      0        0.02     0.02     0     0     79      0.1%     3       2.9     
 Marcelino Núñez             MID   £4.7m    1      0       3       0       0        0        0        0     0     10      0.1%     0.3     2       
 Chiedozie Ogbene            MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Exequiel Palacios           MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     1.2     2.8     
+Exequiel Palacios           MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     1.2     2.8     
 Jaden Philogene             MID   £5.3m    0      0       0       0       0        0        0        0     0     0       0.1%     0.3     1.4     
 Sam Szmodics                MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Jack Taylor                 MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       

@@ -1,6 +1,6 @@
 BOURNEMOUTH
 =================================================================================================================================================
-Updated: 2026-12-20 22:49:59
+Updated: 2026-12-21 01:37:23
 Gameweek: GW16
 Players: 29
 
@@ -33,5 +33,5 @@ Marcus Tavernier            MID   £6.9m    3      0       16      4       0.11 
 Alex Tóth                   MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 Daniel Jebbison             FWD   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       
 Álvaro Rodríguez            FWD   £6.0m    0      0       0       0       0        0        0        0     0     0       0.2%     0.3     1       
-Francisco Evanilson de Lima BarbosaFWD   £6.8m    2      0       8       4       0.04     0.04     0.08     0     0     64      32.1%    3.5     5.1     
+Francisco Evanilson de Lima BarbosaFWD   £6.8m    2      0       8       4       0.04     0.04     0.08     0     0     64      32.0%    3.5     5.1     
 Enes Ünal                   FWD   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
