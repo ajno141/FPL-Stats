@@ -1,6 +1,6 @@
 MANCHESTER CITY
 =================================================================================================================================================
-Updated: 2026-12-21 07:53:19
+Updated: 2026-12-21 17:28:41
 Gameweek: GW16
 Players: 31
 
@@ -8,32 +8,32 @@ PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG    
 -------------------------------------------------------------------------------------------------------------------------------------------------
 Alex Cairns                 GK    £3.9m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
 Lucas Estella Perri         GK    £4.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
-James Trafford              GK    £5.2m    6      0       25      0       0        0        0        0     0     90      11.2%    4.8     5.2     
+James Trafford              GK    £5.2m    6      0       25      0       0        0        0        0     0     90      11.2%    5.4     5.2     
 Michael Zetterer            GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.6%     0       0       
 Melvin Bard                 DEF   £4.5m    1      0       7       2       0        0.3      0.3      0     0     28      0.0%     1       1.3     
 Jaka Bijol                  DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.5%     0.2     3.7     
 Jayden Bogle                DEF   £4.9m    7      1       28      6       0.3      0.14     0.44     0     0     90      12.3%    4       5.5     
 Sebastiaan Bornauw          DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Nico Elvedi                 DEF   £4.5m    5      0       25      7       0.09     0.01     0.1      0     0     90      0.7%     5.3     4.1     
-Gabriel Gudmundsson         DEF   £4.5m    6      0       20      2       0        0.01     0.01     0     0     61      0.2%     4.7     4.3     
+Nico Elvedi                 DEF   £4.5m    5      0       25      7       0.09     0.01     0.1      0     0     90      0.7%     5.6     4.1     
+Gabriel Gudmundsson         DEF   £4.5m    6      0       20      2       0        0.01     0.01     0     0     61      0.2%     5.4     4.3     
 James Justin                DEF   £4.6m    6      0       25      4       0        0.03     0.03     0     0     61      3.1%     3.8     4.6     
 Jayden Lienou               DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Tarik Muharemović           DEF   £5.4m    6      0       23      5       0.02     0.08     0.1      0     0     90      14.9%    4.8     5.3     
-Joe Rodon                   DEF   £4.2m    0      0       0       0       0        0        0        0     0     0       0.4%     0.3     2       
-Brenden Aaronson            MID   £5.1m    0      0       0       0       0        0        0        0     0     0       0.3%     1.7     1.8     
-Ethan Ampadu                MID   £5.3m    2      0       13      7       0.02     0.22     0.24     0     0     90      0.8%     4.3     3.6     
-Tanaka Ao                   MID   £4.9m    3      0       16      7       0.08     0.03     0.11     0     0     61      0.3%     2.3     2.7     
+Tarik Muharemović           DEF   £5.4m    6      0       23      5       0.02     0.08     0.1      0     0     90      15.0%    5.4     5.3     
+Joe Rodon                   DEF   £4.2m    0      0       0       0       0        0        0        0     0     0       0.4%     0.2     2       
+Brenden Aaronson            MID   £5.1m    0      0       0       0       0        0        0        0     0     0       0.3%     0.6     1.8     
+Ethan Ampadu                MID   £5.3m    2      0       13      7       0.02     0.22     0.24     0     0     90      0.7%     3.8     3.6     
+Tanaka Ao                   MID   £4.9m    3      0       16      7       0.08     0.03     0.11     0     0     61      0.3%     2.4     2.7     
 Jean-Mattéo Bahoya          MID   £4.8m    1      0       3       1       0        0        0        0     0     1       0.0%     0.2     1       
 Alfie Cresswell             MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Wilfried Gnonto             MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Ilia Gruev                  MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     1       
 Jack Harrison               MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Daniel James                MID   £4.9m    11     2       36      2       0.58     0.55     1.13     1     1     28      0.1%     2       2.8     
-Sean Longstaff              MID   £4.8m    2      0       9       4       0        0.05     0.05     0     0     90      0.3%     4.7     2.9     
-Noah Okafor                 MID   £5.6m    0      0       0       0       0        0        0        0     0     0       0.8%     3.5     3.8     
+Daniel James                MID   £4.9m    11     2       36      2       0.58     0.55     1.13     1     1     28      0.1%     2.4     2.8     
+Sean Longstaff              MID   £4.8m    2      0       9       4       0        0.05     0.05     0     0     90      0.3%     5.4     2.9     
+Noah Okafor                 MID   £5.6m    0      0       0       0       0        0        0        0     0     0       0.7%     1.2     3.8     
 Anton Stach                 MID   £5.9m    1      0       1       0       0.08     0        0.08     0     0     28      1.3%     0.8     2.7     
-Harry Wilson                MID   £6.1m    6      0       24      5       0.2      0.78     0.98     0     1     87      1.1%     2.5     1.9     
-Dominic Calvert-Lewin       FWD   £6.5m    11     3       54      3       2.56     0.01     2.57     2     0     90      27.9%    7.3     5.2     
+Harry Wilson                MID   £6.1m    6      0       24      5       0.2      0.78     0.98     0     1     87      1.1%     2.2     1.9     
+Dominic Calvert-Lewin       FWD   £6.5m    11     3       54      3       2.56     0.01     2.57     2     0     90      28.1%    7       5.2     
 Mateo Joseph Fernández-RegatilloFWD   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Lukas Nmecha                FWD   £5.2m    1      0       3       0       0        0        0        0     0     2       0.3%     1.3     1.5     
+Lukas Nmecha                FWD   £5.2m    1      0       3       0       0        0        0        0     0     2       0.3%     1.6     1.5     
 Joël Piroe                  FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
