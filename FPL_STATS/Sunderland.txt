@@ -1,6 +1,6 @@
 SUNDERLAND
 =================================================================================================================================================
-Updated: 2026-12-22 04:22:56
+Updated: 2026-12-22 11:54:29
 Gameweek: GW16
 Players: 35
 
@@ -22,7 +22,7 @@ Leo Shahar                  DEF   £4.0m    0      0       0       0       0    
 Malick Thiaw                DEF   £4.9m    2      0       7       6       0        0.03     0.03     0     0     90      2.2%     5       3.3     
 Joelinton Cássio Apolinário de LiraMID   £5.4m    5      0       30      7       0.22     0        0.22     1     0     58      0.0%     2.4     2.6     
 Aladji Bamba                MID   £4.7m    1      0       5       2       0.05     0.01     0.06     0     0     14      0.1%     0.8     1       
-Harvey Barnes               MID   £6.5m    18     3       67      7       0.47     0.26     0.73     2     1     90      24.4%    9.4     6.1     
+Harvey Barnes               MID   £6.5m    18     3       67      7       0.47     0.26     0.73     2     1     90      24.5%    9.4     6.1     
 Anthony Elanga              MID   £6.0m    1      0       3       1       0        0.01     0.01     0     0     7       2.1%     2.4     3.2     
 Nico González Iglesias      MID   £5.5m    1      0       9       9       0        0.05     0.05     0     0     75      0.2%     1.6     2.7     
 Lewis Miley                 MID   £5.5m    4      0       14      13      0.23     0.05     0.28     0     0     90      0.1%     2.8     2.3     
@@ -39,5 +39,5 @@ Matias Fernandez-Pardo      FWD   £5.8m    7      1       31      5       0.19 
 Sean Neave                  FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.3%     0       0       
 William Osula               FWD   £5.8m    0      0       0       0       0        0        0        0     0     0       0.4%     1.2     2.6     
 Vakhtang Salia              FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
-Yoane Wissa                 FWD   £5.7m    0      0       3       2       0.03     0        0.03     0     0     13      5.8%     0.4     1.7     
+Yoane Wissa                 FWD   £5.7m    0      0       3       2       0.03     0        0.03     0     0     13      5.7%     0.4     1.7     
 Nick Woltemade              FWD   £5.9m    0      0       0       0       0        0        0        0     0     0       0.4%     0       4       
