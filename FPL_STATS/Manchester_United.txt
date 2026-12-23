@@ -1,6 +1,6 @@
 MANCHESTER UNITED
 =================================================================================================================================================
-Updated: 2026-12-23 03:38:34
+Updated: 2026-12-23 10:55:00
 Gameweek: GW16
 Players: 38
 
@@ -17,7 +17,7 @@ Conor Bradley               DEF   £4.9m    0      0       0       0       0    
 Luke Chambers               DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Jeremie Frimpong            DEF   £5.1m    1      0       2       2       0.05     0.01     0.06     0     0     12      1.1%     0.4     0.7     
 Joe Gomez                   DEF   £4.9m    1      0       3       0       0        0        0        0     0     2       0.1%     1.4     1.6     
-Jeremy Jacquet              DEF   £5.3m    3      0       11      13      0.05     0.01     0.06     0     0     90      8.6%     4       4.4     
+Jeremy Jacquet              DEF   £5.3m    3      0       11      13      0.05     0.01     0.06     0     0     90      8.7%     4       4.4     
 Milos Kerkez                DEF   £5.2m    1      0       7       5       0        0.03     0.03     0     0     90      1.7%     2.6     2.8     
 Giovanni Leoni              DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Wellity Lucky               DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
@@ -43,4 +43,4 @@ Endo Wataru                 MID   £4.8m    0      0       0       0       0    
 Florian Wirtz               MID   £8.1m    6      1       28      7       0.24     0.14     0.38     0     1     90      37.3%    5.6     5.5     
 Jayden Danns                FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
 Hugo Ekitiké                FWD   £7.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Alexander Isak              FWD   £9.2m    2      0       6       1       0.51     0.01     0.52     0     0     76      23.0%    2       5.1     
+Alexander Isak              FWD   £9.2m    2      0       6       1       0.51     0.01     0.52     0     0     76      22.9%    2       5.1     
