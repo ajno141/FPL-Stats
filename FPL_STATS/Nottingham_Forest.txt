@@ -1,6 +1,6 @@
 NOTTINGHAM FOREST
 =================================================================================================================================================
-Updated: 2026-12-23 10:55:00
+Updated: 2026-12-23 17:43:51
 Gameweek: GW16
 Players: 36
 
@@ -23,7 +23,7 @@ Luke Shaw                   DEF   £4.2m    1      0       0       8       0    
 Leny Yoro                   DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.4%     0.6     1.1     
 Matthijs de Ligt            DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     1       2.3     
 Carlos Baleba               MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0       2       
-Bruno Borges Fernandes      MID   £11.7m   15     3       52      4       1.35     0.38     1.73     2     0     90      20.3%    7.8     5.7     
+Bruno Borges Fernandes      MID   £11.7m   15     3       52      4       1.35     0.38     1.73     2     0     90      20.4%    7.8     5.7     
 Toby Collyer                MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Amad Diallo                 MID   £5.6m    0      0       0       0       0        0        0        0     0     0       0.3%     0.8     1.6     
 Patrick Dorgu               MID   £5.7m    1      0       9       3       0        0.09     0.09     0     0     45      0.3%     1       2.3     
@@ -32,7 +32,7 @@ Tyler Fletcher              MID   £4.3m    0      0       0       0       0    
 Shea Lacey                  MID   £4.9m    1      0       4       0       0        0.01     0.01     0     0     12      0.1%     0.6     1       
 Kobbie Mainoo               MID   £5.5m    2      0       14      5       0.18     0.13     0.31     0     0     78      1.0%     2       3.4     
 Bendito Mantato             MID   £4.3m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Bryan Mbeumo                MID   £7.5m    2      0       15      2       0.18     0.21     0.39     0     0     78      11.3%    3       3.9     
+Bryan Mbeumo                MID   £7.5m    2      0       15      2       0.18     0.21     0.39     0     0     78      11.2%    3       3.9     
 Mason Mount                 MID   £5.4m    0      0       7       6       0.35     0.01     0.36     0     0     45      0.1%     1.4     1.4     
 Andrey Nascimento dos SantosMID   £4.6m    1      0       9       1       0        0.02     0.02     0     0     65      0.4%     1.4     1.6     
 Marcus Rashford             MID   £6.8m    4      0       13      2       0.54     0.35     0.89     0     1     90      0.9%     1.6     2.4     
