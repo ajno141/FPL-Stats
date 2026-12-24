@@ -1,6 +1,6 @@
 CRYSTAL PALACE
 =================================================================================================================================================
-Updated: 2026-12-24 09:29:04
+Updated: 2026-12-24 16:46:20
 Gameweek: GW16
 Players: 37
 
@@ -39,7 +39,7 @@ Jesurun Rak-Sakyi           MID   £4.9m    0      0       0       0       0    
 Ismaïla Sarr                MID   £6.1m    0      0       0       0       0        0        0        0     0     0       0.5%     0       1       
 Quinten Timber              MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     1.2     2.6     
 Adam Wharton                MID   £5.2m    4      0       19      12      0        0.12     0.12     0     0     90      0.5%     3.8     3.1     
-Jean-Philippe Mateta        FWD   £6.4m    2      0       3       5       0        0.01     0.01     0     0     90      3.1%     7       4.8     
+Jean-Philippe Mateta        FWD   £6.4m    2      0       3       5       0        0.01     0.01     0     0     90      3.0%     7       4.8     
 Eddie Nketiah               FWD   £5.3m    1      0       2       0       0        0        0        0     0     1       0.3%     0.4     1.7     
 Jørgen Strand Larsen        FWD   £5.9m    0      0       0       0       0        0        0        0     0     0       0.4%     1.4     3.3     
 Christantus Uche            FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
