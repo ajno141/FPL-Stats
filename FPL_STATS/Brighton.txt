@@ -1,6 +1,6 @@
 BRIGHTON
 =================================================================================================================================================
-Updated: 2026-12-23 22:15:36
+Updated: 2026-12-24 02:44:41
 Gameweek: GW16
 Players: 37
 
@@ -21,12 +21,12 @@ Luka Vušković               DEF   £5.6m    6      0       30      6       0  
 Mats Wieffer                DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0.8     2       
 Igor Julio dos Santos de PauloDEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 José María Andrés Baixauli  MID   £5.5m    6      0       25      7       0        0.05     0.05     0     1     90      0.1%     3       3       
-Yasin Ayari                 MID   £5.3m    1      0       3       1       0.09     0        0.09     0     0     16      1.5%     1.6     3.8     
+Yasin Ayari                 MID   £5.2m    1      0       3       1       0.09     0        0.09     0     0     16      1.5%     1.6     3.8     
 Femi Azeez                  MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     1       
 Facundo Buonanotte          MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Amario Cozier-Duberry       MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Pascal Groß                 MID   £6.4m    8      0       37      2       0.06     0.65     0.71     1     0     90      49.9%    5.2     6.2     
-Diego Gómez Amarilla        MID   £5.0m    16     3       64      8       0.49     0.33     0.82     2     0     79      5.9%     7       5.6     
+Diego Gómez Amarilla        MID   £5.1m    16     3       64      8       0.49     0.33     0.82     2     0     79      6.0%     7       5.6     
 Jack Hinshelwood            MID   £5.8m    2      0       6       2       0.65     0.08     0.73     0     0     73      0.6%     1.6     3.4     
 Harry Howell                MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Younes Ibrahim              MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
