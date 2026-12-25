@@ -1,6 +1,6 @@
 ARSENAL
 =================================================================================================================================================
-Updated: 2026-12-25 01:50:33
+Updated: 2026-12-25 08:14:08
 Gameweek: GW16
 Players: 29
 
@@ -9,7 +9,7 @@ PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG    
 Kepa Arrizabalaga Revuelta  GK    £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       
 Illan Meslier               GK    £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 David Raya Martín           GK    £6.2m    2      0       13      0       0        0        0        0     0     90      42.7%    2.2     4.5     
-Riccardo Calafiori          DEF   £5.5m    0      0       0       0       0        0        0        0     0     0       37.9%    1.4     4.6     
+Riccardo Calafiori          DEF   £5.5m    0      0       0       0       0        0        0        0     0     0       37.8%    1.4     4.6     
 Piero Hincapié              DEF   £5.2m    7      0       24      7       0.14     0.15     0.29     1     0     90      0.8%     2.4     1.7     
 Ezri Konsa Ngoyo            DEF   £4.5m    1      0       6       4       0.01     0        0.01     0     0     90      16.3%    1       4.8     
 Cristhian Mosquera          DEF   £5.0m    0      0       0       0       0        0        0        0     0     0       1.0%     0       6       
