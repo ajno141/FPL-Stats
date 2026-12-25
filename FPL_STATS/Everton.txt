@@ -1,6 +1,6 @@
 EVERTON
 =================================================================================================================================================
-Updated: 2026-12-24 21:39:16
+Updated: 2026-12-25 01:50:33
 Gameweek: GW16
 Players: 26
 
@@ -11,7 +11,7 @@ Jordan Pickford             GK    £5.5m    1      0       5       0       0    
 George Pickford             GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Mark Travers                GK    £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Adam Aznou                  DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Jarrad Branthwaite          DEF   £5.5m    3      0       11      10      0        0.01     0.01     0     0     90      2.4%     3.8     4.3     
+Jarrad Branthwaite          DEF   £5.5m    3      0       11      10      0        0.01     0.01     0     0     90      2.5%     3.8     4.3     
 Michael Keane               DEF   £4.6m    0      0       0       0       0        0        0        0     0     0       0.5%     0.8     1.1     
 Ainsley Maitland-Niles      DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.9%     0.4     4.7     
 Vitalii Mykolenko           DEF   £4.5m    1      0       12      7       0        0.06     0.06     0     0     83      2.1%     1.4     3.3     

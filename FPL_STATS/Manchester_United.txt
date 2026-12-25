@@ -1,6 +1,6 @@
 MANCHESTER UNITED
 =================================================================================================================================================
-Updated: 2026-12-24 21:39:16
+Updated: 2026-12-25 01:50:33
 Gameweek: GW16
 Players: 38
 
@@ -12,12 +12,12 @@ Vitezslav Jaros             GK    £4.0m    0      0       0       0       0    
 Giorgi Mamardashvili        GK    £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Armin Pecsi                 GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Freddie Woodman             GK    £3.9m    0      0       0       0       0        0        0        0     0     0       0.8%     0       0       
-Ronald Araujo               DEF   £5.5m    1      0       5       7       0        0.01     0.01     0     0     90      4.8%     2.8     4       
+Ronald Araujo               DEF   £5.5m    1      0       5       7       0        0.01     0.01     0     0     90      4.7%     2.8     4       
 Conor Bradley               DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Luke Chambers               DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Jeremie Frimpong            DEF   £5.1m    1      0       2       2       0.05     0.01     0.06     0     0     12      1.1%     0.4     0.7     
 Joe Gomez                   DEF   £4.9m    1      0       3       0       0        0        0        0     0     2       0.1%     1.4     1.6     
-Jeremy Jacquet              DEF   £5.3m    3      0       11      13      0.05     0.01     0.06     0     0     90      8.9%     4       4.4     
+Jeremy Jacquet              DEF   £5.3m    3      0       11      13      0.05     0.01     0.06     0     0     90      9.0%     4       4.4     
 Milos Kerkez                DEF   £5.2m    1      0       7       5       0        0.03     0.03     0     0     90      1.7%     2.6     2.8     
 Giovanni Leoni              DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Wellity Lucky               DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       

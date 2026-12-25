@@ -1,6 +1,6 @@
 NOTTINGHAM FOREST
 =================================================================================================================================================
-Updated: 2026-12-24 21:39:16
+Updated: 2026-12-25 01:50:33
 Gameweek: GW16
 Players: 36
 
@@ -35,8 +35,8 @@ Bendito Mantato             MID   £4.3m    0      0       0       0       0    
 Bryan Mbeumo                MID   £7.5m    2      0       15      2       0.18     0.21     0.39     0     0     78      11.2%    3       3.9     
 Mason Mount                 MID   £5.4m    0      0       7       6       0.35     0.01     0.36     0     0     45      0.1%     1.4     1.4     
 Andrey Nascimento dos SantosMID   £4.6m    1      0       9       1       0        0.02     0.02     0     0     65      0.4%     1.4     1.6     
-Marcus Rashford             MID   £6.8m    4      0       13      2       0.54     0.35     0.89     0     1     90      0.9%     1.6     2.4     
-Matheus Santos Carneiro da CunhaMID   £7.7m    1      0       5       3       0        0.04     0.04     0     0     11      5.3%     3.4     4.2     
+Marcus Rashford             MID   £6.8m    4      0       13      2       0.54     0.35     0.89     0     1     90      1.0%     1.6     2.4     
+Matheus Santos Carneiro da CunhaMID   £7.7m    1      0       5       3       0        0.04     0.04     0     0     11      5.2%     3.4     4.2     
 Youri Tielemans             MID   £5.5m    1      0       4       4       0        0.01     0.01     0     0     24      1.0%     2.4     3.1     
 Manuel Ugarte Ribeiro       MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Chido Obi                   FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.6%     0       0       
