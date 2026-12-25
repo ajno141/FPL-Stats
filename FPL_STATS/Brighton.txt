@@ -1,21 +1,21 @@
 BRIGHTON
 =================================================================================================================================================
-Updated: 2026-12-25 15:47:09
+Updated: 2026-12-25 20:56:08
 Gameweek: GW16
 Players: 37
 
 PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG       xA       xGI      G     A     MIN     OWN      FORM    PPG     
 -------------------------------------------------------------------------------------------------------------------------------------------------
 Jason Steele                GK    £3.8m    0      0       0       0       0        0        0        0     0     0       3.0%     0       0       
-Bart Verbruggen             GK    £5.0m    8      1       41      0       0        0        0        0     0     90      28.8%    6.2     5.6     
+Bart Verbruggen             GK    £5.0m    8      1       41      0       0        0        0        0     0     90      28.9%    6.2     5.6     
 Olivier Boscagli            DEF   £4.5m    9      0       39      7       0.01     0.1      0.11     0     1     90      0.7%     2.2     4.4     
 Diego Coppola               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Maxim De Cuyper             DEF   £5.8m    14     2       51      3       0.55     0.28     0.83     0     2     86      55.4%    5.8     6.6     
+Maxim De Cuyper             DEF   £5.8m    14     2       51      3       0.55     0.28     0.83     0     2     86      55.5%    5.8     6.6     
 Lewis Dunk                  DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.9%     0       4.2     
 Jaouen Hadjam               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0.4     1.8     
-Ferdi Kadıoğlu              DEF   £4.3m    6      0       31      2       0        0.38     0.38     0     0     86      1.3%     5.2     4.2     
+Ferdi Kadıoğlu              DEF   £4.3m    6      0       31      2       0        0.38     0.38     0     0     86      1.4%     5.2     4.2     
 João Pedro Loureiro da CostaDEF   £4.5m    1      0       5       1       0        0        0        0     0     3       0.1%     2.8     2.2     
-Pascal Struijk              DEF   £4.9m    6      0       23      8       0.34     0.02     0.36     0     0     90      0.1%     4.2     2.9     
+Pascal Struijk              DEF   £4.9m    6      0       23      8       0.34     0.02     0.36     0     0     90      0.2%     4.2     2.9     
 Michael Svoboda             DEF   £5.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0.6     1.2     
 Luka Vušković               DEF   £5.6m    6      0       30      6       0        0.02     0.02     0     0     90      14.9%    5       5.9     
 Mats Wieffer                DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0.8     2       
@@ -26,7 +26,7 @@ Femi Azeez                  MID   £5.5m    0      0       0       0       0    
 Facundo Buonanotte          MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Amario Cozier-Duberry       MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Pascal Groß                 MID   £6.4m    8      0       37      2       0.06     0.65     0.71     1     0     90      49.9%    5.2     6.2     
-Diego Gómez Amarilla        MID   £5.1m    16     3       64      8       0.49     0.33     0.82     2     0     79      6.3%     7       5.6     
+Diego Gómez Amarilla        MID   £5.1m    16     3       64      8       0.49     0.33     0.82     2     0     79      6.5%     7       5.6     
 Jack Hinshelwood            MID   £5.8m    2      0       6       2       0.65     0.08     0.73     0     0     73      0.6%     1.6     3.4     
 Harry Howell                MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Younes Ibrahim              MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
