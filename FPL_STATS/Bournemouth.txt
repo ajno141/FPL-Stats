@@ -1,6 +1,6 @@
 BOURNEMOUTH
 =================================================================================================================================================
-Updated: 2026-12-26 14:06:38
+Updated: 2026-12-26 18:49:19
 Gameweek: GW17
 Players: 29
 
@@ -9,29 +9,29 @@ PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG    
 Will Dennis                 GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Michele Di Gregorio         GK    £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Fraser Forster              GK    £3.9m    0      0       0       0       0        0        0        0     0     0       2.8%     0       0       
-Đorđe Petrović              GK    £4.5m    0      0       0       0       0        0        0        0     0     0       3.9%     2.2     3.1     
+Đorđe Petrović              GK    £4.5m    3      0       12      0       0        0        0        0     0     90      3.9%     2.7     3.1     
 Julián Araujo Zúñiga        DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Bafodé Diakité              DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0.3     1       
-James Hill                  DEF   £6.0m    0      0       0       0       0        0        0        0     0     0       13.3%    4.3     5.1     
+James Hill                  DEF   £6.0m    4      0       15      10      0        0.02     0.02     0     0     90      13.3%    5       5.1     
 Veljko Milosavljevic        DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-António João Pereira de Albuquerque Tavares da SilvaDEF   £5.3m    0      0       0       0       0        0        0        0     0     0       7.8%     4.3     4.6     
-Adam Smith                  DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.3%     2.7     2.8     
-Julio Soler Barreto         DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
+António João Pereira de Albuquerque Tavares da SilvaDEF   £5.3m    2      0       10      5       0        0.02     0.02     0     0     90      7.8%     4.7     4.5     
+Adam Smith                  DEF   £4.5m    2      0       3       5       0.47     0        0.47     0     0     85      0.3%     3       2.8     
+Julio Soler Barreto         DEF   £4.0m    1      0       4       1       0        0.03     0.03     0     0     9       0.2%     0.2     1       
 Juanlu Sánchez              DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       
-Adrien Truffert             DEF   £5.4m    0      0       0       0       0        0        0        0     0     0       3.3%     1.5     3       
-Tyler Adams                 MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.3%     3       2.9     
-Amine Adli                  MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     1.3     2.4     
+Adrien Truffert             DEF   £5.4m    1      0       7       3       0.05     0.43     0.48     0     0     80      3.2%     1.7     2.9     
+Tyler Adams                 MID   £5.0m    4      0       17      13      0        0.2      0.2      0     0     90      0.3%     3.7     3       
+Amine Adli                  MID   £4.8m    0      0       3       3       0.04     0.02     0.06     0     0     28      0.0%     1.3     2.1     
 David Brooks                MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0.8     0.9     
-Ryan Christie               MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0.5     2       
+Ryan Christie               MID   £5.0m    1      0       3       0       0.06     0.04     0.1      0     0     9       0.0%     0.7     1.9     
 Lewis Cook                  MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0.2     1.6     
 Ben Gannon-Doak             MID   £4.7m    0      0       0       0       0        0        0        0     0     0       0.0%     0.3     1       
-Justin Kluivert             MID   £5.9m    0      0       0       0       0        0        0        0     0     0       1.2%     2       4       
-Junior Kroupi               MID   £7.3m    0      0       0       0       0        0        0        0     0     0       0.7%     1       1.4     
-Alex Scott                  MID   £5.9m    0      0       0       0       0        0        0        0     0     0       2.0%     1.8     3.7     
-Rayan Vitor Simplício Rocha MID   £6.3m    0      0       0       0       0        0        0        0     0     0       1.7%     1.7     2.7     
-Marcus Tavernier            MID   £6.8m    0      0       0       0       0        0        0        0     0     0       31.5%    3       5.2     
+Justin Kluivert             MID   £5.9m    2      0       22      4       0.03     0.19     0.22     0     0     61      1.2%     2.3     3.9     
+Junior Kroupi               MID   £7.3m    2      0       7       5       0.14     0.03     0.17     0     0     62      0.7%     1.3     1.5     
+Alex Scott                  MID   £5.9m    2      0       19      10      0        0.03     0.03     0     0     80      2.0%     2.2     3.6     
+Rayan Vitor Simplício Rocha MID   £6.3m    2      0       6       2       0.17     0.02     0.19     0     0     90      1.7%     2       2.6     
+Marcus Tavernier            MID   £6.8m    2      0       18      9       0        0.4      0.4      0     0     90      31.3%    3.3     5.1     
 Alex Tóth                   MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 Daniel Jebbison             FWD   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       
-Álvaro Rodríguez            FWD   £6.0m    0      0       0       0       0        0        0        0     0     0       0.2%     0.3     1       
-Francisco Evanilson de Lima BarbosaFWD   £6.7m    0      0       0       0       0        0        0        0     0     0       26.0%    2.5     5.1     
+Álvaro Rodríguez            FWD   £6.0m    1      0       3       0       0.02     0        0.02     0     0     4       0.2%     0.5     1       
+Francisco Evanilson de Lima BarbosaFWD   £6.7m    1      0       5       1       0.22     0.02     0.24     0     0     27      25.6%    2.7     4.9     
 Enes Ünal                   FWD   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       

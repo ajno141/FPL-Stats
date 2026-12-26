@@ -1,6 +1,6 @@
 NEWCASTLE UNITED
 =================================================================================================================================================
-Updated: 2026-12-26 14:06:38
+Updated: 2026-12-26 18:49:19
 Gameweek: GW17
 Players: 33
 
@@ -26,7 +26,7 @@ Ayyoub Bouaddi              MID   £5.5m    0      0       0       0       0    
 Rayan Cherki                MID   £7.4m    0      0       0       0       0        0        0        0     0     0       17.6%    0.8     4.6     
 Jérémy Doku                 MID   £7.4m    0      0       0       0       0        0        0        0     0     0       2.9%     2.8     3.7     
 Claudio Echeverri           MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Enzo Fernández              MID   £6.8m    0      0       0       0       0        0        0        0     0     0       4.0%     5       3.6     
+Enzo Fernández              MID   £6.8m    0      0       0       0       0        0        0        0     0     0       4.1%     5       3.6     
 Phil Foden                  MID   £6.7m    0      0       0       0       0        0        0        0     0     0       1.4%     0.5     2.2     
 Rodrigo 'Rodri' Hernandez CascanteMID   £6.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Mateo Kovačić               MID   £5.3m    0      0       0       0       0        0        0        0     0     0       0.1%     0.5     1.7     
