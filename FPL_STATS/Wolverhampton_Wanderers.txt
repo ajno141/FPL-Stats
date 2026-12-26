@@ -1,6 +1,6 @@
 WOLVERHAMPTON WANDERERS
 =================================================================================================================================================
-Updated: 2026-12-26 18:49:19
+Updated: 2026-12-26 22:30:05
 Gameweek: GW17
 Players: 35
 
@@ -13,7 +13,7 @@ Omar Alderete               DEF   £4.8m    0      0       0       0       0    
 Daniel Ballard              DEF   £4.7m    1      0       3       0       0        0        0        0     0     8       0.7%     0.2     2.5     
 Kevin Danso                 DEF   £5.0m    6      0       28      9       0        0.01     0.01     0     0     90      0.2%     4.3     2.7     
 Leo Fuhr Hjelde             DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Trai Hume                   DEF   £4.1m    5      0       15      6       0.05     0.01     0.06     0     0     90      3.1%     5.8     4.2     
+Trai Hume                   DEF   £4.1m    5      0       15      6       0.05     0.01     0.06     0     0     90      3.2%     5.8     4.2     
 Jenson Jones                DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Reinildo Mandava            DEF   £4.4m    6      0       28      6       0.03     0.2      0.23     0     0     90      0.2%     3.3     3       
 Arthur Masuaku              DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       

@@ -1,6 +1,6 @@
 NOTTINGHAM FOREST
 =================================================================================================================================================
-Updated: 2026-12-26 18:49:19
+Updated: 2026-12-26 22:30:05
 Gameweek: GW17
 Players: 36
 
@@ -23,7 +23,7 @@ Luke Shaw                   DEF   £4.2m    0      0       0       0       0    
 Leny Yoro                   DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.4%     0.5     1.1     
 Matthijs de Ligt            DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0.8     2.3     
 Carlos Baleba               MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0       2       
-Bruno Borges Fernandes      MID   £11.7m   0      0       0       0       0        0        0        0     0     0       20.9%    6.5     5.7     
+Bruno Borges Fernandes      MID   £11.7m   0      0       0       0       0        0        0        0     0     0       21.0%    6.5     5.7     
 Toby Collyer                MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Amad Diallo                 MID   £5.6m    0      0       0       0       0        0        0        0     0     0       0.3%     0.7     1.6     
 Patrick Dorgu               MID   £5.7m    0      0       0       0       0        0        0        0     0     0       0.3%     0.8     2.3     

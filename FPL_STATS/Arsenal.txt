@@ -1,6 +1,6 @@
 ARSENAL
 =================================================================================================================================================
-Updated: 2026-12-26 18:49:19
+Updated: 2026-12-26 22:30:05
 Gameweek: GW17
 Players: 29
 
@@ -9,9 +9,9 @@ PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG    
 Kepa Arrizabalaga Revuelta  GK    £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       
 Illan Meslier               GK    £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 David Raya Martín           GK    £6.2m    0      0       0       0       0        0        0        0     0     0       42.8%    1.8     4.5     
-Riccardo Calafiori          DEF   £5.5m    0      0       0       0       0        0        0        0     0     0       37.0%    1.2     4.6     
+Riccardo Calafiori          DEF   £5.5m    0      0       0       0       0        0        0        0     0     0       36.9%    1.2     4.6     
 Piero Hincapié              DEF   £5.2m    0      0       0       0       0        0        0        0     0     0       0.8%     2       1.7     
-Ezri Konsa Ngoyo            DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       16.1%    0.8     4.8     
+Ezri Konsa Ngoyo            DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       16.0%    0.8     4.8     
 Cristhian Mosquera          DEF   £5.0m    0      0       0       0       0        0        0        0     0     0       1.0%     0       6       
 William Saliba              DEF   £5.9m    0      0       0       0       0        0        0        0     0     0       1.4%     0.8     2.5     
 Jurriën Timber              DEF   £6.5m    0      0       0       0       0        0        0        0     0     0       1.5%     1.7     2.3     
@@ -34,4 +34,4 @@ Martín Zubimendi Ibáñez     MID   £5.2m    0      0       0       0       0 
 Martin Ødegaard             MID   £6.8m    0      0       0       0       0        0        0        0     0     0       20.5%    3.7     4.8     
 Gabriel Fernando de Jesus   FWD   £5.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Viktor Gyökeres             FWD   £6.9m    0      0       0       0       0        0        0        0     0     0       2.7%     0.8     1.3     
-Kai Havertz                 FWD   £7.5m    0      0       0       0       0        0        0        0     0     0       7.4%     4.2     4.1     
+Kai Havertz                 FWD   £7.5m    0      0       0       0       0        0        0        0     0     0       7.5%     4.2     4.1     
