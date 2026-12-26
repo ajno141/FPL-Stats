@@ -1,6 +1,6 @@
 MANCHESTER CITY
 =================================================================================================================================================
-Updated: 2026-12-25 20:56:08
+Updated: 2026-12-26 00:57:40
 Gameweek: GW16
 Players: 31
 
@@ -33,7 +33,7 @@ Sean Longstaff              MID   £4.8m    2      0       9       4       0    
 Noah Okafor                 MID   £5.6m    0      0       0       0       0        0        0        0     0     0       0.6%     1.2     3.8     
 Anton Stach                 MID   £5.9m    1      0       1       0       0.08     0        0.08     0     0     28      1.3%     0.8     2.7     
 Harry Wilson                MID   £6.1m    6      0       24      5       0.2      0.78     0.98     0     1     87      1.1%     2.2     1.9     
-Dominic Calvert-Lewin       FWD   £6.5m    11     3       54      3       2.56     0.01     2.57     2     0     90      29.7%    7       5.2     
+Dominic Calvert-Lewin       FWD   £6.5m    11     3       54      3       2.56     0.01     2.57     2     0     90      29.8%    7       5.2     
 Mateo Joseph Fernández-RegatilloFWD   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Lukas Nmecha                FWD   £5.2m    1      0       3       0       0        0        0        0     0     2       0.3%     1.6     1.5     
 Joël Piroe                  FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       

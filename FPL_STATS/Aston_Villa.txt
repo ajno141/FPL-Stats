@@ -1,6 +1,6 @@
 ASTON VILLA
 =================================================================================================================================================
-Updated: 2026-12-25 20:56:08
+Updated: 2026-12-26 00:57:40
 Gameweek: GW16
 Players: 37
 
@@ -25,7 +25,7 @@ Aaron Wan-Bissaka           DEF   £4.5m    1      0       4       5       0    
 Leon Bailey                 MID   £5.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Ross Barkley                MID   £4.8m    1      0       4       3       0        0        0        0     0     2       0.2%     0.6     1.4     
 Lamare Bogarde              MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
-Emiliano Buendía Stati      MID   £5.7m    1      0       2       2       0        0.01     0.01     0     0     12      0.8%     2.6     3.1     
+Emiliano Buendía Stati      MID   £5.6m    1      0       2       2       0        0.01     0.01     0     0     12      0.8%     2.6     3.1     
 Bradley Burrowes            MID   £4.3m    0      0       0       0       0        0        0        0     0     0       0.4%     0       0       
 Alejandro Garnacho Ferreyra MID   £5.6m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
 Joao Gomes                  MID   £5.5m    -2     0       -2      9       0        0        0        0     0     54      0.1%     5       3.2     
@@ -38,8 +38,8 @@ Johan Manzambi              MID   £6.2m    11     2       38      8       0.02 
 Ibrahim Mbaye               MID   £6.0m    1      0       3       3       0        0        0        0     0     17      0.1%     3.2     2.1     
 John McGinn                 MID   £5.3m    2      0       5       6       0.08     0.02     0.1      0     0     87      3.2%     2.6     3.6     
 Amadou Onana                MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Alysson Edward Franco da Rocha dos SantosMID   £5.1m    15     3       45      2       0.88     0        0.88     2     0     72      4.3%     8.4     4.9     
+Alysson Edward Franco da Rocha dos SantosMID   £5.1m    15     3       45      2       0.88     0        0.88     2     0     72      4.4%     8.4     4.9     
 Tammy Abraham               FWD   £5.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
-Nicolas Jackson             FWD   £7.0m    2      0       11      5       0.14     0.17     0.31     0     0     87      29.6%    5.4     5.5     
+Nicolas Jackson             FWD   £7.0m    2      0       11      5       0.14     0.17     0.31     0     0     87      29.4%    5.4     5.5     
 Brian Madjo                 FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       0.2%     2.6     2.5     
 Ollie Watkins               FWD   £7.8m    0      0       0       0       0        0        0        0     0     0       2.1%     0       0       

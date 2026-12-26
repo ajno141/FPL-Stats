@@ -1,6 +1,6 @@
 SUNDERLAND
 =================================================================================================================================================
-Updated: 2026-12-25 20:56:08
+Updated: 2026-12-26 00:57:40
 Gameweek: GW16
 Players: 35
 
@@ -13,7 +13,7 @@ Nick Pope                   GK    £4.8m    0      0       0       0       0    
 Sven Botman                 DEF   £5.0m    1      0       12      7       0.03     0        0.03     0     0     31      0.5%     0.4     2.9     
 Dan Burn                    DEF   £4.8m    3      0       3       13      0        0.01     0.01     0     0     58      0.8%     4.2     3.3     
 Amar Dedic                  DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.7%     0.2     2.5     
-Lewis Hall                  DEF   £5.2m    7      0       25      11      0        0.08     0.08     0     1     90      17.7%    6.2     4.9     
+Lewis Hall                  DEF   £5.2m    7      0       25      11      0        0.08     0.08     0     1     90      17.6%    6.2     4.9     
 Tino Livramento             DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     1.8     2.3     
 Alex Murphy                 DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Miodrag Pivas               DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
@@ -23,7 +23,7 @@ Malick Thiaw                DEF   £4.9m    2      0       7       6       0    
 Joelinton Cássio Apolinário de LiraMID   £5.4m    5      0       30      7       0.22     0        0.22     1     0     58      0.0%     2.4     2.6     
 Aladji Bamba                MID   £4.7m    1      0       5       2       0.05     0.01     0.06     0     0     14      0.1%     0.8     1       
 Harvey Barnes               MID   £6.6m    18     3       67      7       0.47     0.26     0.73     2     1     90      24.9%    9.4     6.1     
-Anthony Elanga              MID   £6.0m    1      0       3       1       0        0.01     0.01     0     0     7       2.1%     2.4     3.2     
+Anthony Elanga              MID   £5.9m    1      0       3       1       0        0.01     0.01     0     0     7       2.1%     2.4     3.2     
 Nico González Iglesias      MID   £5.5m    1      0       9       9       0        0.05     0.05     0     0     75      0.2%     1.6     2.7     
 Lewis Miley                 MID   £5.5m    4      0       14      13      0.23     0.05     0.28     0     0     90      0.1%     2.8     2.3     
 Mason Miley                 MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       

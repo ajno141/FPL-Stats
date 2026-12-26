@@ -1,6 +1,6 @@
 CHELSEA
 =================================================================================================================================================
-Updated: 2026-12-25 20:56:08
+Updated: 2026-12-26 00:57:40
 Gameweek: GW16
 Players: 37
 
@@ -36,7 +36,7 @@ George Shepherd             MID   £4.2m    0      0       0       0       0    
 Loum Tchaouna               MID   £5.2m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1.2     
 Victor Torp                 MID   £5.2m    7      3       25      12      0.03     0.01     0.04     0     0     80      0.1%     3.8     2.8     
 Caleb Yirenkyi              MID   £4.6m    0      0       0       3       0        0        0        0     0     45      0.1%     0.2     1.7     
-Taiwo Awoniyi               FWD   £5.4m    0      0       0       0       0        0        0        0     0     0       0.2%     0       2.3     
+Taiwo Awoniyi               FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       0.2%     0       2.3     
 Norman Bassette             FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Sidiki Cherif               FWD   £5.0m    1      0       3       0       0        0        0        0     0     26      0.3%     1.2     2.1     
 Jahnoah Markelo             FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
