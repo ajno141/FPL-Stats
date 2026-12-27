@@ -1,6 +1,6 @@
 LEEDS
 =================================================================================================================================================
-Updated: 2026-12-27 15:05:40
+Updated: 2026-12-27 19:40:21
 Gameweek: GW17
 Players: 43
 
@@ -10,8 +10,8 @@ Jack Butland                GK    £4.4m    0      0       0       0       0    
 Harvey Cartwright           GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Thimothée Lo-Tutala         GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Dillon Phillips             GK    £3.9m    0      0       0       0       0        0        0        0     0     0       1.1%     0       0       
-Konstantinos Tzolakis       GK    £4.7m    4      0       22      0       0        0        0        0     0     90      15.0%    4.8     5.2     
-Semi Ajayi                  DEF   £4.2m    4      0       5       12      0        0.01     0.01     0     0     90      12.2%    4.8     4.5     
+Konstantinos Tzolakis       GK    £4.7m    4      0       22      0       0        0        0        0     0     90      15.1%    4.8     5.2     
+Semi Ajayi                  DEF   £4.2m    4      0       5       12      0        0.01     0.01     0     0     90      12.3%    4.8     4.5     
 Lewie Coyle                 DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.5%     1.7     2.7     
 Cody Drameh                 DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 John Egan                   DEF   £3.9m    8      0       17      7       1.21     0        1.21     1     0     90      5.0%     3.8     4.1     
@@ -47,5 +47,5 @@ Abdülkadir Ömür             MID   £4.8m    0      0       0       0       0 
 Ilyas Ansah                 FWD   £4.9m    2      0       7       3       0.07     0.01     0.08     0     0     71      0.1%     2       2.4     
 Mason Burstow               FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Enis Destan                 FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Oli McBurnie                FWD   £5.5m    0      0       0       0       0        0        0        0     0     0       2.1%     3.7     5.2     
+Oli McBurnie                FWD   £5.5m    0      0       0       0       0        0        0        0     0     0       2.0%     3.7     5.2     
 Robinio Vaz                 FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       

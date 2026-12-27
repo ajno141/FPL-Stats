@@ -1,6 +1,6 @@
 NEWCASTLE UNITED
 =================================================================================================================================================
-Updated: 2026-12-27 15:05:40
+Updated: 2026-12-27 19:40:21
 Gameweek: GW17
 Players: 33
 
@@ -23,8 +23,8 @@ Rúben dos Santos Gato Alves DiasDEF   £5.4m    2      0       6       2       
 Elliot Anderson             MID   £6.2m    4      0       20      12      0        0.19     0.19     0     0     90      3.6%     3.8     3.6     
 Allan Andrade Elias         MID   £6.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     1       
 Ayyoub Bouaddi              MID   £5.5m    2      0       14      9       0.03     0.02     0.05     0     0     90      0.3%     2.5     1.8     
-Rayan Cherki                MID   £7.4m    0      0       4       4       0.31     0.03     0.34     0     0     9       17.4%    0.8     4.3     
-Jérémy Doku                 MID   £7.4m    8      1       37      8       0.04     0.11     0.15     1     0     80      2.9%     4.2     4       
+Rayan Cherki                MID   £7.4m    0      0       4       4       0.31     0.03     0.34     0     0     9       17.3%    0.8     4.3     
+Jérémy Doku                 MID   £7.4m    8      1       37      8       0.04     0.11     0.15     1     0     80      3.0%     4.2     4       
 Claudio Echeverri           MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Enzo Fernández              MID   £6.8m    2      0       10      3       0        0.01     0.01     0     0     63      4.0%     5.3     3.5     
 Phil Foden                  MID   £6.7m    0      0       0       0       0        0        0        0     0     0       1.4%     0.5     2.2     
