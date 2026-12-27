@@ -1,6 +1,6 @@
 ARSENAL
 =================================================================================================================================================
-Updated: 2026-12-27 19:40:21
+Updated: 2026-12-27 23:17:13
 Gameweek: GW17
 Players: 29
 
@@ -8,30 +8,30 @@ PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG    
 -------------------------------------------------------------------------------------------------------------------------------------------------
 Kepa Arrizabalaga Revuelta  GK    £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       
 Illan Meslier               GK    £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-David Raya Martín           GK    £6.2m    1      0       4       0       0        0        0        0     0     38      42.8%    2       4.3     
-Riccardo Calafiori          DEF   £5.5m    2      1       9       1       0        0.13     0.13     0     0     38      36.7%    1.5     4.5     
-Piero Hincapié              DEF   £5.2m    0      0       0       0       0        0        0        0     0     0       0.8%     2       1.7     
-Ezri Konsa Ngoyo            DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       15.9%    0.8     4.8     
+David Raya Martín           GK    £6.2m    2      0       4       0       0        0        0        0     0     90      42.8%    2.2     4.4     
+Riccardo Calafiori          DEF   £5.5m    0      0       5       1       0        0.13     0.13     0     0     56      36.3%    1.2     4.3     
+Piero Hincapié              DEF   £5.2m    1      0       7       2       0        0.12     0.12     0     0     34      0.8%     2.2     1.6     
+Ezri Konsa Ngoyo            DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       15.8%    0.8     4.8     
 Cristhian Mosquera          DEF   £5.0m    0      0       0       0       0        0        0        0     0     0       1.0%     0       6       
-William Saliba              DEF   £5.9m    1      0       5       1       0        0        0        0     0     38      1.5%     1       2       
-Jurriën Timber              DEF   £6.5m    0      0       0       0       0        0        0        0     0     0       1.5%     1.7     2.3     
-Benjamin White              DEF   £5.2m    3      2       12      2       0.02     0.02     0.04     0     0     38      4.0%     3.5     5.7     
-Gabriel dos Santos MagalhãesDEF   £8.4m    2      1       9       1       0        0.01     0.01     0     0     38      31.2%    3.3     5.1     
-Max Dowman                  MID   £5.2m    1      0       7       3       0.59     0        0.59     0     0     38      0.1%     0.7     1       
-Eberechi Eze                MID   £6.2m    0      0       0       0       0        0        0        0     0     0       1.1%     2.7     2.7     
+William Saliba              DEF   £5.9m    4      0       15      10      0        0.01     0.01     0     0     90      1.5%     1.5     3       
+Jurriën Timber              DEF   £6.5m    1      0       1       1       0        0.01     0.01     0     0     34      1.5%     1.8     2.2     
+Benjamin White              DEF   £5.2m    0      0       11      5       0.02     0.02     0.04     0     0     55      4.0%     3       5.5     
+Gabriel dos Santos MagalhãesDEF   £8.4m    2      0       12      8       0        0.02     0.02     0     0     90      31.2%    3.3     5.1     
+Max Dowman                  MID   £5.2m    0      0       3       4       0.59     0.01     0.6      0     0     56      0.1%     0.5     0.8     
+Eberechi Eze                MID   £6.2m    1      0       3       0       0        0.03     0.03     0     0     20      1.1%     2.8     2.6     
 Fábio Ferreira Vieira       MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Bruno Guimarães Rodriguez MouraMID   £6.7m    0      0       0       0       0        0        0        0     0     0       1.8%     3       3.4     
 Myles Lewis-Skelly          MID   £5.2m    0      0       0       0       0        0        0        0     0     0       0.4%     0.7     1.5     
-Noni Madueke                MID   £6.2m    0      0       0       0       0        0        0        0     0     0       0.7%     1.8     3.2     
+Noni Madueke                MID   £6.2m    1      0       4       5       0.15     0.01     0.16     0     0     33      0.7%     2       3       
 Gabriel Martinelli Silva    MID   £6.3m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Mikel Merino Zazón          MID   £5.6m    1      0       1       1       0        0.81     0.81     0     0     38      0.3%     1.5     1.3     
+Mikel Merino Zazón          MID   £5.6m    2      0       16      9       0        0.23     0.23     0     0     90      0.3%     1.7     1.4     
 Reiss Nelson                MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Ethan Nwaneri               MID   £5.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Declan Rice                 MID   £7.4m    4      3       17      1       0.02     0.02     0.04     0     0     38      11.5%    3       4.4     
+Declan Rice                 MID   £7.4m    2      0       21      3       0.02     0.03     0.05     0     0     90      11.4%    2.7     4.3     
 Bukayo Saka                 MID   £9.4m    0      0       0       0       0        0        0        0     0     0       4.5%     0       5.3     
-Christos Tzolis             MID   £6.0m    1      0       8       4       0        0.06     0.06     0     0     38      3.8%     3       3.2     
+Christos Tzolis             MID   £6.0m    3      0       14      7       0.04     0.07     0.11     0     0     69      3.8%     3.3     3.3     
 Martín Zubimendi Ibáñez     MID   £5.2m    0      0       0       0       0        0        0        0     0     0       0.4%     0.2     1       
-Martin Ødegaard             MID   £6.8m    2      1       9       2       0        0.06     0.06     0     0     38      20.7%    4       4.6     
+Martin Ødegaard             MID   £6.8m    6      1       28      4       0        0.4      0.4      0     1     90      20.8%    4.7     4.9     
 Gabriel Fernando de Jesus   FWD   £5.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Viktor Gyökeres             FWD   £6.9m    0      0       0       0       0        0        0        0     0     0       2.7%     0.8     1.3     
-Kai Havertz                 FWD   £7.5m    1      0       3       0       0        0.01     0.01     0     0     38      7.5%     4.3     3.9     
+Viktor Gyökeres             FWD   £6.9m    1      0       3       0       0        0        0        0     0     4       2.7%     1       1.3     
+Kai Havertz                 FWD   £7.5m    9      3       34      1       0.68     0.03     0.71     1     0     85      7.6%     5.7     4.4     

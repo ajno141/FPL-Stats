@@ -1,6 +1,6 @@
 BRENTFORD
 =================================================================================================================================================
-Updated: 2026-12-27 19:40:21
+Updated: 2026-12-27 23:17:13
 Gameweek: GW17
 Players: 29
 
@@ -9,7 +9,7 @@ PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG    
 Ellery Balcombe             GK    £4.0m    6      0       24      0       0        0        0        0     0     90      0.1%     1       6       
 Caoimhín Kelleher           GK    £5.0m    0      0       0       0       0        0        0        0     0     0       5.7%     3.7     3.9     
 Hákon Rafn Valdimarsson     GK    £4.4m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
-Kristoffer Ajer             DEF   £4.7m    7      1       26      6       0.02     0.03     0.05     0     0     90      7.5%     4.5     4.7     
+Kristoffer Ajer             DEF   £4.7m    7      1       26      6       0.02     0.03     0.05     0     0     90      7.6%     4.5     4.7     
 Nathan Collins              DEF   £5.4m    0      0       0       0       0        0        0        0     0     0       0.6%     0       2.8     
 El Hadji Malick Diouf       DEF   £4.4m    1      0       6       3       0        0        0        0     0     18      0.1%     1       1       
 Benjamin Fredrick           DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
@@ -18,7 +18,7 @@ Aaron Hickey                DEF   £4.4m    0      0       0       0       0    
 Kim Ji-soo                  DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Michael Kayode              DEF   £4.5m    6      0       24      4       0        0.07     0.07     0     0     90      7.7%     4.2     3.8     
 Jannik Schuster             DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.3%     0       5.5     
-Sepp van den Berg           DEF   £4.9m    10     2       29      18      0        0        0        0     0     90      0.6%     4.8     4.5     
+Sepp van den Berg           DEF   £4.9m    10     2       29      18      0        0        0        0     0     90      0.7%     4.8     4.5     
 Jaidon Anthony              MID   £5.9m    3      0       12      7       0.06     0.09     0.15     0     0     88      0.6%     3.7     3.7     
 Mikkel Damsgaard            MID   £5.2m    5      0       19      12      0.13     0.09     0.22     0     0     71      0.3%     2.7     2.5     
 Josh Dasilva                MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
