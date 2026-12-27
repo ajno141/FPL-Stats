@@ -1,6 +1,6 @@
 ASTON VILLA
 =================================================================================================================================================
-Updated: 2026-12-27 07:55:15
+Updated: 2026-12-27 15:05:40
 Gameweek: GW17
 Players: 37
 
@@ -30,16 +30,16 @@ Bradley Burrowes            MID   £4.3m    0      0       0       0       0    
 Alejandro Garnacho Ferreyra MID   £5.6m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
 Joao Gomes                  MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.1%     4.2     3.2     
 Leon Goretzka               MID   £5.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0.7     1.9     
-George Hemmings             MID   £4.2m    1      0       3       0       0        0        0        0     0     1       0.6%     0.2     1.6     
+George Hemmings             MID   £4.2m    1      0       3       0       0        0        0        0     0     1       0.7%     0.2     1.6     
 Samuel Iling-Junior         MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Boubacar Kamara             MID   £4.9m    2      0       14      10      0        0.05     0.05     0     0     90      0.3%     2.3     3.2     
 Luka Lynch                  MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Johan Manzambi              MID   £6.3m    8      2       35      8       0.29     0.3      0.59     0     1     90      9.8%     7       5.9     
+Johan Manzambi              MID   £6.3m    8      2       35      8       0.29     0.3      0.59     0     1     90      9.9%     7       5.9     
 Ibrahim Mbaye               MID   £6.0m    1      0       9       2       0.15     0.03     0.18     0     0     24      0.1%     2.8     2       
 John McGinn                 MID   £5.3m    3      0       13      5       0.17     0.07     0.24     0     0     90      3.1%     2.7     3.6     
 Amadou Onana                MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Alysson Edward Franco da Rocha dos SantosMID   £5.1m    0      0       0       0       0        0        0        0     0     0       4.6%     7       4.9     
 Tammy Abraham               FWD   £5.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
-Nicolas Jackson             FWD   £7.0m    9      3       38      6       0.63     0.02     0.65     1     0     76      29.6%    6       5.8     
+Nicolas Jackson             FWD   £7.0m    9      3       38      6       0.63     0.02     0.65     1     0     76      29.7%    6       5.8     
 Brian Madjo                 FWD   £5.3m    1      0       4       0       0.08     0.21     0.29     0     0     13      0.2%     2.3     2.3     
 Ollie Watkins               FWD   £7.8m    0      0       0       0       0        0        0        0     0     0       2.1%     0       0       
