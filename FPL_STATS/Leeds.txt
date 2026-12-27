@@ -1,6 +1,6 @@
 LEEDS
 =================================================================================================================================================
-Updated: 2026-12-26 22:30:05
+Updated: 2026-12-27 01:51:00
 Gameweek: GW17
 Players: 43
 
@@ -14,7 +14,7 @@ Konstantinos Tzolakis       GK    £4.7m    4      0       22      0       0    
 Semi Ajayi                  DEF   £4.2m    4      0       5       12      0        0.01     0.01     0     0     90      12.2%    4.8     4.5     
 Lewie Coyle                 DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.5%     1.7     2.7     
 Cody Drameh                 DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
-John Egan                   DEF   £3.9m    8      0       17      7       0.95     0        0.95     1     0     90      5.0%     3.8     4.1     
+John Egan                   DEF   £3.9m    8      0       17      7       1.21     0        1.21     1     0     90      5.0%     3.8     4.1     
 Ryan Giles                  DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       1.6%     2.8     3.3     
 Lucas Herrington            DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.5%     1       1.5     
 Charlie Hughes              DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
@@ -22,10 +22,10 @@ Matty Jacob                 DEF   £4.0m    0      0       0       0       0    
 Cathal McCarthy             DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Paddy McNair                DEF   £3.9m    1      0       3       4       0        0        0        0     0     36      0.1%     0.5     1       
 Nobel Mendy                 DEF   £4.1m    1      0       2       4       0        0        0        0     0     53      4.4%     4.3     4.6     
-Brooke Norton-Cuffy         DEF   £3.9m    1      0       10      9       0.02     0.01     0.03     0     0     90      0.4%     1.5     1.2     
+Brooke Norton-Cuffy         DEF   £3.9m    1      0       11      9       0.02     0.01     0.03     0     0     90      0.4%     1.5     1.2     
 Matt Targett                DEF   £3.8m    0      0       0       0       0        0        0        0     0     0       0.9%     0       1       
 David Akintola              MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Mohamed Belloumi            MID   £5.0m    2      0       22      8       0.09     0.23     0.32     0     0     86      6.3%     2.8     4.5     
+Mohamed Belloumi            MID   £5.0m    2      0       22      8       0.07     0.23     0.3      0     0     86      6.3%     2.8     4.5     
 Mohamed-Ali Cho             MID   £5.0m    1      0       3       1       0        0        0        0     0     18      0.0%     1.2     1.5     
 Matt Crooks                 MID   £4.3m    2      0       6       5       0        0.07     0.07     0     0     71      0.5%     2.5     1.8     
 Kieran Dowell               MID   £4.2m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
@@ -33,15 +33,15 @@ Joe Gelhardt                MID   £5.0m    1      0       7       4       0    
 Lucas Gourna-Douath         MID   £4.9m    3      0       16      13      0.17     0.03     0.2      0     0     90      0.0%     3.5     2.6     
 Darko Gyabi                 MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Jens Hjertø-Dahl            MID   £4.7m    1      0       1       2       0        0        0        0     0     18      0.0%     0.5     1       
-Tim Iroegbunam              MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       2.7     
+Tim Iroegbunam              MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       2.7     
 Abu Kamara                  MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Eliot Matazo                MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Liam Millar                 MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       3       
 Hidemasa Morita             MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 Christos Mouzakitis         MID   £5.0m    1      0       3       2       0        0        0        0     0     3       0.0%     0.3     1       
-Regan Slater                MID   £4.5m    1      0       6       8       0        0.05     0.05     0     0     86      3.6%     4       3       
+Regan Slater                MID   £4.5m    1      0       6       7       0        0.05     0.05     0     0     86      3.6%     4       3       
 Elliot Stroud               MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0.5     2.2     
-Sorba Thomas                MID   £5.5m    5      0       27      10      0.03     0.35     0.38     0     1     90      0.0%     3.3     2.8     
+Sorba Thomas                MID   £5.5m    7      2       30      10      0.03     0.28     0.31     0     1     90      0.0%     3.7     3       
 Óscar Zambrano              MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Abdülkadir Ömür             MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Ilyas Ansah                 FWD   £4.9m    2      0       7       3       0.07     0.01     0.08     0     0     71      0.1%     2       2.4     
