@@ -1,6 +1,6 @@
 TOTTENHAM HOTSPUR
 =================================================================================================================================================
-Updated: 2026-12-28 02:56:48
+Updated: 2026-12-28 10:59:32
 Gameweek: GW17
 Players: 31
 
@@ -24,7 +24,7 @@ Nicolò Savona               DEF   £4.5m    0      0       0       0       0   
 Neco Williams               DEF   £4.7m    0      0       2       3       0        0.04     0.04     0     0     45      4.0%     2       2.7     
 Dilane Bakwa                MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Nicolás Domínguez           MID   £4.7m    0      0       0       0       0        0        0        0     0     0       0.0%     0       2       
-Morgan Gibbs-White          MID   £7.9m    2      0       12      5       0.75     0.21     0.96     0     0     90      13.6%    3.4     4.4     
+Morgan Gibbs-White          MID   £7.9m    2      0       12      5       0.75     0.21     0.96     0     0     90      13.5%    3.4     4.4     
 Callum Hudson-Odoi          MID   £5.7m    0      0       0       0       0        0        0        0     0     0       0.1%     0.4     0.9     
 Omari Hutchinson            MID   £5.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 James McAtee                MID   £5.5m    1      0       7       4       0        0.09     0.09     0     0     24      0.1%     0.2     2.8     
