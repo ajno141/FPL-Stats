@@ -1,12 +1,12 @@
 BRIGHTON
 =================================================================================================================================================
-Updated: 2026-12-28 21:26:16
+Updated: 2026-12-29 03:54:34
 Gameweek: GW17
 Players: 37
 
 PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG       xA       xGI      G     A     MIN     OWN      FORM    PPG     
 -------------------------------------------------------------------------------------------------------------------------------------------------
-Jason Steele                GK    £3.8m    0      0       0       0       0        0        0        0     0     0       3.0%     0       0       
+Jason Steele                GK    £3.8m    0      0       0       0       0        0        0        0     0     0       3.1%     0       0       
 Bart Verbruggen             GK    £5.0m    7      0       30      0       0        0        0        0     0     90      29.1%    6.3     5.7     
 Olivier Boscagli            DEF   £4.5m    9      0       29      4       0.31     0.06     0.37     0     1     62      0.7%     3.3     4.7     
 Diego Coppola               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
@@ -25,7 +25,7 @@ Yasin Ayari                 MID   £5.2m    6      0       20      3       0.65 
 Femi Azeez                  MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     1       
 Facundo Buonanotte          MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Amario Cozier-Duberry       MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Pascal Groß                 MID   £6.4m    3      0       12      8       0.61     0.09     0.7      0     0     90      49.5%    4.8     6.1     
+Pascal Groß                 MID   £6.4m    3      0       12      8       0.61     0.09     0.7      0     0     90      49.3%    4.8     6.1     
 Diego Gómez Amarilla        MID   £5.1m    2      0       9       10      0        0.21     0.21     0     0     70      7.2%     6.2     5.4     
 Jack Hinshelwood            MID   £5.8m    16     3       50      6       0.71     0.04     0.75     2     0     90      0.8%     4       4.5     
 Harry Howell                MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       

@@ -1,6 +1,6 @@
 CHELSEA
 =================================================================================================================================================
-Updated: 2026-12-28 21:26:16
+Updated: 2026-12-29 03:54:34
 Gameweek: GW17
 Players: 37
 
@@ -21,7 +21,7 @@ Stephen Mfuni               DEF   £4.0m    1      0       -2      4       0    
 Ethan Pinnock               DEF   £4.5m    1      0       0       8       0.3      0        0.3      0     0     90      0.1%     2.4     2.8     
 Bobby Thomas                DEF   £3.9m    1      0       -2      9       0.03     0        0.03     0     0     90      5.9%     3       3.4     
 Luke Woolfenden             DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Milan van Ewijk             DEF   £3.8m    3      0       -1      14      0        0.02     0.02     0     0     90      6.1%     2.4     2.1     
+Milan van Ewijk             DEF   £3.8m    3      0       -1      14      0        0.02     0.02     0     0     90      6.2%     2.4     2.1     
 Kai Andrews                 MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Raphael Borges Rodrigues    MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Josh Eccles                 MID   £4.7m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
