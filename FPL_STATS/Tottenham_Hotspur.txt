@@ -1,6 +1,6 @@
 TOTTENHAM HOTSPUR
 =================================================================================================================================================
-Updated: 2026-12-29 03:54:34
+Updated: 2026-12-29 11:59:23
 Gameweek: GW17
 Players: 31
 
@@ -8,7 +8,7 @@ PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG    
 -------------------------------------------------------------------------------------------------------------------------------------------------
 Steven Benda                GK    £4.5m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 John Victor Maciel Furtado  GK    £4.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Matz Sels                   GK    £4.9m    1      0       5       0       0        0        0        0     0     90      1.2%     2.6     2.3     
+Matz Sels                   GK    £4.9m    1      0       5       0       0        0        0        0     0     90      1.1%     2.6     2.3     
 Zach Abbott                 DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Ola Aina                    DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       1.0%     0       1.4     
 Tyler Bindon                DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
@@ -21,10 +21,10 @@ Jair Paula da Cunha Filho   DEF   £4.4m    1      0       5       9       0    
 Omar Richards               DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
 Felipe Rodrigues da Silva   DEF   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Nicolò Savona               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Neco Williams               DEF   £4.7m    0      0       2       3       0        0.04     0.04     0     0     45      4.0%     2       2.7     
+Neco Williams               DEF   £4.7m    0      0       2       3       0        0.04     0.04     0     0     45      3.9%     2       2.7     
 Dilane Bakwa                MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Nicolás Domínguez           MID   £4.7m    0      0       0       0       0        0        0        0     0     0       0.0%     0       2       
-Morgan Gibbs-White          MID   £7.9m    2      0       12      5       0.75     0.21     0.96     0     0     90      12.9%    3.4     4.4     
+Morgan Gibbs-White          MID   £7.9m    2      0       12      5       0.75     0.21     0.96     0     0     90      12.6%    3.4     4.4     
 Callum Hudson-Odoi          MID   £5.7m    0      0       0       0       0        0        0        0     0     0       0.1%     0.4     0.9     
 Omari Hutchinson            MID   £5.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 James McAtee                MID   £5.5m    1      0       7       4       0        0.09     0.09     0     0     24      0.1%     0.2     2.8     

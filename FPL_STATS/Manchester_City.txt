@@ -1,6 +1,6 @@
 MANCHESTER CITY
 =================================================================================================================================================
-Updated: 2026-12-29 03:54:34
+Updated: 2026-12-29 11:59:23
 Gameweek: GW17
 Players: 32
 
@@ -8,7 +8,7 @@ PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG    
 -------------------------------------------------------------------------------------------------------------------------------------------------
 Alex Cairns                 GK    £3.9m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
 Lucas Estella Perri         GK    £4.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
-James Trafford              GK    £5.2m    2      0       13      0       0        0        0        0     0     90      11.6%    4.4     5       
+James Trafford              GK    £5.2m    2      0       13      0       0        0        0        0     0     90      11.7%    4.4     5       
 Michael Zetterer            GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.6%     0       0       
 Melvin Bard                 DEF   £4.5m    0      0       -6      3       0        0.01     0.01     0     0     61      0.0%     0.8     1.1     
 Jaka Bijol                  DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.4%     0.2     3.7     
@@ -34,7 +34,7 @@ Callum Mills                MID   £4.5m    0      0       0       0       0    
 Noah Okafor                 MID   £5.6m    0      0       1       2       0.16     0.19     0.35     0     0     28      0.6%     0.6     3.5     
 Anton Stach                 MID   £5.9m    0      0       0       0       0        0        0        0     0     0       1.2%     0.6     2.7     
 Harry Wilson                MID   £6.1m    2      0       13      6       0.17     0        0.17     0     0     73      1.0%     2.4     1.9     
-Dominic Calvert-Lewin       FWD   £6.5m    2      0       6       3       0.06     0.02     0.08     0     0     90      30.5%    6       5       
+Dominic Calvert-Lewin       FWD   £6.5m    2      0       6       3       0.06     0.02     0.08     0     0     90      30.7%    6       5       
 Mateo Joseph Fernández-RegatilloFWD   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Lukas Nmecha                FWD   £5.2m    1      0       -1      0       0.22     0        0.22     0     0     16      0.3%     1.6     1.5     
 Joël Piroe                  FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
