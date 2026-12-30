@@ -1,6 +1,6 @@
 LEEDS
 =================================================================================================================================================
-Updated: 2026-12-30 07:48:04
+Updated: 2026-12-30 15:36:16
 Gameweek: GW18
 Players: 44
 
@@ -26,7 +26,7 @@ Brooke Norton-Cuffy         DEF   £3.9m    0      0       0       0       0    
 Ben Robinson                DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Matt Targett                DEF   £3.8m    0      0       0       0       0        0        0        0     0     0       0.9%     0       1       
 David Akintola              MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Mohamed Belloumi            MID   £5.0m    1      0       7       6       0.06     0        0.06     0     0     57      6.2%     2.5     4.3     
+Mohamed Belloumi            MID   £5.0m    1      0       7       6       0.06     0        0.06     0     0     57      6.1%     2.5     4.3     
 Mohamed-Ali Cho             MID   £5.0m    1      0       5       1       0.08     0        0.08     0     0     45      0.0%     1.2     1.5     
 Matt Crooks                 MID   £4.3m    3      0       4       12      0        0        0        0     0     90      0.5%     2.8     1.9     
 Kieran Dowell               MID   £4.2m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
