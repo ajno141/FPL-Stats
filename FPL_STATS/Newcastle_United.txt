@@ -1,6 +1,6 @@
 NEWCASTLE UNITED
 =================================================================================================================================================
-Updated: 2026-12-30 00:59:25
+Updated: 2026-12-30 07:48:04
 Gameweek: GW18
 Players: 33
 
@@ -33,9 +33,9 @@ Mateo Kovačić               MID   £5.3m    0      0       0       0       0  
 Ryan McAidoo                MID   £4.3m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0.7     
 Jeremy Monga                MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Divine Mukasa               MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Iliman Ndiaye               MID   £5.6m    1      0       7       3       0.02     0.04     0.06     0     0     26      4.0%     3       3.2     
+Iliman Ndiaye               MID   £5.6m    1      0       7       3       0.03     0.04     0.07     0     0     26      4.0%     3       3.2     
 Kalvin Phillips             MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Tijjani Reijnders           MID   £6.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Floyd Samba                 MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Antoine Semenyo             MID   £8.1m    3      0       7       2       0.17     0.18     0.35     0     0     90      5.1%     1.8     3.7     
+Antoine Semenyo             MID   £8.1m    3      0       7       3       0.17     0.18     0.35     0     0     90      5.1%     1.8     3.7     
 Erling Haaland              FWD   £15.9m   2      0       5       5       0.18     0        0.18     0     0     90      79.3%    7.8     7.1     

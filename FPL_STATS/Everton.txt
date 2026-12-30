@@ -1,6 +1,6 @@
 EVERTON
 =================================================================================================================================================
-Updated: 2026-12-30 00:59:25
+Updated: 2026-12-30 07:48:04
 Gameweek: GW18
 Players: 26
 
@@ -14,16 +14,16 @@ Adam Aznou                  DEF   £4.0m    0      0       0       0       0    
 Jarrad Branthwaite          DEF   £5.5m    6      0       22      3       0.01     0.01     0.02     0     0     90      2.3%     4       4.3     
 Michael Keane               DEF   £4.6m    0      0       0       0       0        0        0        0     0     0       0.5%     0.3     1.1     
 Ainsley Maitland-Niles      DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.8%     0.3     4.7     
-Vitalii Mykolenko           DEF   £4.4m    6      0       23      4       0.04     0.01     0.05     0     0     90      1.9%     1.8     3.4     
+Vitalii Mykolenko           DEF   £4.4m    6      0       23      4       0.07     0.01     0.08     0     0     90      1.9%     1.8     3.4     
 Jake O'Brien                DEF   £4.8m    6      0       21      2       0        0.01     0.01     0     0     90      0.3%     2.8     3       
 Nathan Patterson            DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 James Tarkowski             DEF   £6.1m    8      0       24      13      0.01     0        0.01     0     0     90      10.4%    2.3     4.4     
-Carlos Alcaraz Durán        MID   £4.7m    3      0       11      8       0.58     0.07     0.65     0     0     84      0.1%     0.8     1       
+Carlos Alcaraz Durán        MID   £4.7m    3      0       12      8       0.58     0.04     0.62     0     0     84      0.1%     0.8     1       
 Harrison Armstrong          MID   £5.0m    3      0       11      10      0        0.01     0.01     0     0     78      0.2%     2.3     2.5     
-Kiernan Dewsbury-Hall       MID   £6.6m    3      0       16      10      0.09     0.08     0.17     0     0     90      5.5%     3.3     4.3     
+Kiernan Dewsbury-Hall       MID   £6.6m    3      0       18      10      0.11     0.08     0.19     0     0     90      5.5%     3.3     4.3     
 Tyler Dibling               MID   £5.3m    0      0       0       0       0        0        0        0     0     0       0.0%     2.2     2.2     
 James Garner                MID   £6.0m    3      0       17      10      0        0.02     0.02     0     0     90      0.2%     3.5     3.1     
-Tyrique George              MID   £5.4m    3      0       18      10      0.08     0.08     0.16     0     0     90      0.3%     1.5     2.3     
+Tyrique George              MID   £5.4m    3      0       18      10      0.09     0.08     0.17     0     0     90      0.3%     1.5     2.3     
 Braiden Graham              MID   £4.3m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Jack Grealish               MID   £6.5m    0      0       0       0       0        0        0        0     0     0       0.3%     1.5     1.6     
 Hayden Hackney              MID   £5.2m    1      0       3       2       0        0        0        0     0     11      0.1%     1.7     1.7     
