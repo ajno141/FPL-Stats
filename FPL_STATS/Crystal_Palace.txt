@@ -1,6 +1,6 @@
 CRYSTAL PALACE
 =================================================================================================================================================
-Updated: 2026-12-29 19:51:20
+Updated: 2026-12-30 00:59:25
 Gameweek: GW18
 Players: 38
 
@@ -38,9 +38,9 @@ Darío Osorio                MID   £5.4m    0      0       0       0       0   
 Yéremy Pino Santos          MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.5%     4.5     4.2     
 Jesurun Rak-Sakyi           MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Ismaïla Sarr                MID   £6.1m    0      0       0       0       0        0        0        0     0     0       0.4%     0       1       
-Quinten Timber              MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0.3     2.6     
+Quinten Timber              MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0.3     2.6     
 Adam Wharton                MID   £5.2m    0      0       0       0       0        0        0        0     0     0       0.5%     1.8     3       
 Jean-Philippe Mateta        FWD   £6.3m    0      0       0       0       0        0        0        0     0     0       1.7%     5.8     4.8     
-Eddie Nketiah               FWD   £5.2m    0      0       0       0       0        0        0        0     0     0       0.3%     0.5     1.7     
+Eddie Nketiah               FWD   £5.2m    0      0       0       0       0        0        0        0     0     0       0.4%     0.5     1.7     
 Jørgen Strand Larsen        FWD   £5.8m    0      0       0       0       0        0        0        0     0     0       0.4%     0.3     3.2     
 Christantus Uche            FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       

@@ -1,6 +1,6 @@
 TOTTENHAM HOTSPUR
 =================================================================================================================================================
-Updated: 2026-12-29 19:51:20
+Updated: 2026-12-30 00:59:25
 Gameweek: GW18
 Players: 31
 
@@ -33,7 +33,7 @@ Dan Ndoye                   MID   £5.4m    0      0       0       0       0    
 Ibrahim Sangaré             MID   £4.6m    0      0       0       0       0        0        0        0     0     0       0.3%     2.2     1.7     
 Xaver Schlager              MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     2.8     3.2     
 Ryan Yates                  MID   £4.3m    0      0       0       0       0        0        0        0     0     0       1.0%     2.3     2.4     
-Liam Delap                  FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       2.3%     3.5     3.7     
+Liam Delap                  FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       2.4%     3.5     3.7     
 Arnaud Kalimuendo           FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     1       
 Igor Jesus Maciel da Cruz   FWD   £5.6m    0      0       0       0       0        0        0        0     0     0       1.1%     1       2.1     
 Chris Wood                  FWD   £5.6m    0      0       0       0       0        0        0        0     0     0       0.6%     0.5     1       

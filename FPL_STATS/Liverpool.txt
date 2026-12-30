@@ -1,6 +1,6 @@
 LIVERPOOL
 =================================================================================================================================================
-Updated: 2026-12-29 19:51:20
+Updated: 2026-12-30 00:59:25
 Gameweek: GW18
 Players: 36
 
@@ -38,7 +38,7 @@ Sam Szmodics                MID   £5.0m    0      0       0       0       0    
 Jack Taylor                 MID   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Chuba Akpom                 FWD   £4.9m    0      0       0       0       0        0        0        0     0     0       0.6%     0.5     1.4     
 Ali Al-Hamadi               FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Emersonn Correia da Silva   FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       2.0%     0.8     3       
+Emersonn Correia da Silva   FWD   £5.2m    0      0       0       0       0        0        0        0     0     0       2.0%     0.8     3       
 Zian Flemming               FWD   £5.4m    0      0       0       0       0        0        0        0     0     0       0.1%     1.2     1.6     
 George Hirst                FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Sindre Walle Egeli          FWD   £4.3m    0      0       0       0       0        0        0        0     0     0       1.9%     0       1       
+Sindre Walle Egeli          FWD   £4.2m    0      0       0       0       0        0        0        0     0     0       1.9%     0       1       

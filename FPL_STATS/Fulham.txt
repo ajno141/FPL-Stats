@@ -1,6 +1,6 @@
 FULHAM
 =================================================================================================================================================
-Updated: 2026-12-29 19:51:20
+Updated: 2026-12-30 00:59:25
 Gameweek: GW18
 Players: 30
 
@@ -10,10 +10,10 @@ Dino Kaiser                 GK    £4.0m    0      0       0       0       0    
 Benjamin Lecomte            GK    £3.9m    0      0       0       0       0        0        0        0     0     0       0.8%     0       0       
 Bernd Leno                  GK    £4.5m    0      0       0       0       0        0        0        0     0     0       3.6%     2       3.2     
 Alfie McNally               GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-David Affengruber           DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.3%     1.5     3.3     
+David Affengruber           DEF   £4.2m    0      0       0       0       0        0        0        0     0     0       0.3%     1.5     3.3     
 Joachim Andersen            DEF   £5.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0.2     0.8     
 Calvin Bassey               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.9%     0.7     2.8     
-Timothy Castagne            DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.8%     1       3.6     
+Timothy Castagne            DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.8%     1       3.6     
 Jorge Cuenca Barreno        DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1.5     
 Luc De Fougerolles          DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Antonee Robinson            DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.9%     1       2.7     
@@ -25,7 +25,7 @@ Tom Cairney                 MID   £4.9m    0      0       0       0       0    
 Dan Casey                   MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Shea Charles                MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     2.3     2.7     
 Alex Iwobi                  MID   £5.4m    0      0       0       0       0        0        0        0     0     0       0.9%     1.7     3.1     
-Josh King                   MID   £5.1m    0      0       0       0       0        0        0        0     0     0       0.9%     0.5     3.6     
+Josh King                   MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.9%     0.5     3.6     
 Hugo Larsson                MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     1.3     1.6     
 Manuel Ángel Morán Ibáñez   MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0.5     0.8     
 César Palacios              MID   £5.2m    0      0       0       0       0        0        0        0     0     0       0.1%     0.7     1.8     

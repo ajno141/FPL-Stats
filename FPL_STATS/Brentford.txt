@@ -1,6 +1,6 @@
 BRENTFORD
 =================================================================================================================================================
-Updated: 2026-12-29 19:51:20
+Updated: 2026-12-30 00:59:25
 Gameweek: GW18
 Players: 29
 
@@ -33,5 +33,5 @@ Mamadou Sangaré             MID   £5.2m    0      0       0       0       0   
 Kevin Schade                MID   £5.7m    0      0       0       0       0        0        0        0     0     0       5.9%     0.8     3.4     
 Yehor Yarmoliuk             MID   £4.6m    0      0       0       0       0        0        0        0     0     0       0.3%     1.2     1.9     
 Kaye Furo                   FWD   £4.4m    0      0       0       0       0        0        0        0     0     0       0.4%     0       0       
-Igor Thiago Nascimento RodriguesFWD   £7.9m    0      0       0       0       0        0        0        0     0     0       13.0%    3       3.4     
+Igor Thiago Nascimento RodriguesFWD   £8.0m    0      0       0       0       0        0        0        0     0     0       13.0%    3       3.4     
 Callum Wilson               FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       0.2%     0       2.2     
