@@ -1,6 +1,6 @@
 FULHAM
 =================================================================================================================================================
-Updated: 2026-12-30 21:39:26
+Updated: 2026-12-31 01:57:11
 Gameweek: GW18
 Players: 30
 
@@ -28,7 +28,7 @@ Alex Iwobi                  MID   £5.4m    2      0       14      6       0    
 Josh King                   MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.9%     0.5     3.6     
 Hugo Larsson                MID   £5.0m    1      0       3       2       0        0        0        0     0     7       0.0%     1.5     1.6     
 Manuel Ángel Morán Ibáñez   MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0.5     0.8     
-César Palacios              MID   £5.2m    0      0       0       0       0        0        0        0     0     0       0.1%     0.7     1.8     
+César Palacios              MID   £5.1m    0      0       0       0       0        0        0        0     0     0       0.1%     0.7     1.8     
 Harrison Reed               MID   £4.2m    0      0       0       0       0        0        0        0     0     0       0.9%     0.2     1       
 Kevin Santos Lopes de MacedoMID   £5.1m    1      0       4       2       0        0.02     0.02     0     0     24      0.0%     1       1.2     
 Emile Smith Rowe            MID   £5.2m    1      0       3       0       0        0        0        0     0     7       0.1%     0.2     0.8     

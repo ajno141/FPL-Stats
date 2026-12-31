@@ -1,6 +1,6 @@
 LEEDS
 =================================================================================================================================================
-Updated: 2026-12-30 21:39:26
+Updated: 2026-12-31 01:57:11
 Gameweek: GW18
 Players: 44
 
@@ -10,7 +10,7 @@ Jack Butland                GK    £4.4m    0      0       0       0       0    
 Harvey Cartwright           GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Thimothée Lo-Tutala         GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Dillon Phillips             GK    £3.9m    0      0       0       0       0        0        0        0     0     0       1.1%     0       0       
-Konstantinos Tzolakis       GK    £4.8m    0      0       -7      0       0        0        0        0     0     90      15.5%    4.7     4.9     
+Konstantinos Tzolakis       GK    £4.8m    0      0       -7      0       0        0        0        0     0     90      15.4%    4.7     4.9     
 Semi Ajayi                  DEF   £4.2m    -1     0       -16     6       0        0        0        0     0     90      12.6%    4.2     4.2     
 Lewie Coyle                 DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.5%     1.7     2.7     
 Cody Drameh                 DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
@@ -21,14 +21,14 @@ Charlie Hughes              DEF   £3.9m    0      0       0       7       0    
 Matty Jacob                 DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Cathal McCarthy             DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Paddy McNair                DEF   £3.9m    0      0       -11     4       0        0        0        0     0     90      0.1%     0.5     0.8     
-Nobel Mendy                 DEF   £4.1m    0      0       0       0       0        0        0        0     0     0       4.2%     4.3     4.6     
+Nobel Mendy                 DEF   £4.1m    0      0       0       0       0        0        0        0     0     0       4.1%     4.3     4.6     
 Brooke Norton-Cuffy         DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.3%     1.5     1.2     
 Ben Robinson                DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Matt Targett                DEF   £3.8m    0      0       0       0       0        0        0        0     0     0       0.9%     0       1       
 David Akintola              MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Mohamed Belloumi            MID   £5.0m    1      0       7       6       0.06     0        0.06     0     0     57      6.1%     2.5     4.3     
+Mohamed Belloumi            MID   £5.0m    1      0       7       6       0.06     0        0.06     0     0     57      6.0%     2.5     4.3     
 Mohamed-Ali Cho             MID   £5.0m    1      0       5       1       0.08     0        0.08     0     0     45      0.0%     1.2     1.5     
-Matt Crooks                 MID   £4.3m    3      0       4       12      0        0        0        0     0     90      0.5%     2.8     1.9     
+Matt Crooks                 MID   £4.3m    3      0       4       12      0        0        0        0     0     90      0.6%     2.8     1.9     
 Kieran Dowell               MID   £4.2m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
 Joe Gelhardt                MID   £5.0m    2      0       10      5       0        0        0        0     0     76      0.0%     0.7     1.9     
 Lucas Gourna-Douath         MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     3       2.6     
@@ -48,5 +48,5 @@ Abdülkadir Ömür             MID   £4.8m    0      0       0       0       0 
 Ilyas Ansah                 FWD   £4.9m    1      0       7       3       0        0.03     0.03     0     0     45      0.1%     2       2.2     
 Mason Burstow               FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Enis Destan                 FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Oli McBurnie                FWD   £5.5m    0      0       0       0       0        0        0        0     0     0       1.8%     1.7     5.2     
+Oli McBurnie                FWD   £5.4m    0      0       0       0       0        0        0        0     0     0       1.7%     1.7     5.2     
 Robinio Vaz                 FWD   £5.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       

@@ -1,20 +1,21 @@
 WOLVERHAMPTON WANDERERS
 =================================================================================================================================================
-Updated: 2026-12-30 21:39:26
+Updated: 2026-12-31 01:57:11
 Gameweek: GW18
-Players: 35
+Players: 37
 
 PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG       xA       xGI      G     A     MIN     OWN      FORM    PPG     
 -------------------------------------------------------------------------------------------------------------------------------------------------
 Melker Ellborg              GK    £4.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Anthony Patterson           GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Robin Roefs                 GK    £4.8m    6      0       12      0       0        0        0        0     0     90      2.1%     4.2     3.9     
+Robin Roefs                 GK    £4.8m    6      0       12      0       0        0        0        0     0     90      2.2%     4.2     3.9     
 Omar Alderete               DEF   £4.7m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0.2     
 Daniel Ballard              DEF   £4.7m    1      0       3       2       0        0        0        0     0     19      0.7%     0.3     2.3     
 Kevin Danso                 DEF   £5.0m    1      0       9       5       0        0.02     0.02     0     0     90      0.2%     4.5     2.5     
 Leo Fuhr Hjelde             DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Trai Hume                   DEF   £4.2m    1      0       2       2       0.11     0.08     0.19     0     0     90      3.6%     6       4       
+Trai Hume                   DEF   £4.2m    1      0       2       2       0.11     0.08     0.19     0     0     90      3.7%     6       4       
 Jenson Jones                DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
+Ben Kindon                  DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Reinildo Mandava            DEF   £4.4m    1      0       6       1       0        0.02     0.02     0     0     90      0.2%     3.3     2.9     
 Arthur Masuaku              DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Thomas Meunier              DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.2%     0.2     2.3     
@@ -34,6 +35,7 @@ Romaine Mundle              MID   £4.8m    0      0       0       0       0    
 Tom Proctor                 MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Chris Rigg                  MID   £4.7m    0      0       0       0       0        0        0        0     0     0       0.0%     1.5     1.8     
 Noah Sadiki                 MID   £4.7m    2      0       14      11      0.08     0.01     0.09     0     0     90      0.3%     3.5     3       
+Felix Scott                 MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Chemsdine Talbi             MID   £5.2m    0      0       0       0       0        0        0        0     0     0       0.1%     1       1.9     
 Tymur Tutierov              MID   £4.6m    2      0       7       5       0        0        0        0     0     90      0.0%     1.8     2.2     
 Jack Whittaker              MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
