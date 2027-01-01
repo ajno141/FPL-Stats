@@ -1,6 +1,6 @@
 BOURNEMOUTH
 =================================================================================================================================================
-Updated: 2027-01-01 11:22:00
+Updated: 2027-01-01 18:57:03
 Gameweek: GW18
 Players: 29
 
@@ -9,14 +9,14 @@ PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG    
 Will Dennis                 GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Michele Di Gregorio         GK    £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Fraser Forster              GK    £3.9m    0      0       0       0       0        0        0        0     0     0       2.8%     0       0       
-Đorđe Petrović              GK    £4.5m    6      0       25      0       0        0        0        0     0     90      3.9%     3.3     3.2     
+Đorđe Petrović              GK    £4.5m    6      0       25      0       0        0        0        0     0     90      3.8%     3.3     3.2     
 Julián Araujo Zúñiga        DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Bafodé Diakité              DEF   £4.9m    1      0       7       5       0        0        0        0     0     45      0.1%     0.3     1       
-James Hill                  DEF   £6.0m    0      0       0       1       0        0.01     0.01     0     0     44      11.1%    4.3     4.8     
+James Hill                  DEF   £6.0m    0      0       0       1       0        0.01     0.01     0     0     44      9.7%     4.3     4.8     
 Veljko Milosavljevic        DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-António João Pereira de Albuquerque Tavares da SilvaDEF   £5.3m    9      1       28      11      0        0.02     0.02     0     0     90      8.0%     5.5     4.7     
+António João Pereira de Albuquerque Tavares da SilvaDEF   £5.3m    9      1       28      11      0        0.02     0.02     0     0     90      7.9%     5.5     4.7     
 Adam Smith                  DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.3%     2.7     2.8     
-Julio Soler Barreto         DEF   £4.0m    8      2       29      4       0.07     0.05     0.12     0     0     90      0.2%     1.5     3.3     
+Julio Soler Barreto         DEF   £4.0m    8      2       29      4       0.07     0.05     0.12     0     0     90      0.3%     1.5     3.3     
 Juanlu Sánchez              DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       
 Adrien Truffert             DEF   £5.4m    0      0       0       0       0        0        0        0     0     0       2.5%     1.5     2.9     
 Tyler Adams                 MID   £5.0m    5      0       21      16      0.02     0.04     0.06     0     0     90      0.3%     4.3     3.1     
@@ -29,9 +29,9 @@ Justin Kluivert             MID   £5.9m    14     3       35      7       0.87 
 Junior Kroupi               MID   £7.3m    3      0       14      5       0.2      0.17     0.37     0     0     62      0.6%     1.8     1.6     
 Alex Scott                  MID   £5.9m    1      0       7       4       0        0.01     0.01     0     0     28      2.0%     1.7     3.4     
 Rayan Vitor Simplício Rocha MID   £6.3m    3      0       15      3       0.33     0.06     0.39     0     0     61      1.5%     2.2     2.7     
-Marcus Tavernier            MID   £6.6m    1      0       11      6       0.04     0.3      0.34     0     0     27      22.9%    1.8     4.8     
+Marcus Tavernier            MID   £6.6m    1      0       11      6       0.04     0.3      0.34     0     0     27      20.4%    1.8     4.8     
 Alex Tóth                   MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 Daniel Jebbison             FWD   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       
 Álvaro Rodríguez            FWD   £6.0m    4      0       12      2       0        0        0        0     1     13      0.2%     1       1.3     
-Francisco Evanilson de Lima BarbosaFWD   £6.5m    2      0       5       5       0.68     0.02     0.7      0     0     76      17.0%    1.8     4.7     
+Francisco Evanilson de Lima BarbosaFWD   £6.5m    2      0       5       5       0.68     0.02     0.7      0     0     76      15.3%    1.8     4.7     
 Enes Ünal                   FWD   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
