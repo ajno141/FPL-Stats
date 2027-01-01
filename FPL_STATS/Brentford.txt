@@ -1,6 +1,6 @@
 BRENTFORD
 =================================================================================================================================================
-Updated: 2026-12-31 22:38:14
+Updated: 2027-01-01 03:14:48
 Gameweek: GW18
 Players: 29
 
@@ -28,10 +28,10 @@ Mathias Jensen              MID   £5.4m    0      0       0       0       0    
 Keane Lewis-Potter          MID   £5.7m    2      0       21      11      0.05     0.04     0.09     0     0     81      4.7%     3.3     4.3     
 Antoni Milambo              MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Gustavo Nunes Fernandes GomesMID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     1       
-Dango Ouattara              MID   £6.4m    1      0       5       1       0.05     0        0.05     0     0     17      5.7%     4.5     3.9     
+Dango Ouattara              MID   £6.4m    1      0       5       1       0.05     0        0.05     0     0     17      5.6%     4.5     3.9     
 Mamadou Sangaré             MID   £5.2m    1      0       5       2       0        0        0        0     0     9       4.3%     2.2     2.7     
 Kevin Schade                MID   £5.7m    5      0       15      5       0.12     0.01     0.13     0     1     90      5.7%     1.7     3.5     
 Yehor Yarmoliuk             MID   £4.6m    2      0       13      4       0        0.05     0.05     0     0     81      0.3%     1.5     1.9     
 Kaye Furo                   FWD   £4.4m    0      0       0       0       0        0        0        0     0     0       0.4%     0       0       
-Igor Thiago Nascimento RodriguesFWD   £8.0m    15     3       40      2       1.24     0.04     1.28     1     2     90      13.4%    5.5     4.2     
+Igor Thiago Nascimento RodriguesFWD   £8.0m    15     3       40      2       1.24     0.04     1.28     1     2     90      13.5%    5.5     4.2     
 Callum Wilson               FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       0.2%     0       2.2     

@@ -1,6 +1,6 @@
 CRYSTAL PALACE
 =================================================================================================================================================
-Updated: 2026-12-31 22:38:14
+Updated: 2027-01-01 03:14:48
 Gameweek: GW18
 Players: 38
 
@@ -10,7 +10,7 @@ Lucca Benetton              GK    £4.0m    0      0       0       0       0    
 Walter Benítez              GK    £4.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       2.6     
 Dean Henderson              GK    £4.9m    1      0       9       0       0        0.01     0.01     0     0     90      1.0%     2.7     2.2     
 Remi Matthews               GK    £3.9m    0      0       0       0       0        0        0        0     0     0       1.4%     0       0       
-Honest Ahanor               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
+Honest Ahanor               DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 Dean Benamar                DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Jaydee Canvot               DEF   £4.7m    3      0       11      12      0        0        0        0     0     90      0.1%     2       2       
 Rio Cardines                DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
