@@ -1,6 +1,6 @@
 BOURNEMOUTH
 =================================================================================================================================================
-Updated: 2027-01-02 00:31:27
+Updated: 2027-01-02 06:59:17
 Gameweek: GW19
 Players: 29
 
@@ -12,7 +12,7 @@ Fraser Forster              GK    £3.9m    0      0       0       0       0    
 Đorđe Petrović              GK    £4.5m    0      0       0       0       0        0        0        0     0     0       3.9%     2.2     3.2     
 Julián Araujo Zúñiga        DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Bafodé Diakité              DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0.3     1       
-James Hill                  DEF   £5.9m    0      0       0       0       0        0        0        0     0     0       10.5%    3       4.8     
+James Hill                  DEF   £5.9m    0      0       0       0       0        0        0        0     0     0       10.4%    3       4.8     
 Veljko Milosavljevic        DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 António João Pereira de Albuquerque Tavares da SilvaDEF   £5.3m    0      0       0       0       0        0        0        0     0     0       8.5%     4       4.7     
 Adam Smith                  DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.3%     1.7     2.8     

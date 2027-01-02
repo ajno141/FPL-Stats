@@ -1,6 +1,6 @@
 ASTON VILLA
 =================================================================================================================================================
-Updated: 2027-01-02 00:31:27
+Updated: 2027-01-02 06:59:17
 Gameweek: GW19
 Players: 37
 
@@ -34,7 +34,7 @@ George Hemmings             MID   £4.2m    0      0       0       0       0    
 Samuel Iling-Junior         MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Boubacar Kamara             MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.3%     2.3     3.2     
 Luka Lynch                  MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Johan Manzambi              MID   £6.4m    0      0       0       0       0        0        0        0     0     0       13.5%    5.8     5.8     
+Johan Manzambi              MID   £6.4m    0      0       0       0       0        0        0        0     0     0       13.6%    5.8     5.8     
 Ibrahim Mbaye               MID   £6.0m    0      0       0       0       0        0        0        0     0     0       0.1%     2.8     2       
 John McGinn                 MID   £5.3m    0      0       0       0       0        0        0        0     0     0       3.1%     4.5     4.2     
 Amadou Onana                MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
