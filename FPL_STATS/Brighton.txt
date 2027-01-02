@@ -1,37 +1,37 @@
 BRIGHTON
 =================================================================================================================================================
-Updated: 2027-01-01 18:57:03
-Gameweek: GW18
+Updated: 2027-01-02 00:31:27
+Gameweek: GW19
 Players: 37
 
 PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG       xA       xGI      G     A     MIN     OWN      FORM    PPG     
 -------------------------------------------------------------------------------------------------------------------------------------------------
-Jason Steele                GK    £3.8m    0      0       0       0       0        0        0        0     0     0       3.3%     0       0       
-Bart Verbruggen             GK    £5.0m    2      0       11      0       0        0        0        0     0     90      28.5%    6.3     5.5     
+Jason Steele                GK    £3.8m    0      0       0       0       0        0        0        0     0     0       2.9%     0       0       
+Bart Verbruggen             GK    £5.0m    0      0       0       0       0        0        0        0     0     0       29.6%    4.7     5.5     
 Olivier Boscagli            DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.7%     3.3     4.7     
 Diego Coppola               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Maxim De Cuyper             DEF   £5.9m    2      0       10      3       0        0.02     0.02     0     0     67      56.7%    6.5     6.5     
+Maxim De Cuyper             DEF   £5.9m    0      0       0       0       0        0        0        0     0     0       57.4%    5.7     6.5     
 Lewis Dunk                  DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.8%     0       4.2     
-Jaouen Hadjam               DEF   £4.5m    4      0       26      15      0        0.13     0.13     0     0     90      0.0%     1.2     2       
-Ferdi Kadıoğlu              DEF   £4.3m    3      0       12      13      0.05     0.03     0.08     0     0     76      1.5%     5.5     4.3     
-João Pedro Loureiro da CostaDEF   £4.5m    1      0       4       1       0        0        0        0     0     13      0.1%     2.7     2.1     
-Pascal Struijk              DEF   £4.9m    2      0       7       5       0        0.01     0.01     0     0     90      0.2%     4.8     3.1     
+Jaouen Hadjam               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     1       2       
+Ferdi Kadıoğlu              DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       1.5%     3.8     4.3     
+João Pedro Loureiro da CostaDEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.1%     1.7     2.1     
+Pascal Struijk              DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.2%     3.8     3.1     
 Michael Svoboda             DEF   £5.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0.2     1.2     
-Luka Vušković               DEF   £5.7m    4      0       14      11      0.1      0.01     0.11     0     0     90      15.4%    6       5.9     
-Mats Wieffer                DEF   £4.8m    0      0       1       1       0        0.03     0.03     0     0     22      0.1%     0.5     1.5     
+Luka Vušković               DEF   £5.7m    0      0       0       0       0        0        0        0     0     0       15.8%    5.2     5.9     
+Mats Wieffer                DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0.5     1.5     
 Igor Julio dos Santos de PauloDEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-José María Andrés Baixauli  MID   £5.5m    2      0       13      7       0        0.05     0.05     0     0     90      0.1%     2.8     2.9     
-Yasin Ayari                 MID   £5.2m    1      0       3       2       0        0        0        0     0     23      1.3%     2.2     3.8     
-Femi Azeez                  MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     1       
+José María Andrés Baixauli  MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.1%     2       2.9     
+Yasin Ayari                 MID   £5.1m    0      0       0       0       0        0        0        0     0     0       1.3%     2       3.8     
+Femi Azeez                  MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 Facundo Buonanotte          MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Amario Cozier-Duberry       MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Pascal Groß                 MID   £6.4m    5      0       23      7       0.38     0.36     0.74     0     1     90      48.5%    5.3     6       
-Diego Gómez Amarilla        MID   £5.1m    3      0       6       14      0.28     0.03     0.31     0     0     76      7.6%     6.3     5.2     
-Jack Hinshelwood            MID   £5.8m    2      0       8       4       0.05     0        0.05     0     0     66      0.9%     4.3     4.3     
+Pascal Groß                 MID   £6.4m    0      0       0       0       0        0        0        0     0     0       49.5%    4.8     6       
+Diego Gómez Amarilla        MID   £5.1m    0      0       0       0       0        0        0        0     0     0       7.6%     5.8     5.2     
+Jack Hinshelwood            MID   £5.8m    0      0       0       0       0        0        0        0     0     0       0.9%     3.8     4.3     
 Harry Howell                MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Younes Ibrahim              MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Mitoma Kaoru                MID   £5.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Yankuba Minteh              MID   £5.8m    1      0       6       1       0.05     0.09     0.14     0     0     13      0.1%     1.5     1.7     
+Yankuba Minteh              MID   £5.8m    0      0       0       0       0        0        0        0     0     0       0.1%     1.5     1.7     
 Matt O'Riley                MID   £5.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       
 Nehemiah Oriola             MID   £4.2m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
 Ibrahim Osman               MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     1       
@@ -40,6 +40,6 @@ Malick Yalcouyé             MID   £4.2m    0      0       0       0       0   
 Zadok Yohanna               MID   £4.7m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
 Promise David               FWD   £5.9m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0.5     
 Evan Ferguson               FWD   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Charalampos Kostoulas       FWD   £5.4m    8      3       34      8       0.48     0.01     0.49     1     0     81      6.0%     5.3     4.4     
-Georginio Rutter            FWD   £5.1m    1      0       4       0       0        0        0        0     0     8       0.3%     1       1.7     
+Charalampos Kostoulas       FWD   £5.4m    0      0       0       0       0        0        0        0     0     0       5.9%     5       4.4     
+Georginio Rutter            FWD   £5.1m    0      0       0       0       0        0        0        0     0     0       0.3%     0.8     1.7     
 Stefanos Tzimas             FWD   £5.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       

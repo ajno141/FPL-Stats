@@ -1,45 +1,45 @@
 ASTON VILLA
 =================================================================================================================================================
-Updated: 2027-01-01 18:57:03
-Gameweek: GW18
+Updated: 2027-01-02 00:31:27
+Gameweek: GW19
 Players: 37
 
 PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG       xA       xGI      G     A     MIN     OWN      FORM    PPG     
 -------------------------------------------------------------------------------------------------------------------------------------------------
 Marco Bizot                 GK    £4.4m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       
-Zion Suzuki                 GK    £5.1m    1      0       2       0       0        0        0        0     0     90      3.6%     4.2     3.8     
+Zion Suzuki                 GK    £5.1m    0      0       0       0       0        0        0        0     0     0       3.7%     3.8     3.8     
 James Wright                GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.3%     0       0       
-Matty Cash                  DEF   £4.3m    0      0       -9      6       0.11     0.11     0.22     0     0     90      2.8%     2.8     2.3     
+Matty Cash                  DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       2.9%     2       2.3     
 Modou Kéba Cissé            DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Lucas Digne                 DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Andrés García               DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.8%     0       0       
-Taylor Harwood-Bellis       DEF   £4.5m    -1     0       -13     5       0.26     0        0.26     0     0     90      0.1%     3.2     3       
-Victor Lindelöf             DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.3%     0.5     2.3     
-Ian Maatsen                 DEF   £4.4m    1      0       1       7       0.03     0.06     0.09     0     0     80      0.7%     4.2     2.9     
-Tyrone Mings                DEF   £4.4m    -4     0       -25     3       0        0.01     0.01     0     0     39      0.3%     1.5     2.7     
+Taylor Harwood-Bellis       DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.1%     3       3       
+Victor Lindelöf             DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.3%     0.2     2.3     
+Ian Maatsen                 DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.8%     3.8     2.9     
+Tyrone Mings                DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.3%     1.5     2.7     
 Kosta Nedeljkovic           DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
 Triston Rowe                DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Matteo Ruggeri              DEF   £4.3m    0      0       -5      0       0        0        0        0     0     9       0.0%     0.2     1.2     
-Pau Torres                  DEF   £4.4m    6      0       7       4       0.33     0        0.33     1     0     90      0.4%     2.8     2.7     
+Matteo Ruggeri              DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.0%     0.2     1.2     
+Pau Torres                  DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       0.4%     2.7     2.7     
 Aaron Wan-Bissaka           DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0.3     2.6     
 Leon Bailey                 MID   £5.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Ross Barkley                MID   £4.8m    1      0       3       0       0        0.01     0.01     0     0     9       0.2%     0.8     1.4     
+Ross Barkley                MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.2%     0.8     1.4     
 Lamare Bogarde              MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0       1       
-Emiliano Buendía Stati      MID   £5.6m    1      0       1       1       0        0        0        0     0     9       0.7%     2.8     2.9     
+Emiliano Buendía Stati      MID   £5.6m    0      0       0       0       0        0        0        0     0     0       0.7%     2.3     2.9     
 Bradley Burrowes            MID   £4.3m    0      0       0       0       0        0        0        0     0     0       0.4%     0       0       
 Alejandro Garnacho Ferreyra MID   £5.6m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
-Joao Gomes                  MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.1%     2.3     3.2     
-Leon Goretzka               MID   £5.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0.5     1.9     
-George Hemmings             MID   £4.2m    0      0       0       0       0        0        0        0     0     0       0.7%     0.2     1.6     
+Joao Gomes                  MID   £5.5m    0      0       0       0       0        0        0        0     0     0       0.1%     0.8     3.2     
+Leon Goretzka               MID   £5.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0.3     1.9     
+George Hemmings             MID   £4.2m    0      0       0       0       0        0        0        0     0     0       0.6%     0.2     1.6     
 Samuel Iling-Junior         MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Boubacar Kamara             MID   £4.9m    4      0       22      14      0        0.03     0.03     0     0     80      0.3%     2.5     3.2     
+Boubacar Kamara             MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.3%     2.3     3.2     
 Luka Lynch                  MID   £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Johan Manzambi              MID   £6.4m    4      0       19      6       0.04     0.62     0.66     0     1     80      13.2%    6.2     5.8     
-Ibrahim Mbaye               MID   £6.0m    2      0       15      9       0.41     0.02     0.43     0     0     60      0.1%     3       2       
-John McGinn                 MID   £5.3m    14     2       49      12      0.79     0.28     1.07     1     1     90      3.0%     4.8     4.2     
+Johan Manzambi              MID   £6.4m    0      0       0       0       0        0        0        0     0     0       13.5%    5.8     5.8     
+Ibrahim Mbaye               MID   £6.0m    0      0       0       0       0        0        0        0     0     0       0.1%     2.8     2       
+John McGinn                 MID   £5.3m    0      0       0       0       0        0        0        0     0     0       3.1%     4.5     4.2     
 Amadou Onana                MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Alysson Edward Franco da Rocha dos SantosMID   £5.1m    1      0       5       3       0        0.01     0.01     0     0     29      4.1%     6       4.6     
+Alysson Edward Franco da Rocha dos SantosMID   £5.1m    0      0       0       0       0        0        0        0     0     0       4.3%     5.8     4.6     
 Tammy Abraham               FWD   £5.5m    0      0       0       0       0        0        0        0     0     0       0.2%     0       1       
-Nicolas Jackson             FWD   £7.0m    2      0       9       4       0.28     0.2      0.48     0     0     80      27.7%    6       5.5     
-Brian Madjo                 FWD   £5.3m    1      0       3       0       0        0.01     0.01     0     0     9       0.2%     2.3     2.1     
+Nicolas Jackson             FWD   £7.0m    0      0       0       0       0        0        0        0     0     0       28.7%    5.7     5.5     
+Brian Madjo                 FWD   £5.3m    0      0       0       0       0        0        0        0     0     0       0.2%     1.2     2.1     
 Ollie Watkins               FWD   £7.8m    0      0       0       0       0        0        0        0     0     0       2.1%     0       0       
