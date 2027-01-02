@@ -1,6 +1,6 @@
 NOTTINGHAM FOREST
 =================================================================================================================================================
-Updated: 2027-01-02 06:59:17
+Updated: 2027-01-02 14:22:38
 Gameweek: GW19
 Players: 36
 
@@ -9,36 +9,36 @@ PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG    
 Altay Bayındır              GK    £4.5m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Karl Darlow                 GK    £4.4m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Tom Heaton                  GK    £4.0m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Senne Lammens               GK    £4.7m    0      0       0       0       0        0        0        0     0     0       5.8%     3.3     2.4     
+Senne Lammens               GK    £4.7m    1      0       6       0       0        0        0        0     0     90      5.8%     3.5     2.4     
 Harry Amass                 DEF   £3.9m    0      0       0       0       0        0        0        0     0     0       0.2%     0       0       
-Daniel Armer                DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Diogo Dalot Teixeira        DEF   £4.6m    0      0       0       0       0        0        0        0     0     0       1.0%     1.8     1.6     
+Daniel Armer                DEF   £4.0m    1      0       3       0       0        0        0        0     0     1       0.0%     0       0       
+Diogo Dalot Teixeira        DEF   £4.6m    2      0       -4      10      0.14     0.02     0.16     0     0     90      1.0%     2.2     1.6     
 Tyler Fredricson            DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Ayden Heaven                DEF   £4.2m    0      0       0       0       0        0        0        0     0     0       0.2%     0.5     0.7     
-Harry Maguire               DEF   £4.5m    0      0       0       0       0        0        0        0     0     0       4.0%     3.7     2.4     
-Lisandro Martínez           DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.8%     0       0.9     
-Noussair Mazraoui           DEF   £4.3m    0      0       0       0       0        0        0        0     0     0       0.4%     2.5     2.4     
+Harry Maguire               DEF   £4.5m    0      0       -3      2       0        0.07     0.07     0     0     90      4.0%     3.7     2.2     
+Lisandro Martínez           DEF   £4.8m    2      0       -2      10      0        0.02     0.02     0     0     90      0.8%     0.3     1       
+Noussair Mazraoui           DEF   £4.3m    4      0       10      6       0        0.1      0.1      0     1     77      0.4%     3.2     2.5     
 Reece Munro                 DEF   £4.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Luke Shaw                   DEF   £4.2m    0      0       0       0       0        0        0        0     0     0       2.8%     2.7     2.9     
 Leny Yoro                   DEF   £4.8m    0      0       0       0       0        0        0        0     0     0       0.4%     0.2     1.1     
 Matthijs de Ligt            DEF   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0.3     2.3     
 Carlos Baleba               MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.1%     0       2       
-Bruno Borges Fernandes      MID   £11.8m   0      0       0       0       0        0        0        0     0     0       21.8%    8       5.9     
+Bruno Borges Fernandes      MID   £11.8m   2      0       12      7       0        0.07     0.07     0     0     90      21.9%    8.3     5.7     
 Toby Collyer                MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
-Amad Diallo                 MID   £5.6m    0      0       0       0       0        0        0        0     0     0       0.3%     0.2     1.4     
-Patrick Dorgu               MID   £5.7m    0      0       0       0       0        0        0        0     0     0       0.3%     1.5     2.5     
+Amad Diallo                 MID   £5.6m    1      0       4       1       0.06     0        0.06     0     0     12      0.3%     0.3     1.4     
+Patrick Dorgu               MID   £5.7m    8      3       37      9       0        0.57     0.57     0     1     90      0.3%     2.8     2.9     
 Jack Fletcher               MID   £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Tyler Fletcher              MID   £4.3m    0      0       0       0       0        0        0        0     0     0       0.3%     0.2     1       
 Shea Lacey                  MID   £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0.5     1       
-Kobbie Mainoo               MID   £5.5m    0      0       0       0       0        0        0        0     0     0       1.0%     2.2     3.6     
+Kobbie Mainoo               MID   £5.5m    4      0       16      15      0        0.02     0.02     0     0     90      1.0%     2.8     3.6     
 Bendito Mantato             MID   £4.3m    0      0       0       0       0        0        0        0     0     0       0.1%     0       0       
-Bryan Mbeumo                MID   £7.5m    0      0       0       0       0        0        0        0     0     0       10.0%    3       3.9     
+Bryan Mbeumo                MID   £7.5m    7      0       33      4       0.92     0.3      1.22     1     0     90      10.0%    4.2     4.1     
 Mason Mount                 MID   £5.4m    0      0       0       0       0        0        0        0     0     0       0.1%     2       1.8     
 Andrey Nascimento dos SantosMID   £4.6m    0      0       0       0       0        0        0        0     0     0       0.4%     2       1.8     
-Marcus Rashford             MID   £6.9m    0      0       0       0       0        0        0        0     0     0       3.9%     5.5     4.4     
+Marcus Rashford             MID   £6.9m    2      0       12      6       0.28     0.08     0.36     0     0     90      4.0%     5.8     4.2     
 Matheus Santos Carneiro da CunhaMID   £7.6m    0      0       0       0       0        0        0        0     0     0       4.1%     2.5     4.2     
-Youri Tielemans             MID   £5.5m    0      0       0       0       0        0        0        0     0     0       1.0%     3.2     3.5     
+Youri Tielemans             MID   £5.5m    2      0       10      9       0        0.03     0.03     0     0     81      1.0%     3.5     3.4     
 Manuel Ugarte Ribeiro       MID   £5.0m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 Chido Obi                   FWD   £4.5m    0      0       0       0       0        0        0        0     0     0       0.5%     0       0       
 Benjamin Sesko              FWD   £6.8m    0      0       0       0       0        0        0        0     0     0       0.9%     0       2       
-Joshua Zirkzee              FWD   £5.2m    0      0       0       0       0        0        0        0     0     0       0.4%     0.8     1.4     
+Joshua Zirkzee              FWD   £5.2m    1      0       3       2       0.14     0        0.14     0     0     9       0.4%     1       1.4     

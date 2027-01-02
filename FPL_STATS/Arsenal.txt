@@ -1,6 +1,6 @@
 ARSENAL
 =================================================================================================================================================
-Updated: 2027-01-02 06:59:17
+Updated: 2027-01-02 14:22:38
 Gameweek: GW19
 Players: 29
 
@@ -9,7 +9,7 @@ PLAYER                      POS   PRICE    PTS    BONUS   BPS     DC      xG    
 Kepa Arrizabalaga Revuelta  GK    £4.9m    0      0       0       0       0        0        0        0     0     0       0.1%     0       1       
 Illan Meslier               GK    £4.8m    0      0       0       0       0        0        0        0     0     0       0.0%     0       0       
 David Raya Martín           GK    £6.2m    0      0       0       0       0        0        0        0     0     0       42.5%    1.8     4.2     
-Riccardo Calafiori          DEF   £5.4m    0      0       0       0       0        0        0        0     0     0       31.0%    1.2     4.3     
+Riccardo Calafiori          DEF   £5.4m    0      0       0       0       0        0        0        0     0     0       30.9%    1.2     4.3     
 Piero Hincapié              DEF   £5.2m    0      0       0       0       0        0        0        0     0     0       1.4%     3       2.2     
 Ezri Konsa Ngoyo            DEF   £4.4m    0      0       0       0       0        0        0        0     0     0       13.5%    0.8     4.6     
 Cristhian Mosquera          DEF   £5.0m    0      0       0       0       0        0        0        0     0     0       1.0%     0       6       
